@@ -1,0 +1,182 @@
+{
+ "what_this_is": "The star of tic457135306 worked out again from the saved catalogue rows by star.py. No number was typed.",
+ "values": {
+  "star_parallax": {
+   "value": 13.3191,
+   "err_minus": 0.0110592,
+   "err_plus": 0.0109748,
+   "unit": "mas",
+   "replaces": null,
+   "how": "Gaia DR4 parallax minus its bias; error with the variation over the sky",
+   "source": "catalogues.json gaia_dr4.star; arXiv:2612.06191"
+  },
+  "star_distance": {
+   "value": 75.0802,
+   "err_minus": 0.0618174,
+   "err_plus": 0.06239,
+   "unit": "pc",
+   "replaces": null,
+   "how": "one over the corrected parallax",
+   "source": "star_parallax"
+  },
+  "star_extinction_v": {
+   "value": 0.0127934,
+   "err_minus": 0.0127934,
+   "err_plus": 0.0209178,
+   "unit": "mag",
+   "replaces": null,
+   "how": "middle of what is known about the dust",
+   "source": "the whole line of sight, thinned with height"
+  },
+  "star_extinction_v_whole_line_of_sight": {
+   "value": 0.0394,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "mag",
+   "replaces": null,
+   "how": "all dust in this direction, an upper limit",
+   "source": "the command line"
+  },
+  "star_temperature": {
+   "value": 3896.43,
+   "err_minus": 89.3563,
+   "err_plus": 95.5071,
+   "unit": "K",
+   "replaces": null,
+   "how": "from luminosity and radius",
+   "source": "Stefan-Boltzmann"
+  },
+  "star_luminosity": {
+   "value": 0.075634,
+   "err_minus": 0.00348089,
+   "err_plus": 0.00359666,
+   "unit": "solar luminosities",
+   "replaces": null,
+   "how": "absolute Ks and its bolometric correction",
+   "source": "Mann et al. (2015)"
+  },
+  "star_radius": {
+   "value": 0.603508,
+   "err_minus": 0.0255242,
+   "err_plus": 0.0255815,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "from absolute Ks",
+   "source": "Mann et al. (2015), table 1"
+  },
+  "star_mass": {
+   "value": 0.589353,
+   "err_minus": 0.0289698,
+   "err_plus": 0.0287621,
+   "unit": "solar masses",
+   "replaces": null,
+   "how": "from absolute Ks",
+   "source": "Mann et al. (2019), table 6"
+  },
+  "star_density": {
+   "value": 3.77883,
+   "err_minus": 0.471934,
+   "err_plus": 0.552817,
+   "unit": "g/cm3",
+   "replaces": null,
+   "how": "from mass and radius of the same samples",
+   "source": "star_mass, star_radius"
+  },
+  "star_logg": {
+   "value": 4.64695,
+   "err_minus": 0.0417115,
+   "err_plus": 0.0426418,
+   "unit": "dex",
+   "replaces": null,
+   "how": "from mass and radius of the same samples",
+   "source": "star_mass, star_radius"
+  },
+  "star_absolute_ks": {
+   "value": 5.04456,
+   "err_minus": 0.019583,
+   "err_plus": 0.0198125,
+   "unit": "mag",
+   "replaces": null,
+   "how": "Ks without dust at the distance",
+   "source": "2MASS"
+  },
+  "star_temperature_from_bp_rp": {
+   "value": 3884.8,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "K",
+   "replaces": null,
+   "how": "from the colour BP-RP without dust",
+   "source": "Casagrande et al. (2021), table A1"
+  },
+  "star_radius_with_no_parallax_correction": {
+   "value": 0.60519,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with no parallax correction",
+   "source": "the adopted choice gives 0.6033"
+  },
+  "star_radius_with_the_median_parallax_correction_of_dr4_for_all_stars": {
+   "value": 0.603816,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but one choice changed",
+   "source": "the adopted choice gives 0.6033"
+  },
+  "star_radius_with_no_dust": {
+   "value": 0.602997,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with no dust",
+   "source": "the adopted choice gives 0.6033"
+  },
+  "star_radius_with_all_dust_of_the_line_of_sight": {
+   "value": 0.603846,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with all dust of the line of sight",
+   "source": "the adopted choice gives 0.6033"
+  },
+  "star_light_of_others_within_4_arcsec": {
+   "value": 0.0,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "of its own in G",
+   "replaces": null,
+   "how": "stars of Gaia this close are one star for 2MASS",
+   "source": "saved Gaia rows"
+  }
+ },
+ "checks": [
+  {
+   "what": "star: signs of a companion",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 1.0093429,
+    "err": null,
+    "unit": "RUWE"
+   },
+   "why": "RUWE 1.01, and nothing else in the saved rows"
+  },
+  {
+   "what": "star: crowding",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.0,
+    "err": null,
+    "unit": "of the light"
+   },
+   "why": "0 stars within 4 arcsec with 0.0 % of its light"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+#!/bin/bash
+# The chance that a signal is no planet, with TRICERATOPS: every run, every trial, and what happens without each piece of evidence.
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+exec "${FPP_PYTHON:-$(p=$(python3 -IBS "$here/own.py" python_fpp 2>/dev/null); echo "${p:-python3}")}" -IB "$here/fpp.py" "$@"
