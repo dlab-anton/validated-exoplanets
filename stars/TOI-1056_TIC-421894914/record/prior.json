@@ -1,0 +1,2327 @@
+{
+ "what_this_is": "The search for earlier work on this star: every source, when it was asked, what it said. The texts that were found are named with their address and not copied. Notes of observers on ExoFOP are left out.",
+ "program": "prior",
+ "version": 2,
+ "made_utc": "2026-12-29T20:13:27Z",
+ "code": 0,
+ "star": {
+  "ra": 339.258518057212,
+  "dec": -76.9175181674334,
+  "tic": "421894914",
+  "periods": [
+   5.30795065970583
+  ],
+  "period_from": "given",
+  "name": "TOI-1056",
+  "names": [
+   "TIC 421894914",
+   "TOI-1056",
+   "TYC 9479-152-1",
+   "CD-77 1130",
+   "CPD-77 1551",
+   "PPM 375421",
+   "2MASS J22370201-7655030",
+   "Gaia DR1 6357011159580679936",
+   "Gaia DR3 6357011163877476096"
+  ],
+  "keys": [
+   "# 421894914",
+   "2MASS 22370201-7655030",
+   "CD -77 1130",
+   "CPD -77 1551",
+   "GAIA 6357011159580679936",
+   "GAIA 6357011163877476096",
+   "PPM 375421",
+   "TIC 421894914",
+   "TOI 1056",
+   "TYC 9479-152-1"
+  ]
+ },
+ "sources": [
+  {
+   "id": "nea_ps",
+   "name": "the table of planetary systems of the NASA Exoplanet Archive",
+   "archive": "NASA Exoplanet Archive",
+   "kind": "list",
+   "group": "tables of the NASA Exoplanet Archive",
+   "part": "planetary systems",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T07:00:34Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "TOI-700 d",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "nea_comp",
+   "name": "the table of composite planet data of the NASA Exoplanet Archive",
+   "archive": "NASA Exoplanet Archive",
+   "kind": "list",
+   "group": "tables of the NASA Exoplanet Archive",
+   "part": "composite planet data",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "TOI-700 d",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "nea_toi",
+   "name": "the table of TESS project candidates of the NASA Exoplanet Archive",
+   "archive": "NASA Exoplanet Archive",
+   "kind": "list",
+   "group": "tables of the NASA Exoplanet Archive",
+   "part": "TESS project candidates",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T10:17:42Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "700.01",
+    "came_back": true
+   },
+   "hits": 1
+  },
+  {
+   "id": "nea_k2",
+   "name": "the table of K2 planets and candidates of the NASA Exoplanet Archive",
+   "archive": "NASA Exoplanet Archive",
+   "kind": "list",
+   "group": "tables of the NASA Exoplanet Archive",
+   "part": "K2 planets and candidates",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars near the ecliptic are in there, and this one is 60 degrees away from it",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "K2-18",
+    "must_have": "K2-18 b",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "nea_koi",
+   "name": "the cumulative table of Kepler objects of interest of the NASA Exoplanet Archive",
+   "archive": "NASA Exoplanet Archive",
+   "kind": "list",
+   "group": "tables of the NASA Exoplanet Archive",
+   "part": "Kepler objects of interest",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars of the first Kepler field are in there, and this one is outside",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "Kepler-10",
+    "must_have": "K00072.01",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "nea_koi25",
+   "name": "the DR25 table of Kepler objects of interest of the NASA Exoplanet Archive",
+   "archive": "NASA Exoplanet Archive",
+   "kind": "list",
+   "group": "tables of the NASA Exoplanet Archive",
+   "part": "Kepler objects of interest of DR25",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars of the first Kepler field are in there, and this one is outside",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "Kepler-10",
+    "must_have": "K00072.01",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "exofop_toi",
+   "name": "the TOI table of ExoFOP",
+   "archive": "ExoFOP",
+   "kind": "list",
+   "group": "tables of ExoFOP",
+   "part": "TOIs",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T10:17:42Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "700.01",
+    "came_back": true
+   },
+   "hits": 1
+  },
+  {
+   "id": "exofop_ctoi",
+   "name": "the table of community candidates (CTOIs) of ExoFOP",
+   "archive": "ExoFOP",
+   "kind": "list",
+   "group": "tables of ExoFOP",
+   "part": "community candidates",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T10:17:42Z",
+   "control": {
+    "star": "TIC 17361",
+    "must_have": "17361.01",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "raven",
+   "name": "the tables of the RAVEN validation of TESS candidates (Lafarga et al. 2026)",
+   "archive": "RAVEN",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-27T16:27:10Z",
+   "control": {
+    "star": "TIC 4165850",
+    "must_have": "val_table.csv",
+    "came_back": true
+   },
+   "hits": 2
+  },
+  {
+   "id": "auto_fpp",
+   "name": "the auto-fpp catalogue",
+   "archive": "auto-fpp",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TOI-1011",
+    "must_have": "TOI-1011.01",
+    "came_back": true
+   },
+   "hits": 1
+  },
+  {
+   "id": "zenodo_files",
+   "name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "archive": "Zenodo",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T16:01:49Z",
+   "control": {
+    "star": "TIC 188725145",
+    "must_have": "24222273",
+    "came_back": true
+   },
+   "hits": 47
+  },
+  {
+   "id": "skydex_files",
+   "name": "the repository of Skydex",
+   "archive": "Skydex",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 7586789",
+    "must_have": "tic-7586789",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "skydex",
+   "name": "the submissions to Skydex, open and merged",
+   "archive": "Skydex",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T19:36:13Z",
+   "control": {
+    "star": "TIC 7586789",
+    "must_have": "skydex/pull/1064",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "mission_tce",
+   "name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "archive": "MAST",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-27T11:04:33Z",
+   "control": {
+    "star": "TIC 260608820",
+    "must_have": "s0001-s0096",
+    "came_back": true
+   },
+   "hits": 7
+  },
+  {
+   "id": "git_eumemic",
+   "name": "the repository eumemic/exoplanets on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "eumemic/exoplanets",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 469822077",
+    "must_have": "TIC469822077_P0.521",
+    "came_back": true
+   },
+   "hits": 5
+  },
+  {
+   "id": "git_derek",
+   "name": "the repository derek/transit-trials on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "derek/transit-trials",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T17:38:46Z",
+   "control": {
+    "star": "TIC 93716498",
+    "must_have": "ops/verdicts",
+    "came_back": true
+   },
+   "hits": 2
+  },
+  {
+   "id": "git_colindm",
+   "name": "the repository colindm/exofinder on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "colindm/exofinder",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 421334320",
+    "must_have": "checked/421334320",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "git_nrolabs",
+   "name": "the repository nrolabs/tess-open-tois on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "nrolabs/tess-open-tois",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 147950620",
+    "must_have": "exofop_toi.csv",
+    "came_back": true
+   },
+   "hits": 1
+  },
+  {
+   "id": "git_killercatfish",
+   "name": "the repository killercatfish/tess-hunt on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "killercatfish/tess-hunt",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 306990399",
+    "must_have": "ecn_summary.json",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "git_rpinho",
+   "name": "the repository rpinho/planet-hunt on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "rpinho/planet-hunt",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 144439305",
+    "must_have": "PAPER-openversions.md",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "git_aclaybrook",
+   "name": "the repository AClaybrook/tess-planet-candidates on GitHub",
+   "archive": "GitHub",
+   "kind": "list",
+   "group": "repositories of planet searches on GitHub",
+   "part": "AClaybrook/tess-planet-candidates",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 262843927",
+    "must_have": "candidates.json",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "speeds",
+   "name": "a list of stars with radial velocities from a repository on GitHub (lfinnerty/RVfitting, rv_systems.txt)",
+   "archive": "a list of stars on GitHub",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "HD 219134",
+    "must_have": "HD 219134",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "viz_k2",
+   "name": "ten published catalogues of K2 planets and candidates at VizieR",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": "published catalogues at VizieR",
+   "part": "ten of K2 planets and candidates",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars near the ecliptic are in there, and this one is 60 degrees away from it",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "K2-18",
+    "must_have": "201912552",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "viz_kepler",
+   "name": "seven published catalogues of Kepler planets, candidates and false positives at VizieR",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": "published catalogues at VizieR",
+   "part": "seven of Kepler planets, candidates and false positives",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars of the first Kepler field are in there, and this one is outside",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "Kepler-10",
+    "must_have": "J/ApJ/822/86",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "viz_tess",
+   "name": "ten published catalogues of TESS candidates, validations and false positives at VizieR",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": "published catalogues at VizieR",
+   "part": "ten of TESS candidates, validations and false positives",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-23T13:05:32Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "J/ApJS/254/39",
+    "came_back": true
+   },
+   "hits": 5
+  },
+  {
+   "id": "viz_odds",
+   "name": "published tables of FPP, NFPP and vetting scores from refereed papers at VizieR (Kunimoto 2025, Giacalone 2021, Valizadegan 2023 & 2025, Morton 2016, Crossfield 2016, Mayo 2018, Livingston 2018)",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": "published catalogues at VizieR",
+   "part": "tables of FPP, NFPP and vetting scores from refereed papers",
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T12:21:00Z",
+   "control": {
+    "star": "TOI-198",
+    "must_have": "J/AJ/170/280/table4",
+    "came_back": true
+   },
+   "hits": 2
+  },
+  {
+   "id": "viz_speeds",
+   "name": "five published catalogues of stars with precise radial velocities at VizieR (HARPS, HIRES, CARMENES)",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": "published catalogues at VizieR",
+   "part": "five of stars with precise radial velocities from HARPS, HIRES, APF and CARMENES",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-23T12:58:44Z",
+   "control": {
+    "star": "HD 10700",
+    "must_have": "J/A+A/636/A74",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "wasp_false",
+   "name": "the false positives of SuperWASP (Schanche et al. 2019)",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": "published catalogues at VizieR",
+   "part": "the false positives of SuperWASP",
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-28T03:11:22Z",
+   "control": {
+    "star": "TIC 380152938",
+    "must_have": "J000031.46+203030.6",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "eblm",
+   "name": "118 pairs of a star and a red dwarf with orbits from speeds (Triaud et al. 2017)",
+   "archive": "arXiv",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-28T03:11:22Z",
+   "control": {
+    "star": "TIC 38850860",
+    "must_have": "EBLM J0035-69",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "papers_vizier",
+   "name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "archive": "VizieR",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-23T19:27:21Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "J/ApJS/254/39",
+    "came_back": true
+   },
+   "hits": 11
+  },
+  {
+   "id": "papers_arxiv",
+   "name": "the texts of the papers on arXiv that treat many candidates of TESS, Kepler and K2, and the summaries of all others about these missions",
+   "archive": "arXiv",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T16:01:49Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "2001.00952",
+    "came_back": true
+   },
+   "hits": 2
+  },
+  {
+   "id": "notes",
+   "name": "titles and abstracts of the Research Notes of the AAS, from Crossref",
+   "archive": "Research Notes of the AAS",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TIC 22760643",
+    "must_have": "10.3847/2515-5172/ae3758",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "encyclopaedia",
+   "name": "the Extrasolar Planets Encyclopaedia",
+   "archive": "Extrasolar Planets Encyclopaedia",
+   "kind": "list",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": "2026-12-29T15:54:38Z",
+   "control": {
+    "star": "TOI-700",
+    "must_have": "TOI-700",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "exofop",
+   "name": "the ExoFOP page of the star",
+   "archive": "ExoFOP",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:30Z",
+   "as_of": null,
+   "control": {
+    "star": "TIC 233056078",
+    "must_have": "457995",
+    "came_back": false
+   },
+   "hits": 38
+  },
+  {
+   "id": "exofop_notes",
+   "name": "the observing notes of ExoFOP",
+   "archive": "ExoFOP",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:30Z",
+   "as_of": null,
+   "control": {
+    "star": "TIC 347940884",
+    "must_have": "No secondary sources were detected",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "simbad",
+   "name": "the references of SIMBAD",
+   "archive": "SIMBAD",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOT REACHED",
+   "reason": "it gave no entry, but none for the control star HD 219134 either, which must have '2015A&A...584A..72M', so that proves nothing",
+   "asked_utc": "2026-12-29T19:57:30Z",
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "2015A&A...584A..72M",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "openalex",
+   "name": "the full-text search of OpenAlex",
+   "archive": "OpenAlex",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:30Z",
+   "as_of": null,
+   "control": {
+    "star": "TOI-700",
+    "must_have": "2001.00952",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "hal",
+   "name": "the full-text search of HAL",
+   "archive": "HAL",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": null,
+   "control": {
+    "star": "TOI-700",
+    "must_have": "2001.00952",
+    "came_back": true
+   },
+   "hits": 1
+  },
+  {
+   "id": "ntrs",
+   "name": "the full-text search of the NASA Technical Reports Server",
+   "archive": "NASA Technical Reports Server",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:30Z",
+   "as_of": null,
+   "control": {
+    "star": "TOI-700",
+    "must_have": "Spitzer Confirms TOI-700 d",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "arxiv",
+   "name": "the search of arXiv in titles and abstracts",
+   "archive": "arXiv",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": null,
+   "control": {
+    "star": "TOI-700",
+    "must_have": "2001.00952",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "zenodo",
+   "name": "the search of Zenodo",
+   "archive": "Zenodo",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:58:03Z",
+   "as_of": null,
+   "control": {
+    "star": "TIC 188725145",
+    "must_have": "zenodo.24222273",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "datacite",
+   "name": "DataCite",
+   "archive": "DataCite",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOT REACHED",
+   "reason": "HTTP 500: {\"status\":400,\"title\":\"[429] {\\\"error\\\":{\\\"root_cause\\\":[],\\\"type\\\":\\\"search_phase_execution_exception\\\",\\\"rea, 8 times in a row. It is left alone for 3 more minutes",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": null,
+   "control": {
+    "star": "TIC 188725145",
+    "must_have": "zenodo.24222273",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "europe",
+   "name": "Europe PMC",
+   "archive": "Europe PMC",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:30Z",
+   "as_of": null,
+   "control": {
+    "star": "TOI-700",
+    "must_have": "rs-5161135",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "scholar",
+   "name": "Semantic Scholar",
+   "archive": "Semantic Scholar",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOT REACHED",
+   "reason": "HTTP 429: {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://w, 10 times in a row. It is left alone for 6 more minutes",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": null,
+   "control": {
+    "star": "TOI-700",
+    "must_have": "2001.00952",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "code",
+   "name": "the code search of GitHub",
+   "archive": "GitHub",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:57Z",
+   "as_of": null,
+   "control": {
+    "star": "TIC 7586789",
+    "must_have": "macrogrants/skydex",
+    "came_back": true
+   },
+   "hits": 18
+  },
+  {
+   "id": "eso",
+   "name": "the archive of the European Southern Observatory",
+   "archive": "ESO",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:44Z",
+   "as_of": null,
+   "control": {
+    "star": "L 98-59",
+    "must_have": "L98-59",
+    "came_back": true
+   },
+   "hits": 2
+  },
+  {
+   "id": "dace",
+   "name": "the public spectroscopy archive of DACE (University of Geneva)",
+   "archive": "DACE",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:09Z",
+   "as_of": null,
+   "control": {
+    "star": "L 98-59",
+    "must_have": "L 98-59",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "koa_hires",
+   "name": "the Keck Observatory Archive (HIRES)",
+   "archive": "Keck Observatory Archive",
+   "kind": "live",
+   "group": "Keck Observatory Archive",
+   "part": "HIRES",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -55 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "HR 8832",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "koa_kpf",
+   "name": "the Keck Observatory Archive (KPF)",
+   "archive": "Keck Observatory Archive",
+   "kind": "live",
+   "group": "Keck Observatory Archive",
+   "part": "KPF",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -55 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "KP.20221110",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "koa_nirspec",
+   "name": "the Keck Observatory Archive (NIRSPEC)",
+   "archive": "Keck Observatory Archive",
+   "kind": "live",
+   "group": "Keck Observatory Archive",
+   "part": "NIRSPEC",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -55 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "HD219134",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "koa_nirc2",
+   "name": "the Keck Observatory Archive (NIRC2)",
+   "archive": "Keck Observatory Archive",
+   "kind": "live",
+   "group": "Keck Observatory Archive",
+   "part": "NIRC2",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -55 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "hd219134",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "neid_neidl0",
+   "name": "the NEID archive (raw frames)",
+   "archive": "NEID",
+   "kind": "live",
+   "group": "NEID archive",
+   "part": "raw frames",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -42 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "2009481748875806976",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "neid_neidl2_all",
+   "name": "the NEID archive (reduced spectra)",
+   "archive": "NEID",
+   "kind": "live",
+   "group": "NEID archive",
+   "part": "reduced spectra",
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -42 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "2009481748875806976",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "tng",
+   "name": "the archive of the Telescopio Nazionale Galileo (HARPS-N)",
+   "archive": "TNG",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "CANNOT HOLD IT",
+   "reason": "only stars between -45 and +90 degrees of declination are in there, and this one is at -76.9",
+   "asked_utc": null,
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "HARPN",
+    "came_back": false
+   },
+   "hits": 0
+  },
+  {
+   "id": "cadc",
+   "name": "the Canadian Astronomy Data Centre (spectra of CFHT, Gemini, HST and JWST)",
+   "archive": "CADC",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:24Z",
+   "as_of": null,
+   "control": {
+    "star": "AU Mic",
+    "must_have": "SPIRou",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "surveys",
+   "name": "surveys and catalogues of double and variable stars at VizieR (GALAH, APOGEE, RAVE, LAMOST, SB9, WDS, VSX, GCVS and six more)",
+   "archive": "VizieR",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "FOUND",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:10Z",
+   "as_of": null,
+   "control": {
+    "star": "EPIC 249865296",
+    "must_have": "J/MNRAS/506/150/stars",
+    "came_back": true
+   },
+   "hits": 1
+  },
+  {
+   "id": "around",
+   "name": "variable stars and pairs of stars around it whose light can reach it, compared by period (VSX, Gaia DR3, ZTF, Prsa, Kostov and Kirk)",
+   "archive": "VizieR",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": true,
+   "state": "NOTHING",
+   "reason": "",
+   "asked_utc": "2026-12-29T19:57:38Z",
+   "as_of": null,
+   "control": {
+    "star": "TIC 372922994",
+    "must_have": "Gaia DR3 2019575437472375552",
+    "came_back": true
+   },
+   "hits": 0
+  },
+  {
+   "id": "gemini",
+   "name": "the Gemini Observatory Archive",
+   "archive": "Gemini",
+   "kind": "live",
+   "group": null,
+   "part": null,
+   "must": false,
+   "state": "NOT REACHED",
+   "reason": "HTTP 403",
+   "asked_utc": "2026-12-29T19:57:29Z",
+   "as_of": null,
+   "control": {
+    "star": "HD 219134",
+    "must_have": "HD219134",
+    "came_back": false
+   },
+   "hits": 0
+  }
+ ],
+ "hits": [
+  {
+   "source": "nea_toi",
+   "source_name": "the table of TESS project candidates of the NASA Exoplanet Archive",
+   "id": "toi.csv:11",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select%20toi%2Ctid%2Cctoi_alias%2Ctfopwg_disp%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandep%2Cpl_rade%2Cra%2Cdec%2Ctoi_created%2Crowupdate%20from%20toi",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "exofop_toi",
+   "source_name": "the TOI table of ExoFOP",
+   "id": "download_toi.php.csv:1058",
+   "url": "https://exofop.ipac.caltech.edu/tess/download_toi.php?sort=toi&output=csv",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "raven",
+   "source_name": "the tables of the RAVEN validation of TESS candidates (Lafarga et al. 2026)",
+   "id": "19661443/vet_table.csv:2016",
+   "title": "Online material for article Automatic search for transiting planets in TESS-SPOC FFIs with RAVEN: over 100 newly validated planets and over 2000 vetted candidates",
+   "url": "https://zenodo.org/records/19661443",
+   "period": 5.308176400558812,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "raven",
+   "source_name": "the tables of the RAVEN validation of TESS candidates (Lafarga et al. 2026)",
+   "id": "19661443/nsfp09_table.csv:13463",
+   "title": "Online material for article Automatic search for transiting planets in TESS-SPOC FFIs with RAVEN: over 100 newly validated planets and over 2000 vetted candidates",
+   "url": "https://zenodo.org/records/19661443",
+   "period": 5.308176400558812,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "auto_fpp",
+   "source_name": "the auto-fpp catalogue",
+   "id": "catalog.jsonl:.5",
+   "url": "https://auto-fpp.com/",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name",
+   "text": "{\"target_ref\": \"TOI-1056.01\", \"tic_id\": 421894914, \"status\": \"prepared\", \"period_days\": 5.30795065970583, \"depth_ppm\": 391.383093422106, \"stellar_teff_k\": 6124.3, \"tess_mag\": 9.6663, \"planet_radius_rearth\": 3.04869279281879, \"latest_fpp_mean\": 0.029536321160775664, \"latest_nfpp_mean\": 1.0410494820936948e-09, \"has_contrast_curve\": 0, \"compute_attempt_count\": 0, \"vetting_outcome\": \"passed\", \"tfopwg_disposition\": \"PC\", \"unresolved_companion_count\": 0, \"ruwe\": 1.0302962064743042, \"kind\": \"eligible\", \"ra_deg\": 339.25870833333335, \"dec_deg\": -76.91760555555555}"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25568386/EmirhanSaral1903/OrbitScope-v4.8.1.zip/EmirhanSaral1903-OrbitScope-fc1368a/data/toi-pc.csv:13",
+   "title": "OrbitScope: an exoplanet transit search and vetting workbench for TESS and Kepler light curves",
+   "url": "https://zenodo.org/records/25568386",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25532749/pc_ranking_no_known.csv:1827",
+   "title": "Two frozen machine-learning rankings of 4,828 unresolved TESS planet candidates, for a prospective test",
+   "url": "https://zenodo.org/records/25532749",
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25532749/pc_ranking.csv:2141",
+   "title": "Two frozen machine-learning rankings of 4,828 unresolved TESS planet candidates, for a prospective test",
+   "url": "https://zenodo.org/records/25532749",
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25446286/miguelalexsantacruz-bit/TESS-Gaia-TOI-Hybrid-v1.1.0.zip/miguelalexsantacruz-bit-TESS-Gaia-TOI-Hybrid-b1b0ba2/06_paper/catalog/toi_hybrid_v5_gaia_dr4_catalog_v4.mrt@54549",
+   "title": "TESS-Gaia-TOI-Hybrid: Ephemeris-Conditioned Sub-Pixel Attribution of Crowded TESS Planetary Candidates with Gaia DR4",
+   "url": "https://zenodo.org/records/25446286",
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25446286/miguelalexsantacruz-bit/TESS-Gaia-TOI-Hybrid-v1.1.0.zip/miguelalexsantacruz-bit-TESS-Gaia-TOI-Hybrid-b1b0ba2/06_paper/catalog/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:182",
+   "title": "TESS-Gaia-TOI-Hybrid: Ephemeris-Conditioned Sub-Pixel Attribution of Crowded TESS Planetary Candidates with Gaia DR4",
+   "url": "https://zenodo.org/records/25446286",
+   "period": 5.308,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25446210/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:182",
+   "title": "Prioritizing Crowded TESS Planetary Candidates with Ephemeris-Conditioned Sub-Pixel Attribution and Gaia DR4 Variability",
+   "url": "https://zenodo.org/records/25446210",
+   "period": 5.308,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25446210/toi_hybrid_v5_gaia_dr4_catalog_v4.mrt@54549",
+   "title": "Prioritizing Crowded TESS Planetary Candidates with Ephemeris-Conditioned Sub-Pixel Attribution and Gaia DR4 Variability",
+   "url": "https://zenodo.org/records/25446210",
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25446210/TESS_Gaia_TOI_Hybrid_code_checkpoints_snapshot_v1.1.0.zip/06_paper/catalog/toi_hybrid_v5_gaia_dr4_catalog_v4.mrt@54549",
+   "title": "Prioritizing Crowded TESS Planetary Candidates with Ephemeris-Conditioned Sub-Pixel Attribution and Gaia DR4 Variability",
+   "url": "https://zenodo.org/records/25446210",
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25446210/TESS_Gaia_TOI_Hybrid_code_checkpoints_snapshot_v1.1.0.zip/06_paper/catalog/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:182",
+   "title": "Prioritizing Crowded TESS Planetary Candidates with Ephemeris-Conditioned Sub-Pixel Attribution and Gaia DR4 Variability",
+   "url": "https://zenodo.org/records/25446210",
+   "period": 5.308,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25430916/toi_hosts_master.csv:2871",
+   "title": "Stellar companions within ~3 au of TESS Objects of Interest: a matched-control census with Gaia DR4",
+   "url": "https://zenodo.org/records/25430916",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25430916/paper_tess_companions_reproducibility.zip/matching_pool.csv:1732",
+   "title": "Stellar companions within ~3 au of TESS Objects of Interest: a matched-control census with Gaia DR4",
+   "url": "https://zenodo.org/records/25430916",
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25290507/habitability-leakage-audit (1).zip/habitability-leakage-audit/data/toi.csv:81",
+   "title": "False Perfection in Exoplanet Habitability Classification: A Circularity Audit of Machine-Learning Studies on NASA Kepler and TESS Catalogs",
+   "url": "https://zenodo.org/records/25290507",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25223459/Exp7_Zenodo_package.zip/exp7_gaia_dr4_tess/stage0/toi_snapshot.csv:1058",
+   "title": "Giant planet candidates from Gaia DR4 transit candidates checked with TESS: data and code",
+   "url": "https://zenodo.org/records/25223459",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25161944/resonant-chain-sequence-search-2026-v1.0.zip/resonant-chain-sequence-search-2026/results/planets_toi.csv:1058",
+   "title": "Integer-sequence period chains in known multi-planet systems: a pre-registered search (SETI Commons cg2-exoarchive-resonant-chain-integer-sequences)",
+   "url": "https://zenodo.org/records/25161944",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "24857121/toi_dr4_binaries_v1.zip/toi_dr4_binaries_v1/data/toi_used.csv:1015",
+   "title": "TESS planet candidates with Gaia DR4 binary orbits at the transit period (data and code)",
+   "url": "https://zenodo.org/records/24857121",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "24842351/toi_cp.csv:19",
+   "title": "A cross-source consistency audit of exoplanet catalogs: NASA Exoplanet Archive vs. exoplanet.eu vs. TESS TOI",
+   "url": "https://zenodo.org/records/24842351",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23680714/planodia_s27_candidates.csv:839551",
+   "title": "Planodia transit search: TESS sector 27 (raw results and candidates)",
+   "url": "https://zenodo.org/records/23680714",
+   "period": 5.30718,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23680714/planodia_s27_candidates.csv:839552",
+   "title": "Planodia transit search: TESS sector 27 (raw results and candidates)",
+   "url": "https://zenodo.org/records/23680714",
+   "period": 2.65346,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23680714/planodia_s27_candidates.csv:839553",
+   "title": "Planodia transit search: TESS sector 27 (raw results and candidates)",
+   "url": "https://zenodo.org/records/23680714",
+   "period": 12.22051,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23680714/planodia_s27_candidates.csv:839554",
+   "title": "Planodia transit search: TESS sector 27 (raw results and candidates)",
+   "url": "https://zenodo.org/records/23680714",
+   "period": 5.30718,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23680714/planodia_s27_candidates.csv:839555",
+   "title": "Planodia transit search: TESS sector 27 (raw results and candidates)",
+   "url": "https://zenodo.org/records/23680714",
+   "period": 2.65346,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23680714/planodia_s27_candidates.csv:839556",
+   "title": "Planodia transit search: TESS sector 27 (raw results and candidates)",
+   "url": "https://zenodo.org/records/23680714",
+   "period": 12.22051,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23675369/exoplanet_ai_code_v1.0.zip/exoplanet_ai_code/exoplanet_ai/training_data/TOI_2026.07.27_01.40.50.csv@36466",
+   "title": "NASA Exoplanet AI: Classifying Kepler, K2 and TESS Candidates with a Neural Network Built from Scratch.",
+   "url": "https://zenodo.org/records/23675369",
+   "by": "number"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "22960778/lctriage_catalogue_sector01_2.0.0.csv:9960",
+   "title": "An anomaly-ranked catalogue of TESS sector 1 two-minute cadence light curves",
+   "url": "https://zenodo.org/records/22960778",
+   "period": 0.18159628051142968,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "19708949/high_confidence_candidates.csv:938",
+   "title": "ExoNet TESS High-Confidence Planet Candidate Catalog (arXiv:2604.15560) - Version 2.0",
+   "url": "https://zenodo.org/records/19708949",
+   "period": 5.308,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "19661443/vet_table.csv:2016",
+   "title": "Online material for article Automatic search for transiting planets in TESS-SPOC FFIs with RAVEN: over 100 newly validated planets and over 2000 vetted candidates",
+   "url": "https://zenodo.org/records/19661443",
+   "period": 5.308176400558812,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "19661443/nsfp09_table.csv:13463",
+   "title": "Online material for article Automatic search for transiting planets in TESS-SPOC FFIs with RAVEN: over 100 newly validated planets and over 2000 vetted candidates",
+   "url": "https://zenodo.org/records/19661443",
+   "period": 5.308176400558812,
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25243730/gaia-dr4-accreted-halo-planets-2026-v1.0.0.zip/data/all_6d_kinematics.csv:10338",
+   "title": "Gaia DR4 x TESS Accreted-Halo (Extragalactic-Origin) Transiting Planet Census",
+   "url": "https://zenodo.org/records/25243730",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23751525/kalafatis-2026-validated-exoplanets-code.zip/raw/toi2.csv:81",
+   "title": "Validated, Not Confirmed: The Track Record of Statistically Validated Exoplanets",
+   "url": "https://zenodo.org/records/23751525",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23751525/kalafatis-2026-validated-exoplanets-code.zip/raw/toi.csv:81",
+   "title": "Validated, Not Confirmed: The Track Record of Statistically Validated Exoplanets",
+   "url": "https://zenodo.org/records/23751525",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23424981/shporer/autottv-v1.0.2.zip/shporer-autottv-338e3b9/toi_catalog_240226.csv:1056",
+   "title": "AutoTTV: automated transit-timing pipeline for TESS, v1.0.2",
+   "url": "https://zenodo.org/records/23424981",
+   "period": 5.30795066,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23003419/lctriage-1.2.0.zip/lctriage-1.2.0/config/targets/sector13_common_with_s01.csv@52482",
+   "title": "lctriage: triage of light-curve anomaly rankings with measured completeness and reliability (formerly Atlas Robuste)",
+   "url": "https://zenodo.org/records/23003419",
+   "by": "number"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23003419/lctriage-1.2.0.zip/lctriage-1.2.0/config/targets/sector27_common_with_s01.csv@32570",
+   "title": "lctriage: triage of light-curve anomaly rankings with measured completeness and reliability (formerly Atlas Robuste)",
+   "url": "https://zenodo.org/records/23003419",
+   "by": "number"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23003419/Z1_logiciel_v1.2.0_KIT.zip/Z1_logiciel_v1.2.0/lctriage-1.2.0.zip/lctriage-1.2.0/config/targets/sector13_common_with_s01.csv@52482",
+   "title": "lctriage: triage of light-curve anomaly rankings with measured completeness and reliability (formerly Atlas Robuste)",
+   "url": "https://zenodo.org/records/23003419",
+   "by": "number"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "23003419/Z1_logiciel_v1.2.0_KIT.zip/Z1_logiciel_v1.2.0/lctriage-1.2.0.zip/lctriage-1.2.0/config/targets/sector27_common_with_s01.csv@32570",
+   "title": "lctriage: triage of light-curve anomaly rankings with measured completeness and reliability (formerly Atlas Robuste)",
+   "url": "https://zenodo.org/records/23003419",
+   "by": "number"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "18355195/nasa/ExoMiner-v2.0.0-arxiv.zip/nasa-ExoMiner-a11538f/exominer_vetting_pc_catalog_dash-render-web-app/data/exominer_vetting_tess-spoc-2-min-s1s67_dashtable_dvm-url_scoregt0.1.csv:2703",
+   "title": "nasa/ExoMiner: ExoMiner++ 2.0: Vetting TESS Full-Frame Image Transit Signals (arXiv preprint)",
+   "url": "https://zenodo.org/records/18355195",
+   "period": 5.308,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "18355195/nasa/ExoMiner-v2.0.0-arxiv.zip/nasa-ExoMiner-a11538f/exominer_vetting_pc_catalog_dash-render-web-app/data/exominer_vetting_tess-spoc-2-min-s1s67_dashtable_dvm-url_scoregt0.1.csv:6546",
+   "title": "nasa/ExoMiner: ExoMiner++ 2.0: Vetting TESS Full-Frame Image Transit Signals (arXiv preprint)",
+   "url": "https://zenodo.org/records/18355195",
+   "period": 5.311,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "18355195/nasa/ExoMiner-v2.0.0-arxiv.zip/nasa-ExoMiner-a11538f/exominer_vetting_pc_catalog_dash-render-web-app/data/exominer_vetting_tess-spoc-2-min-s1s67_dashtable_dvm-url_scoregt0.1.csv:7401",
+   "title": "nasa/ExoMiner: ExoMiner++ 2.0: Vetting TESS Full-Frame Image Transit Signals (arXiv preprint)",
+   "url": "https://zenodo.org/records/18355195",
+   "period": 5.308,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "18355195/nasa/ExoMiner-v2.0.0-arxiv.zip/nasa-ExoMiner-a11538f/exominer_vetting_pc_catalog_dash-render-web-app/data/exominer_vetting_tess-spoc-2-min-s1s67_dashtable_dvm-url_scoregt0.1.csv:8170",
+   "title": "nasa/ExoMiner: ExoMiner++ 2.0: Vetting TESS Full-Frame Image Transit Signals (arXiv preprint)",
+   "url": "https://zenodo.org/records/18355195",
+   "period": 5.308,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "18355195/nasa/ExoMiner-v2.0.0-arxiv.zip/nasa-ExoMiner-a11538f/exominer_vetting_pc_catalog_dash-render-web-app/data/exominer_vetting_tess-spoc-2-min-s1s67_dashtable_dvm-url_scoregt0.1.csv:10119",
+   "title": "nasa/ExoMiner: ExoMiner++ 2.0: Vetting TESS Full-Frame Image Transit Signals (arXiv preprint)",
+   "url": "https://zenodo.org/records/18355195",
+   "period": 5.308,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "15660705/TOI_InputCatalog_May2025.csv:1053",
+   "title": "Data for: A New Approach to Compiling Exoatmospheric Target Lists And Quantifying the Ground-Based Resources Needed to Vet Them (Burt et al. 2025)",
+   "url": "https://zenodo.org/records/15660705",
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.1,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "15660705/Full_Amenable_Target_List.csv:237",
+   "title": "Data for: A New Approach to Compiling Exoatmospheric Target Lists And Quantifying the Ground-Based Resources Needed to Vet Them (Burt et al. 2025)",
+   "url": "https://zenodo.org/records/15660705",
+   "arcsec": 0.1,
+   "by": "place"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "15660705/TEV_InputCatalog_May2025.csv@68627",
+   "title": "Data for: A New Approach to Compiling Exoatmospheric Target Lists And Quantifying the Ground-Based Resources Needed to Vet Them (Burt et al. 2025)",
+   "url": "https://zenodo.org/records/15660705",
+   "by": "number"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25645510/FelipeBeltranING/lost-transits-v1.1.1.zip/FelipeBeltranING-lost-transits-602dba7/data/snapshot/toi.csv:11",
+   "title": "lost-transits: TESS candidates whose ephemerides will not survive to 2030",
+   "url": "https://zenodo.org/records/25645510",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25645510/FelipeBeltranING/lost-transits-v1.1.1.zip/FelipeBeltranING-lost-transits-602dba7/results/propagated.csv:8",
+   "title": "lost-transits: TESS candidates whose ephemerides will not survive to 2030",
+   "url": "https://zenodo.org/records/25645510",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25760120/klucilla/old-light-v2026.12.zip/klucilla-old-light-2cec8b0/modules/planets/snapshot/exofop.csv:1058",
+   "title": "Old Light: a search for what nobody noticed in old photos and public data",
+   "url": "https://zenodo.org/records/25760120",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "zenodo_files",
+   "source_name": "the deposits on Zenodo about TESS, Kepler and K2 planets, with the files attached to those since 2024 (up to 20 MB each)",
+   "id": "25752311/Perfect_Total_Solar_Eclipses_HWO_v1_0_0_Zenodo.zip/holdout_sealed/h2a_toi_unseen_sealed.csv:2",
+   "title": "Density-Ratio Constraints, Tidal Temporal-Occupancy Envelopes, and Out-of-Sample Catalog Census of Perfect Total Solar Eclipses on Temperate Worlds",
+   "url": "https://zenodo.org/records/25752311",
+   "period": 5.3079507,
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2018206190142-s0001-s0001_dvr-tcestats.csv:1391",
+   "title": "the mission's own search of the sectors 2018206190142 to 1",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2018206190142-s0001-s0001_dvr-tcestats.csv",
+   "period": 5.3075,
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2018206190142-s0001-s0013_dvr-tcestats.csv:5582",
+   "title": "the mission's own search of the sectors 2018206190142 to 1",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2018206190142-s0001-s0013_dvr-tcestats.csv",
+   "period": 5.30759,
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2018206190142-s0001-s0036_dvr-tcestats.csv:11601",
+   "title": "the mission's own search of the sectors 2018206190142 to 1",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2018206190142-s0001-s0036_dvr-tcestats.csv",
+   "period": 5.30799,
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2018206190142-s0001-s0069_dvr-tcestats.csv:5542",
+   "title": "the mission's own search of the sectors 2018206190142 to 1",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2018206190142-s0001-s0069_dvr-tcestats.csv",
+   "period": 5.30795,
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2018206190142-s0001-s0096_dvr-tcestats.csv:9487",
+   "title": "the mission's own search of the sectors 2018206190142 to 1",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2018206190142-s0001-s0096_dvr-tcestats.csv",
+   "period": 5.30797,
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2019170095531-s0013-s0013_dvr-tcestats.csv:1305",
+   "title": "the mission's own search of the sectors 2019170095531 to 13",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2019170095531-s0013-s0013_dvr-tcestats.csv",
+   "period": 5.30596,
+   "by": "name"
+  },
+  {
+   "source": "mission_tce",
+   "source_name": "the mission's own searches of TESS (every dip that they found, candidate or not)",
+   "id": "tess2023182031434-s0067-s0067_dvr-tcestats.csv:1224",
+   "title": "the mission's own search of the sectors 2023182031434 to 67",
+   "url": "https://archive.stsci.edu/missions/tess/catalogs/tce/tess2023182031434-s0067-s0067_dvr-tcestats.csv",
+   "period": 5.3109,
+   "by": "name"
+  },
+  {
+   "source": "git_eumemic",
+   "source_name": "the repository eumemic/exoplanets on GitHub",
+   "id": "results_public/all_signals_toi_hosts.csv:12307",
+   "url": "https://github.com/eumemic/exoplanets/blob/e2eee928fd62/results_public/all_signals_toi_hosts.csv.gz",
+   "period": 23.240359899926347,
+   "by": "name"
+  },
+  {
+   "source": "git_eumemic",
+   "source_name": "the repository eumemic/exoplanets on GitHub",
+   "id": "results_public/all_signals_toi_hosts.csv:12308",
+   "url": "https://github.com/eumemic/exoplanets/blob/e2eee928fd62/results_public/all_signals_toi_hosts.csv.gz",
+   "period": 3.2040899631392703,
+   "by": "name"
+  },
+  {
+   "source": "git_eumemic",
+   "source_name": "the repository eumemic/exoplanets on GitHub",
+   "id": "results_public/all_signals_long_toi_hosts.csv:5209",
+   "url": "https://github.com/eumemic/exoplanets/blob/e2eee928fd62/results_public/all_signals_long_toi_hosts.csv.gz",
+   "period": 72.98376842279087,
+   "by": "name"
+  },
+  {
+   "source": "git_eumemic",
+   "source_name": "the repository eumemic/exoplanets on GitHub",
+   "id": "results_public/all_signals_long_toi_hosts.csv:5210",
+   "url": "https://github.com/eumemic/exoplanets/blob/e2eee928fd62/results_public/all_signals_long_toi_hosts.csv.gz",
+   "period": 85.6307086243445,
+   "by": "name"
+  },
+  {
+   "source": "git_eumemic",
+   "source_name": "the repository eumemic/exoplanets on GitHub",
+   "id": "results_public/all_signals_long_toi_hosts.csv:5211",
+   "url": "https://github.com/eumemic/exoplanets/blob/e2eee928fd62/results_public/all_signals_long_toi_hosts.csv.gz",
+   "period": 22.12964906208086,
+   "by": "name"
+  },
+  {
+   "source": "git_derek",
+   "source_name": "the repository derek/transit-trials on GitHub",
+   "id": "searches/TTS-0243/data/toi_upload.csv:725",
+   "url": "https://github.com/derek/transit-trials/blob/82065dddd2d5/searches/TTS-0243/data/toi_upload.csv",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "git_derek",
+   "source_name": "the repository derek/transit-trials on GitHub",
+   "id": "searches/TTS-0005/data/toi_used.csv:1057",
+   "url": "https://github.com/derek/transit-trials/blob/82065dddd2d5/searches/TTS-0005/data/toi_used.csv",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "git_nrolabs",
+   "source_name": "the repository nrolabs/tess-open-tois on GitHub",
+   "id": "data/catalogs/exofop_toi.csv:1057",
+   "url": "https://github.com/nrolabs/tess-open-tois/blob/36658f4ca776/data/catalogs/exofop_toi.csv",
+   "period": 5.30795065970583,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "viz_tess",
+   "source_name": "ten published catalogues of TESS candidates, validations and false positives at VizieR",
+   "id": "J/AJ/161/24/table7.tsv:223",
+   "title": "TRICERATOPS predictions for 384 TOIs (Giacalone+, 2021)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/161/24/table7",
+   "period": 5.31,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "viz_tess",
+   "source_name": "ten published catalogues of TESS candidates, validations and false positives at VizieR",
+   "id": "J/ApJS/254/39/table2.tsv:1009",
+   "title": "Exoplanet candidates from TESS first 2yr obs (Guerrero+, 2021)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/ApJS/254/39/table2",
+   "period": 5.307589,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.1,
+   "by": "name"
+  },
+  {
+   "source": "viz_tess",
+   "source_name": "ten published catalogues of TESS candidates, validations and false positives at VizieR",
+   "id": "J/AJ/171/23/table1.tsv:7042",
+   "title": "Gaia-Kepler-TESS host stellar properties catalog (Berger+, 2026)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/171/23/table1",
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "viz_tess",
+   "source_name": "ten published catalogues of TESS candidates, validations and false positives at VizieR",
+   "id": "J/AJ/171/23/table3.tsv:7026",
+   "title": "Gaia-Kepler-TESS host stellar properties catalog (Berger+, 2026)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/171/23/table3",
+   "by": "name"
+  },
+  {
+   "source": "viz_tess",
+   "source_name": "ten published catalogues of TESS candidates, validations and false positives at VizieR",
+   "id": "J/AJ/171/23/table5.tsv:4986",
+   "title": "Gaia-Kepler-TESS host stellar properties catalog (Berger+, 2026)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/171/23/table5",
+   "period": 5.307989,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "viz_odds",
+   "source_name": "published tables of FPP, NFPP and vetting scores from refereed papers at VizieR (Kunimoto 2025, Giacalone 2021, Valizadegan 2023 & 2025, Morton 2016, Crossfield 2016, Mayo 2018, Livingston 2018)",
+   "id": "J/AJ/161/24/table7.tsv:223",
+   "title": "TRICERATOPS predictions for 384 TOIs (Giacalone+, 2021)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/161/24/table7",
+   "period": 5.31,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "viz_odds",
+   "source_name": "published tables of FPP, NFPP and vetting scores from refereed papers at VizieR (Kunimoto 2025, Giacalone 2021, Valizadegan 2023 & 2025, Morton 2016, Crossfield 2016, Mayo 2018, Livingston 2018)",
+   "id": "J/AJ/170/287/table14.tsv:772",
+   "title": "2min TESS data vetting with Exominer++ (Valizadegan+, 2025)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/170/287/table14",
+   "period": 5.307988644,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/MNRAS/512/L60/table1",
+   "title": "The flaring TESS Objects of Interest flare rates for all two-minute cadence TESS planet candidates",
+   "year": "2022",
+   "url": "https://ui.adsabs.harvard.edu/abs/2022MNRAS.512L..60H",
+   "doi": "10.1093/mnrasl/slac024",
+   "period": 5.31,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/AJ/165/95/table2",
+   "title": "Identifying Exoplanets with Deep Learning. V. Improved Light-curve Classification for TESS Full-frame Image Observations",
+   "year": "2023",
+   "url": "https://ui.adsabs.harvard.edu/abs/2023AJ....165...95T",
+   "doi": "10.3847/1538-3881/acad85",
+   "period": 5.307532,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/AJ/162/192/table1",
+   "title": "SOAR TESS survey. II. The impact of stellar companions on planetary populations",
+   "year": "2021",
+   "url": "https://ui.adsabs.harvard.edu/abs/2021AJ....162..192Z",
+   "doi": "10.3847/1538-3881/ac17f6",
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/ApJS/250/20/table4",
+   "title": "A search for rotation periods in 1000 TESS objects of interest",
+   "year": "2020",
+   "url": "https://ui.adsabs.harvard.edu/abs/2020ApJS..250...20C",
+   "doi": "10.3847/1538-4365/aba73f",
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/AJ/161/24/table7",
+   "title": "Vetting of 384 TESS objects of interest with TRICERATOPS and statistical validation of 12 planet candidates",
+   "year": "2021",
+   "url": "https://ui.adsabs.harvard.edu/abs/2021AJ....161...24G",
+   "doi": "10.3847/1538-3881/abc6af",
+   "period": 5.31,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/A+A/639/A35/tablec2",
+   "title": "The correlation between photometric variability and radial velocity jitter. Based on TESS and HARPS observations",
+   "year": "2020",
+   "url": "https://ui.adsabs.harvard.edu/abs/2020A%26A...639A..35H",
+   "doi": "10.1051/0004-6361/202038035",
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/AJ/156/82/table5",
+   "title": "Quantifying the observational effort required for the radial velocity characterization of TESS planets",
+   "year": "2018",
+   "url": "https://ui.adsabs.harvard.edu/abs/2018AJ....156...82C",
+   "doi": "10.3847/1538-3881/aacea9",
+   "period": 0.701,
+   "arcsec": 303941.0,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/AJ/156/82/table6",
+   "title": "Quantifying the observational effort required for the radial velocity characterization of TESS planets",
+   "year": "2018",
+   "url": "https://ui.adsabs.harvard.edu/abs/2018AJ....156...82C",
+   "doi": "10.3847/1538-3881/aacea9",
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/ApJS/254/39/table2",
+   "title": "The TESS Objects of Interest Catalog from the TESS Prime Mission",
+   "year": "2021",
+   "url": "https://ui.adsabs.harvard.edu/abs/2021ApJS..254...39G",
+   "doi": "10.3847/1538-4365/abefe1",
+   "period": 5.307589,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.1,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/A+A/633/A53/tceclass",
+   "title": "Rapid classification of TESS planet candidates with convolutional neural networks",
+   "year": "2020",
+   "url": "https://ui.adsabs.harvard.edu/abs/2020A%26A...633A..53O",
+   "doi": "10.1051/0004-6361/201935345",
+   "planets": [
+    "0"
+   ],
+   "arcsec": 0.1,
+   "by": "name"
+  },
+  {
+   "source": "papers_vizier",
+   "source_name": "the tables at VizieR of the papers about planets and about TESS, Kepler and K2 (up to 30,000 rows each, and 120,000 where they are about candidates), and the titles of all its catalogues",
+   "id": "J/AJ/170/216/fig3",
+   "title": "A new approach to compiling exoatmospheric target lists and quantifying the ground-based resources needed to vet them",
+   "year": "2025",
+   "url": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..216B",
+   "doi": "10.3847/1538-3881/adf5ba",
+   "period": 5.30795066,
+   "planets": [
+    "01"
+   ],
+   "arcsec": 0.1,
+   "by": "name"
+  },
+  {
+   "source": "papers_arxiv",
+   "source_name": "the texts of the papers on arXiv that treat many candidates of TESS, Kepler and K2, and the summaries of all others about these missions",
+   "id": "arXiv:2002.00691",
+   "title": "Vetting of 384 TESS Objects of Interest with TRICERATOPS and Statistical Validation of 12 Planet Candidates",
+   "year": "2020",
+   "url": "https://arxiv.org/abs/2002.00691",
+   "doi": "10.3847/1538-3881/abc6af",
+   "arxiv": "2002.00691",
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "papers_arxiv",
+   "source_name": "the texts of the papers on arXiv that treat many candidates of TESS, Kepler and K2, and the summaries of all others about these missions",
+   "id": "arXiv:2005.10105",
+   "title": "The correlation between photometric variability and radial velocity jitter, based on TESS and HARPS observations",
+   "year": "2020",
+   "url": "https://arxiv.org/abs/2005.10105",
+   "doi": "10.1051/0004-6361/202038035",
+   "arxiv": "2005.10105",
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "exofop",
+   "source_name": "the ExoFOP page of the star",
+   "id": "tois TOI 1056.01",
+   "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=421894914",
+   "says": "TOI TOI 1056.01: PC",
+   "planets": [
+    "01"
+   ],
+   "by": "name"
+  },
+  {
+   "source": "hal",
+   "source_name": "the full-text search of HAL",
+   "id": "https://hal.science/tel-02276546v1",
+   "title": "Le copyleft appliqué à la création hors logiciel. Une reformulation des données culturelles ?",
+   "year": "2011",
+   "url": "https://hal.science/tel-02276546v1",
+   "by": "not seen"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "ubunbun18/Astro_Transit_GPU/sector1_full.csv",
+   "title": "ubunbun18/Astro_Transit_GPU: sector1_full.csv",
+   "url": "https://github.com/ubunbun18/Astro_Transit_GPU/blob/819e5221f1b60972fb1fbe219f8ce479c776148d/sector1_full.csv",
+   "by": "name",
+   "repository": "ubunbun18/Astro_Transit_GPU"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "nasvin2003/ExoVision/data/star_archive.csv",
+   "title": "nasvin2003/ExoVision: data/star_archive.csv",
+   "url": "https://github.com/nasvin2003/ExoVision/blob/cf28699242e54f140c6e2630af62bd06b3025884/data/star_archive.csv",
+   "by": "name",
+   "repository": "nasvin2003/ExoVision"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "LiamS57/cse532-project/valid_tics_master.csv",
+   "title": "LiamS57/cse532-project: valid_tics_master.csv",
+   "url": "https://github.com/LiamS57/cse532-project/blob/e6e2df7583d3af0709d5c57fb5e83e0dd52e0250/valid_tics_master.csv",
+   "by": "name",
+   "repository": "LiamS57/cse532-project"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "ruvnet/RuVector/examples/data/discoveries/swarm_tess_candidates.json",
+   "title": "ruvnet/RuVector: examples/data/discoveries/swarm_tess_candidates.json",
+   "url": "https://github.com/ruvnet/RuVector/blob/c0efb6dbd819c356f750f6578c7955f241946b70/examples/data/discoveries/swarm_tess_candidates.json",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "ruvnet/RuVector"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "mariyaholic/ad_astra/reports/handback-cloud-e477f98068694e55/REPORT.md",
+   "title": "mariyaholic/ad_astra: reports/handback-cloud-e477f98068694e55/REPORT.md",
+   "url": "https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-e477f98068694e55/REPORT.md",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "mariyaholic/ad_astra"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "AmjadAAYD/exoplanet-transit-detection/docs/discovery_table.csv",
+   "title": "AmjadAAYD/exoplanet-transit-detection: docs/discovery_table.csv",
+   "url": "https://github.com/AmjadAAYD/exoplanet-transit-detection/blob/9fb6dc765143ea1085c53a85c257decf3443ea3b/docs/discovery_table.csv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "AmjadAAYD/exoplanet-transit-detection"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "pearsonkyle/Exoplanet-Science-Lab-data/survey/site/systems/421894914.json",
+   "title": "pearsonkyle/Exoplanet-Science-Lab-data: survey/site/systems/421894914.json",
+   "url": "https://github.com/pearsonkyle/Exoplanet-Science-Lab-data/blob/ea421c4e893610ddc263bcd9c240d2944405c323/survey/site/systems/421894914.json",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "pearsonkyle/Exoplanet-Science-Lab-data"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "Nicu2806/astromap-ai/artifacts/validation_1000_report.html",
+   "title": "Nicu2806/astromap-ai: artifacts/validation_1000_report.html",
+   "url": "https://github.com/Nicu2806/astromap-ai/blob/20299a7ee42801f34a4439df21f65872ea815be3/artifacts/validation_1000_report.html",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "Nicu2806/astromap-ai"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "danayaptangco/tess_demographics/control_sample/gaia_CTL.ipynb",
+   "title": "danayaptangco/tess_demographics: control_sample/gaia_CTL.ipynb",
+   "url": "https://github.com/danayaptangco/tess_demographics/blob/2a1789f83b27ddde072813f543c7d4fc68d7d6d7/control_sample/gaia_CTL.ipynb",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "danayaptangco/tess_demographics"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "leonelcnr/SPACE-APP/datos_Tess.csv",
+   "title": "leonelcnr/SPACE-APP: datos_Tess.csv",
+   "url": "https://github.com/leonelcnr/SPACE-APP/blob/6acd855eb2caf85e6bb55ec1e2c694939e05d7ed/datos_Tess.csv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "leonelcnr/SPACE-APP"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "mariyaholic/ad_astra/reports/handback-cloud-e477f98068694e55/sky_record.json",
+   "title": "mariyaholic/ad_astra: reports/handback-cloud-e477f98068694e55/sky_record.json",
+   "url": "https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-e477f98068694e55/sky_record.json",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "mariyaholic/ad_astra"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "Nicu2806/astromap-ai/artifacts/validation_1000_results.csv",
+   "title": "Nicu2806/astromap-ai: artifacts/validation_1000_results.csv",
+   "url": "https://github.com/Nicu2806/astromap-ai/blob/20299a7ee42801f34a4439df21f65872ea815be3/artifacts/validation_1000_results.csv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "Nicu2806/astromap-ai"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "mariyaholic/ad_astra/reports/handback-cloud-e477f98068694e55/INGEST.json",
+   "title": "mariyaholic/ad_astra: reports/handback-cloud-e477f98068694e55/INGEST.json",
+   "url": "https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-e477f98068694e55/INGEST.json",
+   "by": "name",
+   "repository": "mariyaholic/ad_astra"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "ChanithW/J26-DS-319/sub04/data/processed/training_v12.csv",
+   "title": "ChanithW/J26-DS-319: sub04/data/processed/training_v12.csv",
+   "url": "https://github.com/ChanithW/J26-DS-319/blob/71c4720320f5c415488b1739e41ef70c81655f85/sub04/data/processed/training_v12.csv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "ChanithW/J26-DS-319"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "ChanithW/J26-DS-319/sub04/data/processed/training_v12_dose.csv",
+   "title": "ChanithW/J26-DS-319: sub04/data/processed/training_v12_dose.csv",
+   "url": "https://github.com/ChanithW/J26-DS-319/blob/71c4720320f5c415488b1739e41ef70c81655f85/sub04/data/processed/training_v12_dose.csv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "ChanithW/J26-DS-319"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "ChanithW/J26-DS-319/sub04/data/processed/training_v12_model.csv",
+   "title": "ChanithW/J26-DS-319: sub04/data/processed/training_v12_model.csv",
+   "url": "https://github.com/ChanithW/J26-DS-319/blob/71c4720320f5c415488b1739e41ef70c81655f85/sub04/data/processed/training_v12_model.csv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "ChanithW/J26-DS-319"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "sechlol/exotools/tests/assets/qtables/candidate_exoplanets.ecsv",
+   "title": "sechlol/exotools: tests/assets/qtables/candidate_exoplanets.ecsv",
+   "url": "https://github.com/sechlol/exotools/blob/160c47547f056687a949829959fd0a6d8deabd02/tests/assets/qtables/candidate_exoplanets.ecsv",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "sechlol/exotools"
+  },
+  {
+   "source": "code",
+   "source_name": "the code search of GitHub",
+   "id": "Pointhairedboss/AXRU/examples/data/discoveries/swarm_tess_candidates.json",
+   "title": "Pointhairedboss/AXRU: examples/data/discoveries/swarm_tess_candidates.json",
+   "url": "https://github.com/Pointhairedboss/AXRU/blob/596d9e365aa9317b7930e6b8856c39e40f9d01c0/examples/data/discoveries/swarm_tess_candidates.json",
+   "planets": [
+    "01"
+   ],
+   "by": "name",
+   "repository": "Pointhairedboss/AXRU"
+  },
+  {
+   "source": "eso",
+   "source_name": "the archive of the European Southern Observatory",
+   "id": "HARPS.2024-07-19T09:55:48.473",
+   "url": "https://archive.eso.org",
+   "what": "OBSERVED",
+   "arcsec": 9.2,
+   "by": "name"
+  },
+  {
+   "source": "eso",
+   "source_name": "the archive of the European Southern Observatory",
+   "id": "HARPS.2024-07-19T04:41:52.926",
+   "url": "https://archive.eso.org",
+   "what": "OBSERVED",
+   "arcsec": 0.4,
+   "by": "name"
+  },
+  {
+   "source": "surveys",
+   "source_name": "surveys and catalogues of double and variable stars at VizieR (GALAH, APOGEE, RAVE, LAMOST, SB9, WDS, VSX, GCVS and six more)",
+   "id": "III/283/ravedr6",
+   "title": "RAVE 6th data release (Steinmetz+, 2020)",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=III/283/ravedr6",
+   "by": "answer"
+  }
+ ],
+ "left_out": "37 entries of ExoFOP on observations"
+}
