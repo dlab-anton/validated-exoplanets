@@ -1,0 +1,130 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T08:08:53Z",
+   "seconds": 4.2,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T08:08:51Z",
+   "seconds": 2.4,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "duration of TIC 148624719.01 by ExoFOP (montalto)",
+   "state": "DIFFERS",
+   "why": "0.072 hours are far too short for 2.76408 days; as days they fit, so 1.73 hours are taken"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 148624719.01",
+   "state": "OK",
+   "why": "in 1 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 148624719.01",
+   "names": [
+    "TIC 148624719.01"
+   ],
+   "period": 2.76408,
+   "epoch": 2458868.6107,
+   "duration_hours": 1.7279999999999998,
+   "depth_ppm": 4063.0,
+   "values": {
+    "period": {
+     "value": 2.76408,
+     "err_plus": 0.00065,
+     "err_minus": 0.00065,
+     "unit": "d",
+     "source": "ExoFOP (montalto)"
+    },
+    "epoch": {
+     "value": 2458868.6107,
+     "err_plus": 0.004,
+     "err_minus": 0.004,
+     "unit": "BJD",
+     "source": "ExoFOP (montalto)"
+    },
+    "duration": {
+     "value": 1.7279999999999998,
+     "err_plus": 0.24,
+     "err_minus": 0.24,
+     "unit": "h",
+     "source": "ExoFOP (montalto)"
+    },
+    "depth": {
+     "value": 4063.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 148624719.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 2.76408,
+      "err_plus": 0.00065,
+      "err_minus": 0.00065,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458868.6107,
+      "err_plus": 0.004,
+      "err_minus": 0.004,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.7279999999999998,
+      "err_plus": 0.24,
+      "err_minus": 0.24,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 4063.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ]
+  }
+ ]
+}

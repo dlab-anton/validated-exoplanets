@@ -1,0 +1,117 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T06:01:51Z",
+   "seconds": 18.0,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T06:01:35Z",
+   "seconds": 1.9,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 0 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 85668557.01",
+   "state": "NOT DONE",
+   "why": "no list gives its period"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 85668557.01",
+   "names": [
+    "TIC 85668557.01"
+   ],
+   "period": 13.45627201646809,
+   "epoch": 2459920.3445,
+   "duration_hours": 3.3,
+   "depth_ppm": 7150.0,
+   "values": {
+    "epoch": {
+     "value": 2459920.3445,
+     "err_plus": 0.0019,
+     "err_minus": 0.0019,
+     "unit": "BJD",
+     "source": "ExoFOP (essack)"
+    },
+    "duration": {
+     "value": 3.3,
+     "err_plus": 0.9,
+     "err_minus": 0.9,
+     "unit": "h",
+     "source": "ExoFOP (essack)"
+    },
+    "depth": {
+     "value": 7150.0,
+     "err_plus": 2701.0,
+     "err_minus": 2701.0,
+     "unit": "ppm",
+     "source": "ExoFOP (essack)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 85668557.01",
+     "by": "ExoFOP (essack)",
+     "source": "exofop",
+     "says": "PC",
+     "epoch": {
+      "value": 2459920.3445,
+      "err_plus": 0.0019,
+      "err_minus": 0.0019,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 3.3,
+      "err_plus": 0.9,
+      "err_minus": 0.9,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 7150.0,
+      "err_plus": 2701.0,
+      "err_minus": 2701.0,
+      "unit": "ppm"
+     }
+    }
+   ],
+   "from_the_light": {
+    "what": [
+     "period"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T09:13:53Z",
+   "seconds": 3.8,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T09:13:51Z",
+   "seconds": 2.1,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "duration of TIC 241175657.01 by ExoFOP (montalto)",
+   "state": "DIFFERS",
+   "why": "0.098 hours are far too short for 5.00508 days; as days they fit, so 2.35 hours are taken"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 241175657.01",
+   "state": "OK",
+   "why": "in 1 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 241175657.01",
+   "names": [
+    "TIC 241175657.01"
+   ],
+   "period": 5.001679353237092,
+   "epoch": 2458845.8760328004,
+   "duration_hours": 2.3520000000000003,
+   "depth_ppm": 2342.0,
+   "values": {
+    "period": {
+     "value": 5.00508,
+     "err_plus": 0.00151,
+     "err_minus": 0.00151,
+     "unit": "d",
+     "source": "ExoFOP (montalto)"
+    },
+    "epoch": {
+     "value": 2458840.8641,
+     "err_plus": 0.0051,
+     "err_minus": 0.0051,
+     "unit": "BJD",
+     "source": "ExoFOP (montalto)"
+    },
+    "duration": {
+     "value": 2.3520000000000003,
+     "err_plus": 0.336,
+     "err_minus": 0.336,
+     "unit": "h",
+     "source": "ExoFOP (montalto)"
+    },
+    "depth": {
+     "value": 2342.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 241175657.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 5.00508,
+      "err_plus": 0.00151,
+      "err_minus": 0.00151,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458840.8641,
+      "err_plus": 0.0051,
+      "err_minus": 0.0051,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.3520000000000003,
+      "err_plus": 0.336,
+      "err_minus": 0.336,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 2342.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ],
+   "from_the_light": {
+    "was": {
+     "period": 5.00508,
+     "epoch": 2458840.8641
+    },
+    "what": [
+     "period",
+     "epoch"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  }
+ ]
+}

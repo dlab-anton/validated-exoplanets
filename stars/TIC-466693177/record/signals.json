@@ -1,0 +1,117 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T06:09:56Z",
+   "seconds": 200.8,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T06:06:37Z",
+   "seconds": 2.1,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 0 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 466693177.01",
+   "state": "NOT DONE",
+   "why": "no list gives its duration"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 466693177.01",
+   "names": [
+    "TIC 466693177.01"
+   ],
+   "period": 39.0554,
+   "epoch": 2458661.827,
+   "duration_hours": 11.0,
+   "depth_ppm": 360.0,
+   "values": {
+    "period": {
+     "value": 39.0554,
+     "err_plus": 0.0002,
+     "err_minus": 0.0002,
+     "unit": "d",
+     "source": "ExoFOP (tuson)"
+    },
+    "epoch": {
+     "value": 2458661.827,
+     "err_plus": 0.006,
+     "err_minus": 0.006,
+     "unit": "BJD",
+     "source": "ExoFOP (tuson)"
+    },
+    "depth": {
+     "value": 360.0,
+     "err_plus": 29.0,
+     "err_minus": 29.0,
+     "unit": "ppm",
+     "source": "ExoFOP (tuson)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 466693177.01",
+     "by": "ExoFOP (tuson)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 39.0554,
+      "err_plus": 0.0002,
+      "err_minus": 0.0002,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458661.827,
+      "err_plus": 0.006,
+      "err_minus": 0.006,
+      "unit": "BJD"
+     },
+     "depth": {
+      "value": 360.0,
+      "err_plus": 29.0,
+      "err_minus": 29.0,
+      "unit": "ppm"
+     }
+    }
+   ],
+   "from_the_light": {
+    "what": [
+     "duration_hours"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  }
+ ]
+}

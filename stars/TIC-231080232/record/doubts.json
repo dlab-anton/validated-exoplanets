@@ -1,0 +1,92 @@
+{
+ "what_this_is": "Doubts raised by other works and earlier-claims reader summary for this star. No number is typed by hand.",
+ "earlier_claims_read": {
+  "works_read": 14,
+  "works": [
+   "github:antimatter543/oddball-worlds",
+   "github:azfaazdzikri/exoplanet-in-habitable-zone-prediction",
+   "github:dsj1984/whatssettled-data",
+   "github:eumemic/exoplanets",
+   "github:max-sixty/leaf",
+   "github:programmingxpert/data-visualisation",
+   "github:reinderweenink/planets",
+   "github:sasha-kondakova/habitability_index",
+   "github:tanu1shree/data-visualization",
+   "zenodo:19371260",
+   "zenodo:19661442",
+   "zenodo:23568348",
+   "zenodo:25243729",
+   "zenodo:25622737"
+  ],
+  "notable": [
+   {
+    "work": "github:antimatter543/oddball-worlds",
+    "label": "github:antimatter543/oddball-worlds",
+    "url": "https://github.com/Antimatter543/oddball-worlds/blob/8a265377164074493b6e8e7104b6ea4698488bc8/spikes/mdwarf_stack/vetting/analyze_all_frozen.txt"
+   },
+   {
+    "work": "zenodo:19661442",
+    "label": "Lafarga et al. 2026 (zenodo:19661442)",
+    "url": "https://zenodo.org/records/19661443"
+   }
+  ]
+ },
+ "doubts": [
+  {
+   "signal": "01",
+   "planet": "TIC 231080232.01",
+   "who": {
+    "work": "github:eumemic/exoplanets",
+    "version": "e2eee928fd62",
+    "date": "2026-11-04",
+    "url": "https://github.com/eumemic/exoplanets/blob/e2eee928fd62/results_public/all_signals_faint_t2.csv.gz#L127901"
+   },
+   "answer_kind": "against",
+   "exact_text": "tic=231080232, rank=1, period=12.55417 d, bls_snr=14.23, n_events=85, n_sectors=43, rot_alias=True",
+   "meaning": "period close to a simple fraction of the star's suspected rotation period, so not vetted",
+   "our_measurement": {
+    "program": "blind_r2_rot_rednoise.py; measure.py; where.py; fpp.py",
+    "file": "planet_01.json; fpp_01.json; bulk.json; r4_targets.csv",
+    "number": 1460.1,
+    "sigma": 14.94,
+    "text": "77 transits, depth 1460 parts per million, signal-to-noise 14.9 sigma, false-positive probability 0.53 percent"
+   },
+   "outcome": "answered",
+   "source": "card90"
+  },
+  {
+   "signal": "01",
+   "planet": "TIC 231080232.01",
+   "who": {
+    "work": "github:antimatter543/oddball-worlds",
+    "version": "8a2653771640",
+    "date": "2026-12-05",
+    "url": "https://github.com/Antimatter543/oddball-worlds/blob/8a265377164074493b6e8e7104b6ea4698488bc8/spikes/mdwarf_stack/vetting/analyze_all_frozen.txt"
+   },
+   "answer_kind": "note",
+   "exact_text": "| TIC 231080232 b | 9.4 | 12.554 | 24 | K | B | pixel: difference centroid > 1 px off target in 1 of 1 strong epochs |",
+   "meaning": "the dip lay more than one pixel from the star in the one strong epoch",
+   "our_measurement": {
+    "program": "measure.py",
+    "file": "planet_01.json",
+    "number": 0.99984,
+    "sigma": 2.0,
+    "text": "on-target probability 0.9998, nearby false-positive probability 0"
+   },
+   "outcome": "answered",
+   "source": "card89"
+  }
+ ],
+ "other_fpp": [
+  {
+   "work": "Kunimoto et al. 2025 (LEO-Vetter)",
+   "doi": "10.3847/1538-3881/ae070a",
+   "url": "https://doi.org/10.3847/1538-3881/ae070a",
+   "sentence": "Kunimoto et al. (2025, doi:10.3847/1538-3881/ae070a, Table 4) computed a chance of 0.0373 for TIC 231080232.01 with public TRICERATOPS; this result adds Gaia's limits on companions."
+  },
+  {
+   "work": "exoplanet.eu",
+   "sentence": "The Extrasolar Planets Encyclopaedia lists TIC 231080232 b in its planet table. The paper it cites (Eschen & Kunimoto 2024, arXiv:2406.06688, Section 2.6) does not claim a validation."
+  }
+ ]
+}

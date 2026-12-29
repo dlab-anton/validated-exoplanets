@@ -1,0 +1,164 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T03:40:19Z",
+   "seconds": 3.6,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T03:40:17Z",
+   "seconds": 2.0,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 2 sets of values of a planet, 1 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 141160020.01",
+   "state": "OK",
+   "why": "in 2 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 141160020.01",
+   "names": [
+    "TIC 141160020.01"
+   ],
+   "period": 12.944095866972596,
+   "epoch": 2458910.3540244033,
+   "duration_hours": 3.05,
+   "depth_ppm": 2128.0,
+   "values": {
+    "period": {
+     "value": 12.93742,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "d",
+     "source": "ExoFOP (rrodrigues)"
+    },
+    "epoch": {
+     "value": 2459622.28618,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "BJD",
+     "source": "ExoFOP (rrodrigues)"
+    },
+    "duration": {
+     "value": 3.05,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "h",
+     "source": "ExoFOP (rrodrigues)"
+    },
+    "depth": {
+     "value": 2128.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (rrodrigues)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 141160020.01",
+     "by": "ExoFOP (rrodrigues)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 12.93742,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459622.28618,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 3.05,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 2128.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 141160020.01",
+     "by": "ExoFOP (lafargamagro)",
+     "source": "exofop",
+     "period": {
+      "value": 12.944089189524831,
+      "err_plus": 0.0001102508030772,
+      "err_minus": 0.0001102508030772,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459635.2225735546,
+      "err_plus": 0.0032436376309305497,
+      "err_minus": 0.0032436376309305497,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.895153267722736,
+      "err_plus": 0.2012927489023668,
+      "err_minus": 0.2012927489023668,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 2385.5484897732,
+      "err_plus": 356.85414028885407,
+      "err_minus": 356.85414028885407,
+      "unit": "ppm"
+     }
+    }
+   ],
+   "from_the_light": {
+    "was": {
+     "period": 12.93742,
+     "epoch": 2459622.28618
+    },
+    "what": [
+     "period",
+     "epoch"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  }
+ ]
+}

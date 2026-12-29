@@ -1,0 +1,159 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T06:18:28Z",
+   "seconds": 22.4,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T06:18:08Z",
+   "seconds": 2.3,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 2 sets of values of a planet, 1 of the star, 3 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "duration of TIC 148835042.01 by ExoFOP (montalto)",
+   "state": "DIFFERS",
+   "why": "0.116 hours are far too short for 2.45823 days; as days they fit, so 2.78 hours are taken"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 148835042.01",
+   "state": "OK",
+   "why": "in 2 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 148835042.01",
+   "names": [
+    "TIC 148835042.01"
+   ],
+   "period": 2.45823,
+   "epoch": 2458954.4024,
+   "duration_hours": 2.7840000000000003,
+   "depth_ppm": 1162.0,
+   "values": {
+    "period": {
+     "value": 2.45823,
+     "err_plus": 0.00132,
+     "err_minus": 0.00132,
+     "unit": "d",
+     "source": "ExoFOP (montalto)"
+    },
+    "epoch": {
+     "value": 2458954.4024,
+     "err_plus": 0.0091,
+     "err_minus": 0.0091,
+     "unit": "BJD",
+     "source": "ExoFOP (montalto)"
+    },
+    "duration": {
+     "value": 2.7840000000000003,
+     "err_plus": 0.45599999999999996,
+     "err_minus": 0.45599999999999996,
+     "unit": "h",
+     "source": "ExoFOP (montalto)"
+    },
+    "depth": {
+     "value": 1162.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 148835042.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 2.45823,
+      "err_plus": 0.00132,
+      "err_minus": 0.00132,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458954.4024,
+      "err_plus": 0.0091,
+      "err_minus": 0.0091,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.7840000000000003,
+      "err_plus": 0.45599999999999996,
+      "err_minus": 0.45599999999999996,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1162.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 148835042.01",
+     "by": "ExoFOP (lafargamagro)",
+     "source": "exofop",
+     "period": {
+      "value": 2.4557601354957552,
+      "err_plus": 3.349144060904585e-05,
+      "err_minus": 3.349144060904585e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458981.443983403,
+      "err_plus": 0.0072660092636168995,
+      "err_minus": 0.0072660092636168995,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 3.4195711939004854,
+      "err_plus": 0.41485895050024324,
+      "err_minus": 0.41485895050024324,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 757.6456912971098,
+      "err_plus": 140.9909017382526,
+      "err_minus": 140.9909017382526,
+      "unit": "ppm"
+     }
+    }
+   ]
+  }
+ ]
+}

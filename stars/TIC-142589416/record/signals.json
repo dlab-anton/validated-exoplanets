@@ -1,0 +1,509 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T03:42:53Z",
+   "seconds": 3.8,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T03:42:51Z",
+   "seconds": 1.9,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 2 CTOIs, 4 sets of values of a planet, 1 of the star, 4 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 1, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "duration of TIC 142589416.01 by ExoFOP (montalto)",
+   "state": "DIFFERS",
+   "why": "0.066 hours are far too short for 2.09534 days; as days they fit, so 1.58 hours are taken"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 142589416 b",
+   "state": "OK",
+   "why": "in 4 lists: PC"
+  },
+  {
+   "part": "signals",
+   "what": "signal 02, TIC 142589416.02",
+   "state": "OK",
+   "why": "in 1 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [
+   {
+    "name": "TIC 142589416 b",
+    "by": "NASA Exoplanet Archive, ps: Lafarga et al. 2026",
+    "source": "ps",
+    "says": null,
+    "period": {
+     "value": 2.09518466313,
+     "err_plus": 1.05002e-05,
+     "err_minus": 9.49065e-06,
+     "unit": "d"
+    },
+    "epoch": {
+     "value": 2459614.12199894,
+     "err_plus": 0.00195897,
+     "err_minus": 0.00200018,
+     "unit": "BJD"
+    },
+    "duration": {
+     "value": 1.35875,
+     "err_plus": 0.125905,
+     "err_minus": 0.0939858,
+     "unit": "h"
+    },
+    "depth": {
+     "value": 1173.968,
+     "err_plus": 293.558,
+     "err_minus": 181.162,
+     "unit": "ppm",
+     "how": "square of the ratio of the radii"
+    },
+    "first": 4,
+    "also": []
+   }
+  ],
+  "rows": {
+   "toi": [],
+   "ps": [
+    {
+     "pl_name": "TIC 142589416 b",
+     "pl_letter": "b",
+     "hostname": "TIC 142589416",
+     "tic_id": "TIC 142589416",
+     "gaia_dr2_id": "Gaia DR2 1078842703255290112",
+     "gaia_dr3_id": "Gaia DR3 1078842703255290112",
+     "gaia_dr4_id": "Gaia DR4 1078842703255290112",
+     "default_flag": "1",
+     "pl_refname": "<a refstr=LAFARGA_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag512L/abstract target=ref>Lafarga et al. 2026</a>",
+     "sy_refname": "<a refstr=STASSUN_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019AJ....158..138S/abstract target=ref>TICv8</a>",
+     "disc_pubdate": "2026-05",
+     "disc_year": "2026",
+     "discoverymethod": "Transit",
+     "disc_locale": "Space",
+     "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+     "disc_instrument": "TESS CCD Array",
+     "disc_telescope": "0.1 m TESS Telescope",
+     "disc_refname": "<a refstr=LAFARGA_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag512L/abstract target=ref>Lafarga et al. 2026</a>",
+     "ra": "168.2439697",
+     "rastr": "11h12m58.55s",
+     "dec": "73.8301439",
+     "decstr": "+73d49m48.52s",
+     "glon": "131.84857",
+     "glat": "41.54979",
+     "elon": "122.12780",
+     "elat": "59.16165",
+     "pl_orbper": "2.09518466313",
+     "pl_orbpererr1": "0.00001050020",
+     "pl_orbpererr2": "-0.00000949065",
+     "pl_orbperlim": "0",
+     "pl_orbperstr": "<div><span class=supersubNumber\">2.095184663132300</span><span class=\"superscript\">+0.000010500203424</span><span class=\"subscript\">-0.000009490647254</span></div>\"",
+     "pl_orbincl": "86.70598",
+     "pl_orbinclerr1": "2.14308",
+     "pl_orbinclerr2": "-4.09456",
+     "pl_orbincllim": "0",
+     "pl_orbinclstr": "<div><span class=supersubNumber\">86.70598324858540</span><span class=\"superscript\">+2.14308180917654</span><span class=\"subscript\">-4.09456276192992</span></div>\"",
+     "pl_tranmid": "2459614.12199894",
+     "pl_tranmiderr1": "0.00195897",
+     "pl_tranmiderr2": "-0.00200018",
+     "pl_tranmidlim": "0",
+     "pl_tranmidstr": "<div><span class=supersubNumber\">2459614.12199894</span><span class=\"superscript\">+0.00195897</span><span class=\"subscript\">-0.00200018</span></div>\"",
+     "pl_trandur": "1.3587500",
+     "pl_trandurerr1": "0.1259050",
+     "pl_trandurerr2": "-0.0939858",
+     "pl_trandurlim": "0",
+     "pl_trandurstr": "<div><span class=supersubNumber\">1.3587500404409600</span><span class=\"superscript\">+0.1259050215902180</span><span class=\"subscript\">-0.0939857893492944</span></div>\"",
+     "sy_kmagstr": "10.811&plusmn;0.020",
+     "sy_w1mag": "10.7600000",
+     "sy_w1magerr1": "0.0230000",
+     "sy_w1magerr2": "-0.0230000",
+     "sy_w1magstr": "10.760&plusmn;0.023",
+     "sy_w2mag": "10.8110000",
+     "sy_w2magerr1": "0.0200000",
+     "sy_w2magerr2": "-0.0200000",
+     "sy_w2magstr": "10.811&plusmn;0.020",
+     "sy_w3mag": "10.7200000",
+     "sy_w3magerr1": "0.0650000",
+     "sy_w3magerr2": "-0.0650000",
+     "sy_w3magstr": "10.720&plusmn;0.065",
+     "sy_w4mag": "9.1030000",
+     "sy_w4magstr": "9.103",
+     "sy_gaiamag": "13.5750000",
+     "sy_gaiamagerr1": "0.0002690",
+     "sy_gaiamagerr2": "-0.0002690",
+     "sy_gaiamagstr": "13.575000&plusmn;0.000269",
+     "sy_tmag": "12.7674000",
+     "sy_tmagerr1": "0.0061000",
+     "sy_tmagerr2": "-0.0061000",
+     "sy_tmagstr": "12.7674&plusmn;0.0061",
+     "pl_controv_flag": "0",
+     "pl_tsystemref": "BJD",
+     "x": "-0.27264433740412869",
+     "y": "0.05674004130687081",
+     "z": "0.96044033286506569",
+     "htm20": "-983881514",
+     "pl_radj": "0.23900435",
+     "pl_radjerr1": "0.03333562",
+     "pl_radjerr2": "-0.02400187",
+     "pl_radjlim": "0",
+     "pl_radjstr": "<div><span class=supersubNumber\">0.23900435427065905</span><span class=\"superscript\">+0.03333562125288279</span><span class=\"subscript\">-0.02400186954701563</span></div>\"",
+     "pl_rade": "2.67899519",
+     "pl_radeerr1": "0.37365834",
+     "pl_radeerr2": "-0.26903649",
+     "pl_radelim": "0",
+     "pl_radestr": "<div><span class=supersubNumber\">2.6789951942357799</span><span class=\"superscript\">+0.3736583352460730</span><span class=\"subscript\">-0.2690364925164160</span></div>\"",
+     "pl_ratror": "0.03426321",
+     "pl_ratrorerr1": "0.00428386",
+     "pl_ratrorerr2": "-0.00264368",
+     "pl_ratrorlim": "0",
+     "pl_ratrorstr": "<div><span class=supersubNumber\">0.0342632140849755</span><span class=\"superscript\">+0.0042838593657165</span><span class=\"subscript\">-0.0026436799412520</span></div>\"",
+     "pl_ratdor": "10.158326",
+     "rowupdate": "2026-04-23",
+     "pl_pubdate": "2026-05",
+     "st_refname": "<a refstr=LAFARGA_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag512L/abstract target=ref>Lafarga et al. 2026</a>",
+     "releasedate": "2026-04-23",
+     "dkin_flag": "0",
+     "pl_ratdorerr1": "1.967966",
+     "pl_ratdorerr2": "-3.504747",
+     "pl_ratdorlim": "0",
+     "pl_ratdorstr": "<div><span class=supersubNumber\">10.158326215038500</span><span class=\"superscript\">+1.967966274285580</span><span class=\"subscript\">-3.504746823945080</span></div>\"",
+     "pl_imppar": "0.587297",
+     "pl_impparerr1": "0.271315",
+     "pl_impparerr2": "-0.347603",
+     "pl_impparlim": "0",
+     "pl_impparstr": "<div><span class=supersubNumber\">0.5872973100021750</span><span class=\"superscript\">+0.2713150983115990</span><span class=\"subscript\">-0.3476028247841130</span></div>\"",
+     "st_teff": "4396.27",
+     "st_tefflim": "0",
+     "st_teffstr": "4396.2715",
+     "st_logg": "4.673500",
+     "st_logglim": "0",
+     "st_loggstr": "4.6735",
+     "st_dens": "4.517049",
+     "st_denserr1": "3.166785",
+     "st_denserr2": "-3.247759",
+     "st_denslim": "0",
+     "st_densstr": "<div><span class=supersubNumber\">4.51704904211061</span><span class=\"superscript\">+3.16678460982581</span><span class=\"subscript\">-3.24775882023806</span></div>\"",
+     "st_rad": "0.713832",
+     "st_radlim": "0",
+     "st_radstr": "0.713832",
+     "ttv_flag": "0",
+     "ptv_flag": "0",
+     "tran_flag": "1",
+     "rv_flag": "0",
+     "ast_flag": "0",
+     "obm_flag": "0",
+     "micro_flag": "0",
+     "etv_flag": "0",
+     "ima_flag": "0",
+     "pul_flag": "0",
+     "soltype": "Published Confirmed",
+     "sy_snum": "1",
+     "sy_pnum": "1",
+     "sy_mnum": "0",
+     "cb_flag": "0",
+     "st_nphot": "0",
+     "st_nrvc": "0",
+     "st_nspec": "0",
+     "pl_nespec": "0",
+     "pl_ntranspec": "0",
+     "pl_ndispec": "0",
+     "pl_nnotes": "0",
+     "sy_pm": "21.5500811",
+     "sy_pmerr1": "0.0258190",
+     "sy_pmerr2": "-0.0258190",
+     "sy_pmstr": "21.5500811&plusmn;0.0258190",
+     "sy_pmra": "-6.1368800",
+     "sy_pmraerr1": "0.0272645",
+     "sy_pmraerr2": "-0.0272645",
+     "sy_pmrastr": "-6.1368800&plusmn;0.0272645",
+     "sy_pmdec": "-20.6578000",
+     "sy_pmdecerr1": "0.0256875",
+     "sy_pmdecerr2": "-0.0256875",
+     "sy_pmdecstr": "-20.6578000&plusmn;0.0256875",
+     "sy_plx": "5.8905700",
+     "sy_plxerr1": "0.0153532",
+     "sy_plxerr2": "-0.0153532",
+     "sy_plxstr": "5.8905700&plusmn;0.0153532",
+     "sy_dist": "168.93300000",
+     "sy_disterr1": "0.44300000",
+     "sy_disterr2": "-0.44000000",
+     "sy_diststr": "<div><span class=supersubNumber\">168.933</span><span class=\"superscript\">+0.443</span><span class=\"subscript\">-0.440</span></div>\"",
+     "sy_bmag": "15.4620000",
+     "sy_bmagerr1": "0.0410000",
+     "sy_bmagerr2": "-0.0410000",
+     "sy_bmagstr": "15.462&plusmn;0.041",
+     "sy_vmag": "14.0210000",
+     "sy_vmagerr1": "0.1140000",
+     "sy_vmagerr2": "-0.1140000",
+     "sy_vmagstr": "14.021&plusmn;0.114",
+     "sy_jmag": "11.6220000",
+     "sy_jmagerr1": "0.0250000",
+     "sy_jmagerr2": "-0.0250000",
+     "sy_jmagstr": "11.622&plusmn;0.025",
+     "sy_hmag": "10.9630000",
+     "sy_hmagerr1": "0.0230000",
+     "sy_hmagerr2": "-0.0230000",
+     "sy_hmagstr": "10.963&plusmn;0.023",
+     "sy_kmag": "10.8110000",
+     "sy_kmagerr1": "0.0200000",
+     "sy_kmagerr2": "-0.0200000"
+    }
+   ],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 142589416 b",
+   "names": [
+    "TIC 142589416 b",
+    "TIC 142589416.01"
+   ],
+   "period": 2.0951846631323,
+   "epoch": 2459614.12199894,
+   "duration_hours": 1.35875004044096,
+   "depth_ppm": 1194.0,
+   "values": {
+    "period": {
+     "value": 2.0951846631323,
+     "err_plus": 1.05002034240798e-05,
+     "err_minus": 1.05002034240798e-05,
+     "unit": "d",
+     "source": "ExoFOP (Exoplanet Archive)"
+    },
+    "epoch": {
+     "value": 2459614.12199894,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "BJD",
+     "source": "ExoFOP (Exoplanet Archive)"
+    },
+    "duration": {
+     "value": 1.35875004044096,
+     "err_plus": 0.125905021590218,
+     "err_minus": 0.125905021590218,
+     "unit": "h",
+     "source": "ExoFOP (Exoplanet Archive)"
+    },
+    "depth": {
+     "value": 1194.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 142589416 b",
+     "by": "ExoFOP (Exoplanet Archive)",
+     "source": "exofop",
+     "period": {
+      "value": 2.0951846631323,
+      "err_plus": 1.05002034240798e-05,
+      "err_minus": 1.05002034240798e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459614.12199894,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.35875004044096,
+      "err_plus": 0.125905021590218,
+      "err_minus": 0.125905021590218,
+      "unit": "h"
+     }
+    },
+    {
+     "name": "TIC 142589416.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 2.09534,
+      "err_plus": 8e-05,
+      "err_minus": 8e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458681.752,
+      "err_plus": 0.0059,
+      "err_minus": 0.0059,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.584,
+      "err_plus": 0.264,
+      "err_minus": 0.264,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1194.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 142589416.01",
+     "by": "ExoFOP (lafargamagro)",
+     "source": "exofop",
+     "period": {
+      "value": 2.095184663132301,
+      "err_plus": 9.99542533897113e-06,
+      "err_minus": 9.99542533897113e-06,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459614.121998941,
+      "err_plus": 0.00197957604495965,
+      "err_minus": 0.00197957604495965,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.358750040440964,
+      "err_plus": 0.10994540546975641,
+      "err_minus": 0.10994540546975641,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1173.96783943287,
+      "err_plus": 242.94343997319447,
+      "err_minus": 242.94343997319447,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 142589416 b",
+     "by": "NASA Exoplanet Archive, ps: Lafarga et al. 2026",
+     "source": "ps",
+     "period": {
+      "value": 2.09518466313,
+      "err_plus": 1.05002e-05,
+      "err_minus": 9.49065e-06,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459614.12199894,
+      "err_plus": 0.00195897,
+      "err_minus": 0.00200018,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.35875,
+      "err_plus": 0.125905,
+      "err_minus": 0.0939858,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1173.968,
+      "err_plus": 293.558,
+      "err_minus": 181.162,
+      "unit": "ppm",
+      "how": "square of the ratio of the radii"
+     }
+    }
+   ]
+  },
+  {
+   "number": "02",
+   "name": "TIC 142589416.02",
+   "names": [
+    "TIC 142589416.02"
+   ],
+   "period": 4.804914802489685,
+   "epoch": 2459618.7568658087,
+   "duration_hours": 1.6234992216966335,
+   "depth_ppm": 1206.017196094051,
+   "values": {
+    "period": {
+     "value": 4.804914802489685,
+     "err_plus": 4.8786562305558334e-05,
+     "err_minus": 4.8786562305558334e-05,
+     "unit": "d",
+     "source": "ExoFOP (lafargamagro)"
+    },
+    "epoch": {
+     "value": 2459618.7568658087,
+     "err_plus": 0.0036657265975463503,
+     "err_minus": 0.0036657265975463503,
+     "unit": "BJD",
+     "source": "ExoFOP (lafargamagro)"
+    },
+    "duration": {
+     "value": 1.6234992216966335,
+     "err_plus": 0.17214810632976,
+     "err_minus": 0.17214810632976,
+     "unit": "h",
+     "source": "ExoFOP (lafargamagro)"
+    },
+    "depth": {
+     "value": 1206.017196094051,
+     "err_plus": 309.15336714227226,
+     "err_minus": 309.15336714227226,
+     "unit": "ppm",
+     "source": "ExoFOP (lafargamagro)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 142589416.02",
+     "by": "ExoFOP (lafargamagro)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 4.804914802489685,
+      "err_plus": 4.8786562305558334e-05,
+      "err_minus": 4.8786562305558334e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459618.7568658087,
+      "err_plus": 0.0036657265975463503,
+      "err_minus": 0.0036657265975463503,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.6234992216966335,
+      "err_plus": 0.17214810632976,
+      "err_minus": 0.17214810632976,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1206.017196094051,
+      "err_plus": 309.15336714227226,
+      "err_minus": 309.15336714227226,
+      "unit": "ppm"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T03:41:55Z",
+   "seconds": 3.9,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T03:41:54Z",
+   "seconds": 2.9,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "duration of TIC 154809195.01 by ExoFOP (montalto)",
+   "state": "DIFFERS",
+   "why": "0.065 hours are far too short for 4.83655 days; as days they fit, so 1.56 hours are taken"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 154809195.01",
+   "state": "OK",
+   "why": "in 1 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 154809195.01",
+   "names": [
+    "TIC 154809195.01"
+   ],
+   "period": 4.836187661887497,
+   "epoch": 2458687.1062861704,
+   "duration_hours": 1.56,
+   "depth_ppm": 3373.0,
+   "values": {
+    "period": {
+     "value": 4.83655,
+     "err_plus": 8e-05,
+     "err_minus": 8e-05,
+     "unit": "d",
+     "source": "ExoFOP (montalto)"
+    },
+    "epoch": {
+     "value": 2458682.252,
+     "err_plus": 0.0036,
+     "err_minus": 0.0036,
+     "unit": "BJD",
+     "source": "ExoFOP (montalto)"
+    },
+    "duration": {
+     "value": 1.56,
+     "err_plus": 0.14400000000000002,
+     "err_minus": 0.14400000000000002,
+     "unit": "h",
+     "source": "ExoFOP (montalto)"
+    },
+    "depth": {
+     "value": 3373.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 154809195.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 4.83655,
+      "err_plus": 8e-05,
+      "err_minus": 8e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458682.252,
+      "err_plus": 0.0036,
+      "err_minus": 0.0036,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 1.56,
+      "err_plus": 0.14400000000000002,
+      "err_minus": 0.14400000000000002,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 3373.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ],
+   "from_the_light": {
+    "was": {
+     "period": 4.83655,
+     "epoch": 2458682.252
+    },
+    "what": [
+     "period",
+     "epoch"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  }
+ ]
+}
