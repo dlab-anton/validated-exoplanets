@@ -62,7 +62,11 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-001](batches/batch-001/README.md) | 2026-12-29 | 24 | not yet |
+| [batch-001](batches/batch-001/README.md) | 2026-12-29 | 24 | [10.5281/zenodo.25750348](https://doi.org/10.5281/zenodo.25750348) |
+
+## What happened
+
+- 2026-12-29, batch-001: published, doi 10.5281/zenodo.25750348
 
 ## How to read it
 
@@ -98,4 +102,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1.0.0, updated 2026-12-29: froze batch-001 (24 validated). Earlier versions remain in [log.jsonl](log.jsonl) and under their Zenodo DOIs.
+Version 1.0.0, updated 2026-12-29: recorded DOI 10.5281/zenodo.25750348 for batch-001. Earlier versions remain in [log.jsonl](log.jsonl) and under their Zenodo DOIs.
