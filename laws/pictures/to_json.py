@@ -1,0 +1,3 @@
+"""law_pic.json -> the numbers of the program"""
+import json
+W=json.load(open("law_pic.json")); json.dump(dict(what="learned on stars that images saw single, .local/experiments/hidden (learn_pic.py); band: contrast in G = first + second x contrast in red light, scatter (Student, 2.5), from pairs that DR4 lists apart (band.py)",quiet={c:dict(gain=round(W[c]["S"],1),chi=round(W[c]["chi"],3),wide=round(W[c]["wide"],2),narrow=round(W[c]["narrow"],2),stars=W[c]["stars"]) for c in "012"},at_mas=W["at"],wider=[round(x,3) for x in W["kappa"]],feet=W["feet"],band=[.03,1.04,.29],from_arcsec=.06,to_arcsec=1.,floor=.084,floor_from=[12,173,.86]),open("tree/src/astronomy/pictures.json","w"),indent=1)

@@ -1,0 +1,790 @@
+"""Many hundred stars by themselves: tools/many LIST.csv FOLDER --bulk [--to settle|gates|odds|earlier] [--workers N]
+
+The same steps as tools/pipe, in the order of their price, and each signal ends at the first one that it does not pass. The list is that of tools/pool (or any with a column signal).
+
+  light      names, catalogues and light curves of the star, without pixels      WAITS if an archive is silent
+  star       density and radius, and no sign of a companion
+  size       even with the darkest limb a star can have, is it below 8 Earth radii? If not, by Gaia's single speeds of the star, is the chance of more than 30 Jupiter masses below 1.5 per cent?
+  period     tools/explain, which is told nothing, settles the listed period; the corrected chance that it is wrong is below 1 per cent; and its second program settles it too
+  gates      now the pixels: explain, measure, followup, and every rule of the verdict that needs no odds
+  odds       tools/fpp --stop, those of up to 200 stars in one pool, and the rules that ask for them
+  earlier    has somebody settled it? The full search asks forty archives for each star and takes minutes, so it comes last; then the verdict
+
+FOLDER/bulk.jsonl has one line for each signal and each time that something came of it; the last line of a signal counts. `end` is one of
+  PASSED     it went through the last stage that was asked for
+  STOPPED    a stage did not hold: `stage`, `why`
+  WAITS      an archive owes an answer. It is asked again at the next start
+  ERROR      a fault of ours, never a word about the planet. It is tried again at the next start
+A second start goes on where the first one ended, and FOLDER/stop, an empty file, ends it after the stars at work."""
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import csv
+import fcntl
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import threading
+import time
+
+from core import need
+import archives
+import beats
+import fetch
+import pipe as pp
+import raw
+import settle
+import speeds
+import together
+import verdict
+import words
+
+STAGES = ("light", "star", "size", "period", "chance", "agreement", "measured", "gates", "odds", "earlier")
+UP_TO = {"settle": 5, "ready": 5, "gates": 7, "odds": 8, "earlier": 9}
+WRONG = verdict.PERIOD    # the largest chance of a wrong period, as in the verdict
+MEASURED = STAGES.index("measured")
+LOCK = threading.Lock()
+LOT = 200    # stars that are collected together. One question to Gaia holds 400 (together.MOST), and the disk has to hold the light of a lot
+ODDS = ("the chance of another cause", "that is sure", "the part of known neighbours", "the odds were worked out")
+COUNTED = ("no neighbour can be the source", "the lost light comes from the star", "a sharp image shows no companion")    # what the pixels leave open the odds can still settle, for they count every neighbour. Only light that is lost 5 sigma away from the star ends it here
+DOUBLE = ("the star shows no sign of a companion", "the data are fast enough")    # open until there are odds (companion certainty, or which light the odds fold)
+LATER = ("the search for earlier work", "nobody has shown", "others' refereed odds")    # what only the search for earlier work can say
+WAIT = ("every archive that was asked",)
+EARTH = 109.08    # radii of the Earth in one of the Sun: IAU 2015 resolution B3, 6.957e8 and 6.3781e6 m
+
+
+def light_enough(record, row, star):
+    """What Gaia's single speeds say about the mass of something as large as a brown dwarf, on the clock of the lists: (why it cannot pass, or nothing; the numbers of verdict.weighed or None)."""
+    why = speeds.bring(record)
+    if why:
+        return why, None
+    rows = speeds.read((Path(record)/speeds.FILE).read_text())
+    why = speeds.usable(((verdict.read(Path(record)/"catalogues.json") or {}).get("gaia_dr4") or {}).get("all_source_rvs"), rows)
+    err = lambda k: dict((row.get("values") or {}).get(k) or {}, value=row.get(k))
+    planet = dict(values=dict(period=err("period"), epoch=err("epoch")), speeds=[] if why else rows, speeds_say_nothing=why)
+    if not (row.get("period") and row.get("epoch")):
+        return "the lists give no clock for the speeds of Gaia", None
+    got, why = verdict.weighed(planet, star, eccentric=False)
+    if not got:
+        return why, None
+    got = {k: float(f"{v:.3g}") if isinstance(v, float) else v for k, v in got.items()}
+    ok = got["limit"] < verdict.MOST and got["above_30"] < verdict.FPP
+    return "" if ok else f"by Gaia's single speeds (star mass +1 sigma) the 3-sigma limit is {got['limit']:.1f} Jupiter masses and the chance of more than {verdict.MOST:.0f} is {got['above_30']:.2g}", got
+
+
+def rows_of(table):
+    """The list by stars, in its order: [(name of the star, [its rows])]. Rows without a star are taken by their own name."""
+    with Path(table).open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    out, by_tic, by_name = {}, {}, {}
+    for r in rows:
+        base = re.sub(r"(?:\.\d+|\s+[b-i])$", "", r["signal"])
+        norm = re.sub(r"[^a-z0-9]", "", base.lower())
+        tic = r.get("tic") or ""
+        kt, kn = by_tic.get(tic) if tic else None, by_name.get(norm)
+        key = kt or kn or (tic or norm)
+        if kt and kn and kt != kn:
+            out[kt].extend(out.pop(kn))
+            for d in (by_tic, by_name):
+                for k, v in list(d.items()):
+                    if v == kn:
+                        d[k] = kt
+        out.setdefault(key, []).append(r)
+        if tic:
+            by_tic[tic] = key
+        by_name[norm] = key
+    return [(re.sub(r"(?:\.\d+|\s+[b-i])$", "", some[0]["signal"]), some) for some in out.values()]
+
+
+def last_lines(folder):
+    f = Path(folder)/"bulk.jsonl"
+    out = {}
+    for line in f.read_text().splitlines() if f.is_file() else ():
+        try:
+            x = json.loads(line)
+        except ValueError:    # torn by a crash
+            continue
+        out[x["signal"]] = x
+    return out
+
+
+def light_sum(data):
+    """Short checksum of the light curve files used, or None."""
+    names = sorted(f["name"] for f in (data or {}).get("files", []) if f.get("what") == "light curve" and not f.get("error") and f.get("name"))
+    return hashlib.sha256("\n".join(names).encode()).hexdigest()[:16] if names else None
+
+
+def pixels_word(planet):
+    """What the pixels say about which star loses the light, or None."""
+    if not planet:
+        return None
+    st, why = verdict.check(planet, r"^which star loses the light$")
+    if why:
+        return why.split(":")[0].strip()
+    st2, why2 = verdict.check(planet, r"the lost light comes from the star")
+    if st2:
+        return f"{st2}: {why2[:80]}" if why2 else st2
+    return None
+
+
+def rule_detail(rules):
+    """Structured details for each failed rule: rule, value, limit, better ('above'|'below'|'none'), room, why, another_cause."""
+    out = []
+    for x in rules:
+        r = x.get("rule") or ""
+        rl = r.lower()
+        src = x.get("source") or {}
+        lim = src.get("limit") if isinstance(src, dict) else None
+        if lim is None:
+            m = re.search(r"(?:below|at least|smaller than) ([\d.]+)", r)
+            lim = float(m[1]) if m else None
+        val, room = x.get("value"), x.get("room")
+        if any(k in rl for k in ("at least", "three transits", "no second eclipse")):
+            better = "above" if (val is not None and lim is not None) else "none"
+        elif any(k in rl for k in ("smaller than", "below", "odd and even", "length of the transit", "companion", "lost light")):
+            better = "below" if (val is not None and lim is not None) else "none"
+        else:
+            better = "none"
+        if better == "below" and val is not None and lim is not None and val < lim:
+            better, lim, room = "none", None, None
+        elif better == "above" and val is not None and lim is not None and val > lim:
+            better, lim, room = "none", None, None
+        out.append({k: v for k, v in dict(rule=r, value=val, limit=lim, better=better, room=room, why=(x.get("why") or "")[:200], another_cause=bool(x.get("another_cause"))).items() if v is not None})
+    return out
+
+
+def step_versions(record):
+    """{step: {state, at, commit}} from steps.json, for the star book."""
+    out = {}
+    for k, s in pp.state(record).items():
+        row = {f: s[f] for f in ("state", "at", "commit") if s.get(f) is not None}
+        if row:
+            out[k] = row
+    return out
+
+
+def tell(folder, r, star, end, stage, why="", record=None, **more):
+    c = more.pop("commit", None) or pp.commit()
+    line = dict(signal=r["signal"], star=star, tic=r.get("tic"), end=end, stage=stage, why=str(why)[:400], at=pp.now(), **({"commit": c} if c else {}), **({"found_by": FOUND} if r.get("source") == FOUND else {}), **more)
+    with LOCK:
+        with (Path(folder)/"bulk.jsonl").open("a") as f:
+            f.write(json.dumps(line, default=float)+"\n")
+        if record is not None:
+            rec = Path(record)
+            rec.mkdir(parents=True, exist_ok=True)
+            with (rec/".bulk.lock").open("w") as fl:
+                fcntl.flock(fl, fcntl.LOCK_EX)
+                p = rec/"bulk.json"
+                try:
+                    cur = json.loads(p.read_text()) if p.is_file() else {}
+                except ValueError:
+                    cur = {}
+                prev = cur.get(r["signal"])
+                hist = list(prev) if isinstance(prev, list) else ([prev] if isinstance(prev, dict) else [])
+                hist.append(line)
+                cur[r["signal"]] = hist
+                part = rec/f"bulk.json.{os.getpid()}.{threading.get_ident()}.part"
+                part.write_text(json.dumps(cur, indent=1, sort_keys=True, default=float)+"\n")
+                part.replace(p)
+    return line
+
+
+def least_size(depth_ppm, star_radius):
+    """The smallest planet that can make such a dip. The middle of a star is brighter than its mean by 1/(1-u1/3-u2/6), and with u1+u2 at most 1 (no light at the limb: it cannot be less) that is 1.5. Other light in the aperture only makes the planet larger."""
+    return EARTH*star_radius*math.sqrt(depth_ppm*1e-6/1.5)
+
+
+def _harmonic(a, b):
+    """True when period a is a harmonic of b, and not the same period."""
+    return fetch.prior.ratio(a, b) not in (None, fetch.prior.RATIOS[0][1])
+
+
+def number_of(r, signals):
+    """Which signal of the record is the one of the list? By its period, else by its name, else by its number. (number, row) or None"""
+    p = float(r["period_days"]) if r.get("period_days") else None
+    if p:
+        was = lambda s: ((s.get("from_the_light") or {}).get("was") or {}).get("period") or s["period"]    # as the list had it, before the light corrected it
+        near = sorted((min(abs(s["period"]/p-1), abs(was(s)/p-1)), str(s["number"]).zfill(2), s) for s in signals if s.get("number") and s.get("period"))
+        if near and near[0][0] < .005:
+            return near[0][1:]
+    sig = r["signal"]
+    has_name = lambda s: sig == s.get("name") or sig in (s.get("names") or ())
+    listed_here = lambda s: any(abs(((x.get("period") or {}).get("value") or 0)/p-1) < .005 for x in s.get("listings") or []) and not _harmonic(p, s["period"])
+    named = next(((str(s["number"]).zfill(2), s) for s in signals if s.get("number") and has_name(s) and (not (p and s.get("period")) or listed_here(s))), None)
+    if named:
+        return named
+    nn = fetch.number_of(sig) or ((m := re.search(r"\.(\d+)$", sig)) and m[1].zfill(2))
+    return next(((str(s["number"]).zfill(2), s) for s in signals if nn and s.get("number") and int(s["number"]) == int(nn) and not (p and s.get("period"))), None)
+
+
+def listed_twice(r, signals):
+    """Did tools/fetch put this row together with another signal, because its period is a multiple or a part of that one's and the dips fall on the same days? TIC 38825265.02 has three times the 3.31337 days of the planet b. The signal, or None"""
+    p = float(r["period_days"]) if r.get("period_days") else None
+    return next((s for s in signals if p and s.get("period") and _harmonic(p, s["period"]) and any(abs(((x.get("period") or {}).get("value") or 0)/p-1) < .005 for x in s.get("listings") or [])), None)
+
+
+def complete(record, number, got):
+    """A list that gives only a period, or a period that is wrong in a late digit or that has only some of the dips: what is missing or wrong comes from the light, as tools/settle found it, and the record says so. True if something was written.
+    With the wrong period left there every later step asked for that one, and the rule against another period stopped what the light had settled (TIC 427377458.01)."""
+    p = Path(record)/"signals.json"
+    d, did = verdict.read(p), False
+    info = beats.period_of(record, number, got)
+    if not info or info["state"] not in ("SETTLED", "CORRECTED"):
+        return False
+    for s in d["signals"]:
+        if str(s.get("number")).zfill(2) != number:
+            continue
+        lacks = [(a, b) for a, b in (("period", "period"), ("epoch", "epoch"), ("duration_hours", "hours"), ("depth_ppm", "depth_ppm")) if not s.get(a) and info.get(b) is not None]
+        if info["state"] == "CORRECTED" and info.get("period") and s.get("period") != info["period"]:
+            s["from_the_light"], lacks = dict(was=(s.get("from_the_light") or {}).get("was") or {k: s.get(k) for k in ("period", "epoch")}, **({"orbits": info["orbits"]} if info.get("orbits") else {})), [("period", "period"), *lacks]
+        if any(a in ("period", "epoch") for a, _ in lacks):    # period and day belong together
+            lacks = list(dict.fromkeys([("period", "period"), ("epoch", "epoch"), *lacks]))
+        for a, b in lacks:
+            if info.get(b) is not None:
+                s[a], did = info[b], True
+        if lacks and did:
+            s["from_the_light"] = dict(s.get("from_the_light") or {}, what=[a for a, _ in lacks], by="tools/explain, told nothing")
+    if did:
+        fetch.write(p, json.dumps(d, indent=1, ensure_ascii=False)+"\n")
+    return did
+
+
+FOUND = "tools/explain, told nothing"    # who found a signal that no list has
+
+
+def unlisted(record, star):
+    """The signals that the light settles by the rules for a listed one and that no list has go into own_signals.json, and from there the same way as the others: they are measured, they have to pass every rule, and then they may vouch for the others of the star as those may for them
+    (Lissauer et al. 2012 and Dransfield et al. 2022 count every sound signal, whoever saw it first). On 28 December 2026 the light of 8 of 230 stars had one. How many are new?"""
+    pp.join_own(record)
+    p, new = record/"own_signals.json", []
+    own = verdict.read(p) or dict(what_this_is="Signals that no public list has.", signals=[])
+    for x in verdict.to_measure(record):
+        no = next(str(n) for n in range(91, 1000) if str(n) not in {str(s["number"]) for s in [*own["signals"], *new]})
+        new.append(dict(number=no, name=f"{star}.{no}", names=[f"{star}.{no}"], period=x["period"], epoch=x["epoch"], duration_hours=x["hours"], depth_ppm=x["depth_ppm"], length_from="the search", listed_by="this project", found_by=FOUND))
+    if new:
+        fetch.write(p, json.dumps(dict(own, signals=own["signals"]+new), indent=1, ensure_ascii=False)+"\n")
+        pp.join_own(record)
+    return len(new)
+
+
+def owed(record, star):
+    """A record from before 28 December 2026 may have signals that only the light has, and nobody has made them candidates."""
+    return (record/"settle.json").is_file() and any(x["end"] == "settled" and x["error"] < WRONG for x in (verdict.read(record/"settle.json") or {}).get("also", ())) and unlisted(record, star) > 0
+
+
+def own_rows(record, rows):
+    """The signals of the star that only the light has, as rows of the list, without those that are in it."""
+    names = {r["signal"] for r in rows}
+    return [dict(signal=s["name"], tic=rows[0].get("tic") if rows else None, source=FOUND, period_days=s["period"], depth_ppm=s["depth_ppm"]) for s in (verdict.read(Path(record)/"own_signals.json") or {}).get("signals", []) if s.get("found_by") == FOUND and s["name"] not in names]
+
+
+def ours_to_mend(why):
+    """Did a program break? Then it is no archive that is silent."""
+    return bool(re.search(r"\b(?!Failed|URLError|HTTPError|TimeoutError|ConnectionError)[A-Z]\w*(?:Error|Exception|Expired)\b", str(why)))
+
+
+STOPPED = "odds stopped after the first trials"    # the words of fpp.py, which needs another Python
+
+
+def causes(odds, most=3):
+    """Which other causes hold the largest shares, in words."""
+    some = {w: sum(verdict.number(odds, f"share_{k}{twin}") or 0. for twin in ("", "x2P")) for k, w in words.SCENARIOS.items()}    # x2P: the same with two like stars and twice the period
+    return {w: float(f"{v:.3g}") for w, v in sorted(some.items(), key=lambda x: -x[1])[:most] if v > 0}
+
+
+def silent(record):
+    """What an archive still owes, or nothing."""
+    return "; ".join(f"{k}: {why[:80]}" for k, why in (verdict.open_parts(record) or {}).items())
+
+
+def spent(record):
+    return {k: s.get("seconds") for k, s in pp.state(record).items() if s.get("seconds") is not None}
+
+
+def failed(record, step):
+    s = pp.state(record).get(step, {})
+    return s.get("why") or pp.ended_why(s.get("code"), "")
+
+
+def standing(record, nn):
+    """The rules that need neither odds nor the search for earlier work, as far as the record goes: (those that do not hold, those that an archive or a test still owes)."""
+    d = verdict.inputs(record, nn)
+    rules = [x for x in verdict.judge(**d)["rules"] if x.get("decides", True) and not x["rule"].startswith(ODDS+LATER) and not (x["rule"].startswith(COUNTED) and not x["another_cause"]) and not (x["rule"].startswith(DOUBLE) and x["state"] == verdict.OPEN)]
+    no = [x for x in rules if x["state"] == verdict.NO]
+    return no, [x for x in rules if x["state"] == verdict.OPEN]
+
+
+def rests_on(data):
+    """On which light do the answers rest, and has an exam with planted planets been held on that kind? Exam 2 (28 December 2026) asked for periods in the two-minute light of TESS only. (kind, {maker and cadence: curves})
+    two-minute: all of it is that light. mixed: some is. full images: TESS, made from the full images by TESS-SPOC or QLP. K2, Kepler: other telescopes."""
+    some = [f for f in data.get("files", []) if f["what"] == "light curve" and not f.get("error")]
+    slow = {f["no"] for f in some if f["mission"] == "TESS" and f["maker"] == "SPOC" and f.get("cadence_s") == 120}
+    some = [f for f in some if not (f["mission"] == "TESS" and f["maker"] == "SPOC" and f.get("cadence_s") == 20 and f.get("no") in slow)]    # no program asks the light of 20 seconds (measure.load): the same sector is there with two minutes too, in all 181 sectors of our three samples
+    count_ = {}
+    for f in some:
+        k = " ".join(str(x) for x in (f["mission"], f["maker"] if f["maker"] != f["mission"] else None, f"{f['cadence_s']:.0f} s" if f.get("cadence_s") else None) if x)
+        count_[k] = count_.get(k, 0)+1
+    two = sum(f["mission"] == "TESS" and f["maker"] == "SPOC" and f.get("cadence_s") == 120 for f in some)
+    others = sorted({f["mission"] for f in some}-{"TESS"})
+    return "+".join(others+(["TESS"] if any(f["mission"] == "TESS" for f in some) else [])) if others else "two-minute" if two and two == len(some) else "mixed" if two else "full images", count_
+
+
+CERTIFIED, NOT_YET = "certified by exam 2", "period not certified yet"
+FAINTEST, LARGEST, LOOSEST = 12.78, 4.65, 3.05    # the edges of the 1,478 stars of exam 2: magnitude for TESS, radius in suns, log g. What the exam shows, it shows for stars inside. It took none that the TESS Input Catalog calls GIANT. Only 38 lay between log g 3.05 and 3.5
+TWO = "two_minute"    # beside the records: the same star with its two-minute light alone
+
+
+def two_minute_alone(record, star):
+    """settle.json of the same star, asked with its two-minute light alone. The files are links, so nothing is fetched. None if that light is not there or cannot be asked."""
+    data = verdict.read(record/"data.json") or {}
+    some = [f for f in data.get("files", []) if f["what"] == "light curve" and not f.get("error") and f["mission"] == "TESS" and f["maker"] == "SPOC" and f.get("cadence_s") == 120]
+    if not some:
+        return None
+    sub = record.parent/TWO/record.name
+    (sub/"data").mkdir(parents=True, exist_ok=True)
+    for p in (sub/"data").iterdir():
+        if p.name not in {f["name"] for f in some}:
+            p.unlink()
+    for f in some:
+        p = sub/"data"/f["name"]
+        if not (p.exists() or p.is_symlink()):
+            p.symlink_to((record/"data"/f["name"]).resolve())
+    for name in ("star.json", "signals.json", "identity.json"):
+        shutil.copyfile(record/name, sub/name)
+    text = json.dumps(dict(data, files=some), indent=1)
+    if not (sub/"data.json").is_file() or (sub/"data.json").read_text() != text:
+        (sub/"data.json").write_text(text)
+    good = all(pp.run(step, sub, star, say=lambda *_: None) for step in ("explain", "settle"))
+    return verdict.read(sub/"settle.json") if good else None
+
+
+def unlike_the_exam(record):
+    """Why exam 2 had no star like this one, or an empty text."""
+    who, tic, star = verdict.read(record/"identity.json") or {}, ((verdict.read(record/"catalogues.json") or {}).get("tic") or {}).get("star") or {}, verdict.read(record/"star.json")
+    bright, size, logg = who.get("tess_mag"), verdict.number(star, "star_radius"), verdict.number(star, "star_logg")
+    if bright is None or not size:
+        return "nobody says how bright or how large the star is"
+    if bright >= FAINTEST:
+        return f"the star has magnitude {bright:.2f} for TESS, and the exam had stars brighter than {FAINTEST}"
+    if tic.get("lumclass") == "GIANT" or size > LARGEST or logg is not None and logg < LOOSEST:
+        return f"the star is a giant ({size:.2f} solar radii), and the exam had none"
+    return ""
+
+
+def certified(kind, x, alone, number, unlike="", wrong=WRONG):
+    """May it be said that an exam with planted planets covers this period? (word, why). x: what all the light says, alone: settle.json of the two-minute light alone, if there is other light too. unlike: why the exam had no such star (unlike_the_exam).
+    Exam 2 was held on the two-minute light of TESS. A period that this light alone settles, by the same rules, is covered by it, whatever other light says the same.
+    Same: over the two-minute light the two clocks part by one transit length at most (honest.same_period). One sector knows a period less well than years do, and TOI-6908.01 has 3.7126 days there and 3.7120 in all."""
+    if kind in ("two-minute", "mixed") and unlike:
+        return NOT_YET, unlike
+    if kind == "two-minute":
+        return CERTIFIED, "all of its light is the two-minute light of TESS"
+    if kind != "mixed":
+        return NOT_YET, f"its light is of another kind ({kind}), and no exam has been held on that"
+    y = ((alone or {}).get("signals") or {}).get(number)
+    if not y or y.get("state") not in ("SETTLED", "CORRECTED"):
+        return NOT_YET, "the two-minute light alone does not settle it: "+((y or {}).get("state") or "it could not be asked")
+    if not settle.honest_same(x["period"], y["period"], x["hours"], alone["span_days"]):
+        return NOT_YET, f"the two-minute light alone settles another period, {y['period']:.6f} days"
+    if y["error"] >= wrong or not y["agreed"]:
+        return NOT_YET, "the two-minute light alone has the same period, but "+(f"with a chance of {y['error']:.2g} that it is wrong" if y["error"] >= wrong else "its second program does not settle it")
+    return CERTIFIED, f"the two-minute light alone settles the same period, wrong with a chance of {y['error']:.2g}"
+
+
+def gap_aliases(record, numbers, wrong=WRONG, call=subprocess.run):
+    """After a period is released on a star with a gap over 100 days, weigh rival orbit counts across the gap. Kept in gap_alias.json per signal and reused while settle.json, gap_alias.py and border match."""
+    record, want = Path(record), sorted(set(numbers))
+    h = hashlib.sha256()
+    for p in (record/"settle.json", Path(__file__).resolve().parent/"gap_alias.py"):
+        h.update(p.read_bytes() if p.is_file() else b"-")
+    h.update(f"{wrong}".encode())
+    sig, cache = h.hexdigest(), record/"gap_alias.json"
+    old = verdict.read(cache)
+    if isinstance(old, dict) and old.get("digest") == sig and isinstance(old.get("signals"), dict):
+        stored = dict(old["signals"])
+        checked = set(old.get("checked") if isinstance(old.get("checked"), list) else stored.keys())
+    else:
+        stored, checked = {}, set()
+    missing = [n for n in want if n not in checked]
+    if not missing:
+        return {n: stored[n] for n in want if n in stored}
+    begin = time.monotonic()
+    got = call([str(Path(__file__).resolve().parents[2]/"tools/gap_alias"), "--border", str(wrong), str(record), *missing], capture_output=True, text=True, timeout=600)
+    need(got.returncode == 0, f"gap_alias failed: {pp.ended_why(got.returncode, (got.stderr or got.stdout).strip())}")
+    res = json.loads(got.stdout) if got.stdout.strip() else {}
+    stored.update(res)
+    checked.update(missing)
+    cache.write_text(json.dumps(dict(digest=sig, border=wrong, checked=sorted(checked), seconds=round(time.monotonic()-begin, 2), signals=stored), indent=1)+"\n")
+    return {n: stored[n] for n in want if n in stored}
+
+
+def one(star, rows, folder, place, to="earlier", wrong=WRONG, first=True):
+    """One star, as far as its best signal goes. first: a sign of a companion ends it at once, and not only with the other rules."""
+    record = place(folder, star).resolve()
+    record.mkdir(parents=True, exist_ok=True)
+    with (record/".lock").open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        return _one(star, rows, folder, record, to, wrong, first)
+
+
+def _one(star, rows, folder, record, to="earlier", wrong=WRONG, first=True):
+    (record/"star.txt").exists() or (record/"star.txt").write_text(star+"\n")
+    go = lambda step, nn=None, row=None, quick=False, again=(): pp.run(step, record, star, nn, row, again, quick, say=lambda *_: None)
+    left = list(rows)
+    out = []
+
+    def end(r, how, stage, why="", **more):
+        left.remove(r)
+        if "steps" not in more:
+            sv = step_versions(record)
+            if sv:
+                more["steps"] = sv
+        if how == "WAITS" and "waits_for" not in more:
+            more["waits_for"] = silent(record) or str(why)[:160]
+        out.append(tell(folder, r, star, how, stage, why, record=record, seconds=spent(record), **more))
+
+    def all_(how, stage, why):
+        for r in list(left):
+            end(r, how, stage, why)
+        return out
+    # ---- the light
+    data_open = (verdict.read(record/"data.json") or {}).get("parts", {}).get("data", {}).get("state") == "NOT DONE"
+    if not (record/"settle.json").is_file() or data_open:
+        if not go("fetch", quick=False if (record/"settle.json").is_file() else "light"):
+            why = failed(record, "fetch")
+            none = "MAST has no light curve of a kind that is used here" in json.dumps(verdict.read(record/"data.json") or {}) or "no light curve" in why
+            return all_("STOPPED" if none else "ERROR" if ours_to_mend(why) else "WAITS", "light", why)
+    pp.join_own(record)    # signals that no table of candidates has
+    data = verdict.read(record/"data.json") or {}
+    if not any(f["what"] == "light curve" and not f.get("error") for f in data.get("files", [])):
+        return all_("STOPPED", "light", "MAST has no light curve of a kind that is used here")
+    import uploads    # here, for it needs volume, and that needs this file
+    uploads.strip(record, record.parent.with_name(record.parent.name+"_uploads")/record.name)
+    if theirs := uploads.left(record):
+        return all_("ERROR", "star", f"what users uploaded to ExoFOP is still in the record: {theirs[0]}"[:300])
+    if not go("star"):
+        return all_("WAITS" if silent(record) else "ERROR", "star", failed(record, "star")+(f" · {silent(record)}" if silent(record) else ""))
+    s = verdict.read(record/"star.json")
+    if not (verdict.number(s, "star_density") and verdict.number(s, "star_radius")):
+        return all_("WAITS" if silent(record) else "STOPPED", "star", "the catalogues give no density or no radius"+(f" · {silent(record)}" if silent(record) else ""))
+    sign, why, _ = verdict.companion(s)
+    if sign == "DIFFERS" and (first or verdict.two_lights(s, None)):    # two sets of lines or an eclipse of the star itself end it. Every other sign is asked in the odds, with a companion taken for certain (verdict.surely_double), unless `first`
+        m = re.search(r"RUWE ([\d.]+) is above ([\d.]+)", why or "")
+        extra = dict(stop_rule="the star shows no sign of a companion", **({"stop_value": float(m[1]), "stop_limit": float(m[2]), "stop_room": round(float(m[2])/float(m[1]), 4)} if m else {}))
+        for r in list(left):
+            end(r, "STOPPED", "star", f"the star shows a sign of a companion: {why}", light_sum=light_sum(data), **extra)
+        return out
+    lc_sum = light_sum(data)
+    signals = (verdict.read(record/"signals.json") or {}).get("signals", [])
+    number = {}
+    for r in list(left):
+        hit = number_of(r, signals)
+        twin = None if hit else listed_twice(r, signals)
+        if twin:
+            end(r, "STOPPED", "period", f"it has the dips of {twin.get('name')}, listed twice"+(f" with {float(r['period_days']):g} and {twin['period']:g} days" if r.get("period_days") else ""), light_sum=lc_sum, stop_rule="period: listed twice")
+            continue
+        if not hit:
+            end(r, "ERROR", "light", "the record of the star does not have the signal of the list", light_sum=lc_sum)
+            continue
+        number[r["signal"]] = hit[0]
+        depth = hit[1].get("depth_ppm") or (float(r["depth_ppm"]) if r.get("depth_ppm") else None)
+        radius = verdict.number(s, "star_radius")
+        if depth and least_size(depth, radius)*math.sqrt(1.5) >= verdict.RADIUS:    # as large as that with an evenly bright star
+            why, heavy = light_enough(record, hit[1], s)
+            least = least_size(depth, radius)
+            if why.startswith("NOT DONE") or why == verdict.NO_MASS_ERR:
+                end(r, "WAITS", "size", why, light_sum=lc_sum)
+            elif why.startswith(verdict.LOST):    # by the clock of the list. The light knows it better, and then the verdict asks again
+                continue
+            elif why and least >= verdict.RADIUS:
+                end(r, "STOPPED", "size", f"a dip of {depth:.0f} ppm at a star of {radius:.2f} solar radii needs at least {least:.1f} Earth radii, and {why}", light_sum=lc_sum, radius_least=round(least, 2), body=heavy, stop_rule=f"it is smaller than {verdict.RADIUS:.0f} Earth radii", stop_value=round(least, 4), stop_limit=verdict.RADIUS, stop_room=round(verdict.RADIUS/least, 4))
+    if not left:
+        return out
+    # ---- the period
+    if not (go("explain") and go("settle")):
+        why = failed(record, "explain" if pp.state(record).get("explain", {}).get("state") != "DONE" else "settle")
+        return all_("WAITS" if raw.MISSING in why or why == pp.TIMED_OUT else "STOPPED" if re.search(r"no light curve with more than|no light curve of a known kind", why) else "ERROR", "light" if "no light curve" in why else "period", why)
+    if unlisted(record, star) and not (go("explain") and go("settle")):    # what the light has besides goes the same way
+        why = failed(record, "explain" if pp.state(record).get("explain", {}).get("state") != "DONE" else "settle")
+        return all_("WAITS" if raw.MISSING in why or why == pp.TIMED_OUT else "ERROR", "period", why)
+    got = verdict.read(record/"settle.json")
+    for r in own_rows(record, rows):
+        x = last_lines(folder).get(r["signal"], {})
+        if x.get("end") == "STOPPED" or x.get("end") == "PASSED" and STAGES.index(x["stage"]) >= UP_TO[to]:    # it is through already, and an earlier stage may not take its place
+            continue
+        number[r["signal"]] = r["signal"].rsplit(".", 1)[1]
+        left.append(r)
+        if least_size(r["depth_ppm"], verdict.number(s, "star_radius")) >= verdict.RADIUS:
+            least = least_size(r["depth_ppm"], verdict.number(s, "star_radius"))
+            end(r, "STOPPED", "size", f"a dip of {r['depth_ppm']:.0f} ppm at a star of {verdict.number(s, 'star_radius'):.2f} solar radii needs at least {least:.1f} Earth radii", light_sum=lc_sum, radius_least=round(least, 2), stop_rule=f"it is smaller than {verdict.RADIUS:.0f} Earth radii", stop_value=round(least, 4), stop_limit=verdict.RADIUS, stop_room=round(verdict.RADIUS/least, 4))
+    if not left:
+        return out
+    facts, (kind, curves) = {}, rests_on(data)
+    for r in list(left):
+        x = got["signals"].get(number[r["signal"]]) or dict(state="NOT FOUND")
+        facts[r["signal"]] = f = dict(number=number[r["signal"]], settle={k: x.get(k) for k in ("state", "period", "epoch", "hours", "depth_ppm", "sigma", "error_b", "error", "agreed", "chances", "periods", "listed_period", "orbits", "beside_the_list", "end", "same_as") if x.get(k) is not None}, light_curves=got["light_curves"], light_sum=lc_sum, span_days=got["span_days"], rests_on=kind, light=curves, runs=got["runs"])
+        if x["state"] not in ("SETTLED", "CORRECTED"):
+            end(r, "STOPPED", "period", x["state"], stop_rule=f"period: {x['state']}", **f)
+        elif x["error"] >= wrong:
+            end(r, "STOPPED", "chance", f"the chance of a wrong period is {x['error']:.2g}", stop_rule=f"no other period: settled, and the chance is below {wrong}", stop_value=x["error"], stop_limit=wrong, stop_room=round(wrong/x["error"], 4) if x["error"] else None, **f)
+        elif not x["agreed"]:
+            end(r, "STOPPED", "agreement", "the older rules do not settle this period", stop_rule="second program settles the same period", **f)
+    if left and got["span_days"] > 100:
+        try:
+            held = gap_aliases(record, [number[r["signal"]] for r in left], wrong)
+        except (ValueError, OSError, subprocess.TimeoutExpired) as exc:
+            why = str(exc)[:300]
+            return all_("WAITS" if raw.MISSING in why else "ERROR", "period", why)
+        for r in list(left):
+            g = held.get(number[r["signal"]])
+            if g and g.get("state") == "OPEN":
+                f = facts[r["signal"]]
+                f["settle"] = dict(f["settle"], state="OPEN", periods=g["periods"], chances=g["chances"], days_differ=g["days_differ"], gap_alias_error=g["p_other"])
+                end(r, "STOPPED", "period", "OPEN", stop_rule="period: OPEN", **f)
+            elif g and g.get("state") == "NOT TESTED":
+                f = facts[r["signal"]]
+                f["settle"] = dict(f["settle"], state="NOT TESTED")
+                end(r, "STOPPED", "period", f"NOT TESTED: {g.get('why') or 'gap alias check could not run'}", stop_rule="period: NOT TESTED", **f)
+    unlike = unlike_the_exam(record)
+    alone = two_minute_alone(record, star) if left and kind == "mixed" and not unlike else None
+    for r in left:
+        nn = number[r["signal"]]
+        facts[r["signal"]]["exam"], facts[r["signal"]]["exam_why"] = certified(kind, got["signals"][nn], alone, nn, unlike, wrong)
+    if to == "settle" or not left:
+        for r in list(left):
+            end(r, "PASSED", "agreement", **facts[r["signal"]])
+        return out
+    # ---- pixels, and everything that can be measured
+    if not go("fetch"):
+        why = failed(record, "fetch")
+        return all_("ERROR" if ours_to_mend(why) else "WAITS", "measured", why)
+    pp.join_own(record)
+    for r in left:
+        complete(record, number[r["signal"]], got)
+    go("star")
+    go("explain")
+    go("settle")
+    if to == "ready":    # everything that needs the fast period search is done: another computer may measure
+        for r in list(left):
+            end(r, "PASSED", "agreement", **facts[r["signal"]])
+        return out
+    tried = {number[r["signal"]] for r in left}
+    for r in list(left):
+        nn = number[r["signal"]]
+        row = next((x for n, x in pp.signals(record) if n == nn), None)
+        if row is None:
+            end(r, "STOPPED", "measured", "the lists give no epoch, length or depth, or one that cannot be", **facts[r["signal"]])
+        elif not go("measure", nn, row):
+            state = pp.state(record).get(f"measure {nn}", {})
+            end(r, "WAITS" if raw.MISSING in str(state.get("why") or "") or state.get("why") == pp.TIMED_OUT else "STOPPED" if state.get("state") == "UNSEEN" else "ERROR", "measured", state.get("why"), **facts[r["signal"]])
+        else:
+            planet = verdict.read(record/f"planet_{nn}.json")
+            pw = pixels_word(planet)
+            facts[r["signal"]].update({k: v for k, v in dict(radius=verdict.number(planet, "planet_radius"), transits=verdict.number(planet, "transits_used"), epoch=verdict.number(planet, "epoch"), hours=verdict.number(planet, "duration"), depth_ppm=verdict.number(planet, "depth_mean"), pixels_word=pw).items() if v is not None})
+            no, _ = standing(record, nn)
+            if no:    # nothing that comes later can mend it
+                end(r, "STOPPED", "gates", "; ".join(f"{x['rule']}: {x['why'][:120]}" for x in no), rules=[x["rule"] for x in no], failed_rules=rule_detail(no), another_cause=any(x["another_cause"] for x in no), **facts[r["signal"]])
+    if not left:
+        return out
+    kind, why = pp.measure_confirmed(record, go, skip=tried)
+    if kind:
+        return all_(kind, "measured", why)
+    nn0 = number[left[0]["signal"]]
+    good = go("followup", nn0)
+    for r in list(left):
+        no, open_ = standing(record, number[r["signal"]])
+        if no:
+            end(r, "STOPPED", "gates", "; ".join(f"{x['rule']}: {x['why'][:120]}" for x in no), rules=[x["rule"] for x in no], failed_rules=rule_detail(no), another_cause=any(x["another_cause"] for x in no), **facts[r["signal"]])
+        elif not good:
+            why = failed(record, f"followup {nn0}")
+            end(r, "ERROR" if ours_to_mend(why) else "WAITS", "gates", why, **facts[r["signal"]])
+        elif any(x["rule"].startswith(WAIT) for x in open_):
+            end(r, "WAITS", "gates", silent(record), **facts[r["signal"]])
+        elif open_:
+            end(r, "STOPPED", "gates", "not tested: "+"; ".join(f"{x['rule']}: {x['why'][:120]}" for x in open_), rules=["not tested: "+x["rule"] for x in open_], failed_rules=rule_detail(open_), **facts[r["signal"]])
+        elif to == "gates":
+            end(r, "PASSED", "gates", **facts[r["signal"]])
+    if not left:
+        return out
+    # ---- the odds
+    speeds.path(record)
+    for r in list(left):
+        nn = number[r["signal"]]
+        cause = pp.other_cause(record, nn)
+        if cause:
+            end(r, "STOPPED", "gates", cause, **facts[r["signal"]])
+        elif not go("fpp", nn, next(x for n, x in pp.signals(record) if n == nn), quick="stop"):
+            why = failed(record, f"fpp {nn}")
+            end(r, "WAITS" if raw.MISSING in why or "Gaia DR3 did not answer" in why else "ERROR", "odds", why, **facts[r["signal"]])
+        else:
+            odds = verdict.read(record/f"fpp_{nn}.json")
+            planet = verdict.read(record/f"planet_{nn}.json")
+            facts[r["signal"]].update(fpp=verdict.number(odds, "fpp"), fpp_plain=verdict.number(odds, "fpp_plain"), fpp_upper_95=verdict.number(odds, "fpp_upper_95"), nfpp=verdict.number(odds, "nfpp_plain"), nfpp_corrected=verdict.number(odds, "nfpp"), causes=causes(odds), radius=verdict.number(planet, "planet_radius"))
+            if any(c["what"] == STOPPED for c in odds["checks"]):
+                fpp_v, nfpp_v = facts[r["signal"]]["fpp"], facts[r["signal"]]["nfpp"]
+                lim_rule = f"the chance of another cause is below {verdict.FPP}" if fpp_v is not None and fpp_v >= verdict.FPP else f"the part of known neighbours is below {verdict.NFPP}"
+                lim_val, lim_cap = (fpp_v, verdict.FPP) if fpp_v is not None and fpp_v >= verdict.FPP else (nfpp_v, verdict.NFPP)
+                end(r, "STOPPED", "odds", f"another cause has {fpp_v:.2g}, known neighbours {nfpp_v:.2g}: {', '.join(f'{k} {v:.2g}' for k, v in facts[r['signal']]['causes'].items())}", stop_rule=lim_rule, stop_value=lim_val, stop_limit=lim_cap, stop_room=round(lim_cap/lim_val, 4) if lim_val else None, **facts[r["signal"]])
+    for r in list(left):    # with the odds of the others of the star, that may vouch for it
+        nn = number[r["signal"]]
+        judged = verdict.judge(**verdict.inputs(record, nn))
+        if (judged.get("odds") or {}).get("used") is not None:
+            facts[r["signal"]]["fpp_used"] = judged["odds"]["used"]
+        if judged.get("waits_for"):
+            facts[r["signal"]]["waits_for_candidates"] = judged["waits_for"]
+        if (judged.get("odds") or {}).get("partners"):
+            facts[r["signal"]]["family_confirmed"] = dict(partners=judged["odds"]["partners"], factor=judged["odds"]["factor"], fpp_alone=judged["odds"]["alone"], fpp_with_factor=judged["odds"]["used"], rule_version=judged["odds"].get("rule_version"))
+        no = [x for x in judged["rules"] if x.get("decides", True) and x["state"] == verdict.NO and not x["rule"].startswith(LATER)]
+        open_ = [x for x in judged["rules"] if x.get("decides", True) and x["state"] == verdict.OPEN and not x["rule"].startswith(LATER)]
+        if no:
+            end(r, "STOPPED", "odds", "; ".join(f"{x['rule']}: {x['why'][:120]}" for x in no), rules=[x["rule"] for x in no], failed_rules=rule_detail(no), **facts[r["signal"]])
+        elif open_:
+            _, bad_odds, _ = verdict.odds_record(record, nn)
+            if bad_odds:
+                end(r, "ERROR", "odds", "; ".join(bad_odds)[:300], rules=["not tested: "+x["rule"] for x in open_], failed_rules=rule_detail(open_), **facts[r["signal"]])
+            elif any(x["rule"].startswith(WAIT) for x in open_):
+                end(r, "WAITS", "odds", silent(record), **facts[r["signal"]])
+            else:
+                end(r, "STOPPED", "odds", "not tested: "+"; ".join(f"{x['rule']}: {x['why'][:120]}" for x in open_), rules=["not tested: "+x["rule"] for x in open_], failed_rules=rule_detail(open_), **facts[r["signal"]])
+        elif to == "odds":
+            end(r, "PASSED", "odds", **facts[r["signal"]])
+    if not left:
+        return out
+    # ---- has somebody settled it?
+    if not go("prior", quick="lean"):
+        why = failed(record, "prior")
+        return all_("ERROR" if ours_to_mend(why) else "WAITS", "earlier", why)
+    known = pp.settled_ones(record, [(n, x) for n, x in pp.signals(record) if n in {number[r["signal"]] for r in left}])
+    for r in list(left):
+        if number[r["signal"]] in known:
+            said = " · ".join(str(x) for x in known[number[r["signal"]]])[:400]
+            end(r, "STOPPED", "earlier", said, earlier_work=said, **facts[r["signal"]])
+    if left and not go("verdict"):
+        return all_("ERROR", "earlier", failed(record, "verdict"))
+    kinds = (verdict.read(record/"verdict.json") or {}).get("signals", {})
+    for r in list(left):
+        nn = number[r["signal"]]
+        v = kinds.get(nn) or dict(verdict="UNDECIDED", rules=[])
+        more = dict(
+            facts[r["signal"]], verdict=v["verdict"],
+            **({"fpp_used": (v.get("odds") or {}).get("used")} if (v.get("odds") or {}).get("used") is not None else {}),
+            **({"waits_for_candidates": v["waits_for"]} if v.get("waits_for") else {}),
+            **({"family_confirmed": dict(partners=v["odds"]["partners"], factor=v["odds"]["factor"], fpp_alone=v["odds"]["alone"], fpp_with_factor=v["odds"]["used"], rule_version=v["odds"].get("rule_version"))} if (v.get("odds") or {}).get("partners") else {}),
+        )
+        no = [x for x in v["rules"] if x["state"] != verdict.YES and x.get("decides", True)]
+        why = "; ".join(f"{x['rule']}: {x['why'][:120]}" for x in no)
+        end(r, "PASSED" if v["verdict"] == "VALIDATED" else "WAITS" if v["verdict"] in ("UNDECIDED", "TO BE EXPLAINED") else "STOPPED", "earlier", why, rules=[x["rule"] for x in no], failed_rules=rule_detail(no), **more)
+    return out
+
+
+def open_(x, deep, again=()):
+    """True when a signal's last bulk.jsonl line still needs work up to stage index `deep`."""
+    old = x and x["stage"] == "period" and x["why"] == "ANOTHER PERIOD" and (x.get("settle") or {}).get("agreed") and "end" not in x["settle"]    # from before the light was asked whether it excludes the listed period (28 December 2026)
+    since = min((STAGES.index(s) for s in again if s in STAGES), default=None)
+    rejudge = bool(x and (x["stage"] in again or since is not None and x["stage"] in STAGES and STAGES.index(x["stage"]) >= since and x["end"] in ("STOPPED", "PASSED")))
+    return x is None or old and deep > 5 or x["end"] in ("WAITS", "ERROR") and pp.TIMED_OUT not in str(x.get("why")) or rejudge or x["end"] == "PASSED" and STAGES.index(x["stage"]) < deep
+
+
+def bulk(table, folder, place, to="earlier", workers=4, most=None, tidy=False, say=print, run=one, again=(), first=True, rounds=(), sleep=time.sleep):
+    """All stars of the list. again: stages whose signals are judged once more, because the stage has changed."""
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    changed = archives.daily() if run is one else []
+    need(not changed, f"an archive gives another answer than it should: {changed}. Look at tools/archives --check")
+    stars, done = rows_of(table)[:most], last_lines(folder)
+    deep = UP_TO[to]
+    whole = lambda s, some: [*some, *own_rows(place(folder, s), some)]    # with what only the light has
+    for s, _ in stars if run is one and to in ("ready", "gates") else ():    # not on the way to the odds: a new signal in signals.json asks explain and measure again, and the computer that works out odds may lack the processor for that
+        owed(place(folder, s), s)
+    todo = [(s, [r for r in whole(s, some) if open_(done.get(r["signal"]), deep, again)]) for s, some in stars]
+    todo = [(s, some) for s, some in todo if some]
+    say(f"{len(stars)} stars in the list, {len(todo)} to do, up to the stage {to}")
+
+    def work(star, some, to=to):
+        if (folder/"stop").exists():
+            return []
+        try:
+            got = run(star, some, folder, place, to, **({"first": first} if run is one else {}))
+        except Exception as exc:    # one broken star may not end the run
+            rec = place(folder, star).resolve()
+            got = [tell(folder, r, star, "ERROR", "?", f"{type(exc).__name__}: {str(exc)[:300]}", record=rec) for r in some if last_lines(folder).get(r["signal"], {}).get("at", "") < begin]
+        if tidy and got and all(x["end"] == "STOPPED" and STAGES.index(x["stage"]) < MEASURED for x in got):    # what was measured keeps its light and its pixels: the rules, and the question which star loses the light, can then be asked again without the archive
+            raw.away(place(folder, star))
+        return got
+    begin = pp.now()
+
+    def all_of(lot, to):
+        with ThreadPoolExecutor(workers) as pool:
+            jobs = [pool.submit(work, *x, to) for x in lot]
+            for j in as_completed(jobs):
+                for x in j.result():
+                    say(f"{x['signal']:18} {x['end']:8} {x['stage']:10} {x['why'][:150]}")
+
+    def through(lot):
+        """One lot: what is asked for many stars at once, then star by star."""
+        new = [s for s, _ in lot if not (place(folder, s)/"settle.json").is_file()]
+        first_ = []
+        if run is one and len(new) > 1 and not (folder/"stop").exists():
+            together.places([dict(ID=some[0]["tic"]) if some[0].get("tic") else dict(KIC=some[0]["kic"]) for s, some in lot if some and (some[0].get("tic") or some[0].get("kic")) and not (place(folder, s)/"identity.json").is_file()], fetch, say)
+            together.who_are_they(new, folder, fetch, place, say)
+            ready = together.answered(folder, fetch)
+            first_ = [x for x in lot if ready(place(folder, x[0]))]
+            side = threading.Thread(target=all_of, args=(first_, "gates" if deep > 7 else to))    # who has all answers begins, while the archives are asked for the others: two stars had held up 198 for five minutes
+            side.start()
+            for wait in (0, *rounds[:1]):    # one question for many stars is worth waiting for: star by star the same takes hours, and an archive in trouble then gets a hundred times as many
+                if wait:
+                    say(f"the archives did not answer all questions for many stars, once more in {wait//60} minutes")
+                    sleep(wait)
+                if all([a == b for a, b in (f(folder, fetch, say=say) for f in (together.together, together.around, together.observations))]):
+                    break
+            side.join()
+        if deep > 7 and run is one:    # the odds of a lot in one pool, or most cores wait for the last trials of one signal
+            all_of([x for x in lot if x not in first_], "gates")
+            now = last_lines(folder)
+            lot = [(s, some) for s, some in ((s, [r for r in whole(s, some) if now.get(r["signal"], {}).get("stage") == "gates" and now[r["signal"]]["end"] == "PASSED"]) for s, some in lot) if some]
+            if lot and not (folder/"stop").exists():
+                together_odds(folder, [(place(folder, s).resolve(), now[r["signal"]]["number"]) for s, some in lot for r in some], workers, say)
+        elif first_:
+            lot = [x for x in lot if x not in first_]
+        all_of(lot, to)
+    for i in range(0, len(todo), LOT):    # Gaia is asked once for all stars of a lot: 26 questions, and not 26 for each star
+        through(todo[i:i+LOT])
+    for wait in rounds:    # an archive that was silent may answer in a while
+        now = last_lines(folder)
+        late = [(s, [r for r in whole(s, some) if now.get(r["signal"], {}).get("end") == "WAITS" and pp.TIMED_OUT not in str(now[r["signal"]].get("why"))]) for s, some in todo]    # six hours more would end the same way. `again` with its stage starts it once more
+        late = [(s, some) for s, some in late if some]
+        if not late or (folder/"stop").exists():
+            break
+        say(f"{len(late)} stars wait for an archive, next try in {wait//60} minutes")
+        sleep(wait)
+        for i in range(0, len(late), LOT):
+            through(late[i:i+LOT])
+    return count(folder, table)
+
+
+def together_odds(folder, some, workers, say, call=subprocess.run):
+    """tools/fpp --ahead for these signals. What does not come of it, tools/fpp works out by itself."""
+    with ThreadPoolExecutor(4) as pool:
+        lost = [why for why in pool.map(speeds.path, dict.fromkeys(record for record, _ in some)) if why]
+    if lost:
+        say(f"the path of the star in Gaia DR4 is missing for {len(lost)} stars, their odds go on without it: {lost[0][:160]}")
+    f = Path(folder)/"ahead.txt"
+    f.write_text("".join(f"{record} {nn}\n" for record, nn in some))
+    with (Path(folder)/"ahead.log").open("a") as log:
+        code = call([str(Path(__file__).resolve().parents[2]/"tools/fpp"), "--ahead", str(f), str(workers)], stdout=log, stderr=log).returncode
+    say(f"the odds of {len(some)} signals in one pool: {'done' if not code else f'{pp.ended_why(code)}, see ahead.log'}")
+
+
+def count(folder, table=None):
+    """What became of all signals: [(stage, end, how many)] and the reasons."""
+    some = last_lines(folder)
+    if table:
+        names = {r["signal"] for _, rows in rows_of(table) for r in rows}
+        some = {k: v for k, v in some.items() if k in names or v.get("found_by") == FOUND}
+    out = {}
+    for x in some.values():
+        out[x["stage"], x["end"]] = out.get((x["stage"], x["end"]), 0)+1
+    return sorted(out.items(), key=lambda k: (STAGES.index(k[0][0]) if k[0][0] in STAGES else 99, k[0][1])), some

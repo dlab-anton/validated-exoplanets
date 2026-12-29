@@ -1,0 +1,4 @@
+"""law.json and relation.json -> the numbers of the program"""
+import json,numpy as np
+L=json.load(open("law.json")); R=json.load(open("relation.json")); m,r=np.array(R["mass"]),np.array(R["mag"]); k=np.r_[True,np.diff(r)<0]; rd=lambda v,n=4:[round(float(x),n) for x in v]
+json.dump(dict(what="learned from 377 quiet stars, .local/experiments/orbits (learn.py): scatter of the passages in mas, its spread, the slow wander in mas/yr^2 and mas/yr^3, by G; mass and red magnitude as TRICERATOPS ties them; band: contrast in G against red light (experiments/hidden, band.py); floor: 11 of 244 known companions closer than .06 arcsec that the path speaks against",g=rd(L["g"],2),ln_s=rd(L["ln_s"]),wide_s=rd(L["wide_s"]),wander2=rd(L["wander2"],6),wander3=rd(L["wander3"],6),feet=L["feet"],mass=rd(m[k],3),red=rd(r[k]),band=[.03,1.04],floor=.047),open("tree/src/astronomy/orbits.json","w"),indent=1)

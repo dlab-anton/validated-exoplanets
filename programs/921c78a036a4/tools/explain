@@ -1,0 +1,4 @@
+#!/bin/bash
+# Which signals explain the light of a star? The period and the day of each and how likely it is, whatever the lists say. Needs NumPy, SciPy, Astropy and gcc.
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+exec "${MEASURE_PYTHON:-$(p=$(python3 -IBS "$here/own.py" python_measure); echo "${p:-python3}")}" -IB "$here/explain.py" "$@"

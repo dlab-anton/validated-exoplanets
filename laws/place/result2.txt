@@ -1,0 +1,85 @@
+set P : measured 120 , numbers 0 to 123 ; left out: {'ValueError: zero#size array to reduction operation fmax whic': 2, 'ValueError: the dip is not seen: # # # ppm': 2, 'ValueError: no light curve': 2}
+set N : measured 120 , numbers 0 to 134 ; left out: {'ValueError: the dip is not seen: # # # ppm': 22, 'ValueError: no light curve': 27, 'ValueError: zero#size array to reduction operation fmax whic': 1, 'ValueError: no transit was observed well enough': 1}
+
+| set | right | wrong | not decided |
+|---|---|---|---|
+| P | 103 of 120 (85.8 %, 78.3-91.5) | 1 of 120 (0.8 %, 0.0-4.6) | 16 of 120 (13.3 %, 7.8-20.7) |
+| N | 106 of 120 (88.3 %, 81.2-93.5) | 0 of 120 (0.0 %, 0.0-3.0) | 14 of 120 (11.7 %, 6.5-18.8) |
+   P 1 1797.02 NOT DECIDED target 0.945 [('408640', 5.9, '0.055', 0.104), ('379776', 15.9, '0.00026', 0.369)] sectors 2  today: NOT DONE 1 | potential multi-planet system
+   P 5 6054.02 NOT DECIDED target 0.986 [('010816', 12.5, '0.014', 0.644), ('318592', 56.7, '5.3e-07', 0.949)] sectors 3  today: OK 0 | potential multi; possible odd-even; low SNR
+   P 16 5993.01 NOT DECIDED target 0.984 [('550400', 4.4, '0.0086', 0.779), ('849280', 25.4, '0.0029', 0.188)] sectors 8  today: OK 0 | Kepler-450 b
+   P 22 1696.01 NOT DECIDED target 0.191 [('559680', 12.7, '0.58', 0.265), ('604672', 14.4, '0.21', 0.37)] sectors 2  today: OK 2 | TOI-1696 b
+   P 27 7056.01 NOT DECIDED target 0.323 [('417408', 2.5, '0.66', 0.071), ('311680', 27.8, '0.0054', 0.383)] sectors 1  today: DIFFERS 0 | CoRoT-11 b
+   P 33 530.01 NOT DECIDED target 0.959 [('815424', 8.7, '0.04', 0.191), ('647744', 35.8, '0.00035', 0.149)] sectors 7  today: DIFFERS 0 | TOI-530 b
+   P 43 4485.01 NOT DECIDED target 0.853 [('646272', 2.8, '0.15', 0.255), ('635264', 4.5, '0.00064', 0.832)] sectors 8  today: OK 1 | Kepler-74 b
+   P 55 5144.01 NOT DECIDED target 0.676 [('018560', 1.5, '0.32', 0.047)] sectors 3  today: OK 1 | WASP-85 A b; SPOC assuming solar radius but Rs ~ 0.9
+   P 63 4469.01 NOT DECIDED target 0.989 [('450432', 13.5, '0.005', 0.105), ('969728', 10.6, '0.0033', 0.646)] sectors 3  today: OK 0 | Wendelstein-1 b
+   P 68 7493.01 NOT DECIDED target 0.992 [('435712', 11.2, '0.0025', 0.932), ('570496', 20.0, '0.002', 0.441)] sectors 1  today: OK 0 | HATS-9 b
+   P 85 4379.01 NOT DECIDED target 0.9 [('633728', 3.0, '0.099', 0.389), ('286912', 11.0, '0.00034', 0.084)] sectors 4  today: OK 1 | TOI-4379 b; CTOI from Sam Grunblatt
+   P 102 479.01 OTHER STAR target 0.00371 [('572992', 2.3, '1', 0.671), ('702656', 83.4, '7.4e-34', 0.413)] sectors 7  today: OK 0 | WASP-49 b
+   P 105 2580.01 NOT DECIDED target 0.986 [('906368', 4.2, '0.014', 0.156)] sectors 4  today: OK 0 | CTOI from Olmschenk (2021)
+   P 106 1333.01 NOT DECIDED target 0.00836 [('523712', 2.9, '0.62', 0.189), ('479168', 7.5, '0.37', 0.011)] sectors 4  today: OK 1 | TOI 1333 b
+   P 109 7718.01 NOT DECIDED target 0.507 [('106880', 1.1, '0.49', 0.178), ('349120', 37.7, '0.00036', 0.165)] sectors 5  today: OK 0 | NGTS-10 b; no stellar parameters in TIC; SPOC is assuming solar radius but host 
+   P 112 2131.01 NOT DECIDED target 0.0439 [('833984', 18.3, '0.95', 0.165), ('833600', 29.1, '0.0035', 0.192)] sectors 7  today: OK 0 | WASP-3 b
+   P 114 505.01 NOT DECIDED target 0.476 [('314048', 17.8, '0.48', 1.088), ('486720', 38.1, '0.04', 0.723)] sectors 9  today: OK 0 | KELT-15 b
+   N 3 1002.01 NOT DECIDED target 0.987 [('932416', 7.6, '0.011', 0.338), ('933312', 13.8, '0.0013', 0.134)] sectors 1  today: OK 1
+   N 7 2365.01 NOT DECIDED target 0.987 [('102784', 4.9, '0.0089', 0.026), ('045504', 9.7, '0.0032', 0.302)] sectors 10  today: OK 0 | v-shaped; low SNR; CTOI from Marco Montalto; multiple stars in pixel; retired as
+   N 15 5962.01 NOT DECIDED target 0.182 [('268928', 1.7, '0.82', 0.222), ('268416', 11.6, '0.00017', 0.072)] sectors 2  today: OK 1 | Two stars in pixel; retired as TFOP FP/NEB
+   N 36 5075.01 NOT DECIDED target 0.086 [('744064', 12.3, '0.9', 0.316), ('864704', 27.8, '0.0059', 0.564)] sectors 4  today: DIFFERS 1 | possible odd-even; short period for host star; TFOP FP/NEB
+   N 48 5540.01 NOT DECIDED target 0.0553 [('066432', 2.8, '0.94', 0.08)] sectors 4  today: OK 1 | possibly too large for period; short period; significant odd-even at 2x previous
+   N 64 414.01 NOT DECIDED target 0.925 [('104512', 4.5, '0.075', 0.254)] sectors 2  today: OK 0
+   N 69 909.01 NOT DECIDED target 0.00749 [('007808', 10.6, '0.99', 0.101), ('013440', 1.3, '0.0029', 0.037)] sectors 6  today: OK 2 | High priority (2.7 Rp); bright; nearby star; retired as TFOP FP/NEB
+   N 87 4335.01 NOT DECIDED target 0.0217 [('264704', 6.4, '0.96', 0.336), ('940672', 12.8, '0.012', 0.112)] sectors 1  today: DIFFERS 4
+   N 110 967.01 NOT DECIDED target 0.244 [('468864', 5.3, '0.75', 0.022), ('737088', 14.5, '0.0033', 0.648)] sectors 13  today: OK 2
+   N 111 3381.01 NOT DECIDED target 0.0572 [('637184', 5.6, '0.86', 0.155), ('068032', 3.2, '0.085', 0.073)] sectors 1  today: DIFFERS 2 | found in faint-star QLP search
+   N 112 949.01 NOT DECIDED target 0.0313 [('470976', 8.9, '0.96', 0.0), ('255040', 34.5, '0.0015', 0.028)] sectors 3  today: OK 4 | Same as TOI 426.01; retired as duplicate/TFOP FP
+   N 114 3357.01 NOT DECIDED target 0.0273 [('594432', 41.9, '0.97', 0.189), ('474688', 48.2, '5.8e-05', 0.255)] sectors 4 no star there today: DIFFERS 3 | centroid plot failed
+   N 121 2148.01 NOT DECIDED target 0.623 [('750720', 19.2, '0.31', 0.185), ('011968', 33.8, '0.063', 0.8)] sectors 30 no star there today: DIFFERS 1 | V-shaped; other potential dips in LC; retired as TFOP FP/EB
+   N 127 844.01 NOT DECIDED target 0.0119 [('167488', 18.2, '0.99', 0.005), ('174080', 82.4, '6.2e-12', 0.612)] sectors 5  today: DIFFERS 2 | centroid offset on TIC 380886534
+
+the likeliest other star is one that observers name (distance and direction): 73 of 82 (89.0 %, 80.2-94.9)
+   not: (10, '1000.01', 'OTHER STAR', 16.8, 318, 1.0, [[15.0, 15.0, 45]])
+   not: (28, '1374.01', 'OTHER STAR', 23.5, 144, 0.66, [[11.0, 11.0, 135]])
+   not: (59, '1495.01', 'OTHER STAR', 19.4, 96, 0.97, [[24.0, 24.0, 112.5]])
+   not: (79, '1046.01', 'OTHER STAR', 16.1, 352, 1.0, [[20.0, 20.0, 0]])
+   not: (82, '1175.01', 'OTHER STAR', 23.7, 351, 1.0, [[7.0, 7.0, 112.5]])
+   not: (93, '4135.01', 'OTHER STAR', 46.3, 17, 0.99, [[56.0, 56.0, 0]])
+   not: (102, '928.01', 'OTHER STAR', 29.9, 327, 1.0, [[30.0, 30.0, 45]])
+   not: (110, '967.01', 'NOT DECIDED', 5.3, 304, 0.75, [[30.0, 30.0, 90]])
+   not: (124, '1392.01', 'OTHER STAR', 30.8, 139, 1.0, [[30.0, 40.0, 90]])
+
+honest? sum of the stated chance of being wrong, and how many were: P decided 0.048 1 ; N decided 0.047 0
+   chance of the target 0.0000 to 0.0067: 107 signals, stated mean 0.000, target was it in 1
+   chance of the target 0.0067 to 0.1000: 10 signals, stated mean 0.035, target was it in 2
+   chance of the target 0.1000 to 0.5000: 5 signals, stated mean 0.283, target was it in 3
+   chance of the target 0.5000 to 0.9000: 5 signals, stated mean 0.712, target was it in 4
+   chance of the target 0.9000 to 0.9933: 10 signals, stated mean 0.974, target was it in 7
+   chance of the target 0.9933 to 1.0000: 103 signals, stated mean 1.000, target was it in 103
+
+the rule of today: P without a doubt 99 of 120 (82.5 %, 74.5-88.8) ; N passed without a doubt 1 of 120 (0.8 %, 0.0-4.6) ; no usable image: P 2 N 1
+P with a doubt today that are now ON TARGET: 10 of 21
+brightness
+     to 8: {'P': '3 right, 0 wrong, 1 open', 'N': '2 right, 0 wrong, 1 open'}
+    8 to 10: {'P': '20 right, 0 wrong, 2 open', 'N': '39 right, 0 wrong, 3 open'}
+    10 to 11: {'P': '13 right, 1 wrong, 4 open', 'N': '39 right, 0 wrong, 5 open'}
+    11 to 12: {'P': '25 right, 0 wrong, 2 open', 'N': '11 right, 0 wrong, 4 open'}
+    12 to 13: {'P': '22 right, 0 wrong, 2 open', 'N': '10 right, 0 wrong, 0 open'}
+    13 to : {'P': '20 right, 0 wrong, 5 open', 'N': '5 right, 0 wrong, 1 open'}
+sectors
+     to 2: {'P': '4 right, 0 wrong, 2 open', 'N': '6 right, 0 wrong, 3 open'}
+    2 to 3: {'P': '14 right, 0 wrong, 2 open', 'N': '15 right, 0 wrong, 2 open'}
+    3 to 4: {'P': '14 right, 0 wrong, 3 open', 'N': '16 right, 0 wrong, 1 open'}
+    4 to : {'P': '71 right, 1 wrong, 9 open', 'N': '69 right, 0 wrong, 8 open'}
+stars that could make it
+     to 1: {'P': '20 right, 0 wrong, 0 open', 'N': '0 right, 0 wrong, 0 open'}
+    1 to 3: {'P': '35 right, 1 wrong, 3 open', 'N': '5 right, 0 wrong, 2 open'}
+    3 to 10: {'P': '34 right, 0 wrong, 8 open', 'N': '29 right, 0 wrong, 4 open'}
+    10 to 30: {'P': '13 right, 0 wrong, 5 open', 'N': '53 right, 0 wrong, 7 open'}
+    30 to : {'P': '1 right, 0 wrong, 0 open', 'N': '19 right, 0 wrong, 1 open'}
+depth/error
+     to 7: {'P': '2 right, 0 wrong, 0 open', 'N': '5 right, 0 wrong, 3 open'}
+    7 to 10: {'P': '0 right, 0 wrong, 2 open', 'N': '9 right, 0 wrong, 0 open'}
+    10 to 20: {'P': '11 right, 0 wrong, 2 open', 'N': '31 right, 0 wrong, 3 open'}
+    20 to 50: {'P': '22 right, 0 wrong, 6 open', 'N': '48 right, 0 wrong, 6 open'}
+    50 to : {'P': '68 right, 1 wrong, 6 open', 'N': '13 right, 0 wrong, 2 open'}
+seconds of one core for the images, for where, memory in MB: middle [ 13.2   2.8 221.5] 90 % [ 34.3   6.  298. ] most [149.6  24.1 344. ]
