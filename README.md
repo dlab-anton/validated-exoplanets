@@ -29,12 +29,13 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-003](batches/batch-003/README.md) | 2026-12-29 | 16 | not yet |
+| [batch-003](batches/batch-003/README.md) | 2026-12-29 | 16 | [10.5281/zenodo.25771232](https://doi.org/10.5281/zenodo.25771232) |
 | [batch-002](batches/batch-002/README.md) | 2026-12-29 | 106 | [10.5281/zenodo.25760107](https://doi.org/10.5281/zenodo.25760107) |
 | [batch-001](batches/batch-001/README.md) | 2026-12-29 | 24 | [10.5281/zenodo.25750348](https://doi.org/10.5281/zenodo.25750348) |
 
 ## What happened
 
+- 2026-12-29, batch-003: published, doi 10.5281/zenodo.25771232
 - 2026-12-29, TOI-6710_TIC-143842198: replaced, why added signal 02
 - 2026-12-29, TOI-6898_TIC-441158994, TOI-6851_TIC-350861689, TOI-6826_TIC-55450156, TOI-6640_TIC-167654347, TIC-462551899, TIC-440769121, TIC-363779498, TIC-32152429, TIC-313303774, TIC-231015381: replaced, why corrected who first listed the signal
 - 2026-12-29, TIC-363779498: replaced, why added earlier doubt notes and measurements for TIC 363779498.91
@@ -78,4 +79,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3.0.0, updated 2026-12-29: froze batch-003 (16 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 3.0.0, updated 2026-12-29: recorded DOI 10.5281/zenodo.25771232 for batch-003. Earlier versions remain in [log.jsonl](log.jsonl).
