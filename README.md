@@ -2,6 +2,8 @@
 
 Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 130 statistically validated planets around 116 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). I did not measure planet masses, and this work has not been reviewed by referees for a journal.
 
+![Catalogue overview: all validated planets](overview.svg)
+
 ## At a glance
 
 | Item | Value |
