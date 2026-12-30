@@ -159,6 +159,26 @@
      "not_chosen": []
     },
     {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show a wave (within-wing lag-1 +0.88, 5.2 sigma, permutation p 2e-05); explained by manual light-curve and pixel check: the 7178 K host star pulsates at 16 to 18 hours; removing the pulsations removes the folded wave (permutation p = 0.32) while all 14 transits remain on the star with the same depth and duration",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
+     },
+     "not_chosen": []
+    },
+    {
      "rule": "no neighbour can be the source",
      "state": "HOLDS",
      "why": "ON TARGET: the target 1, all other stars together 1.1e-05, from 9 sectors. The likeliest other one is 2225859864784737280, 32.8 arcsec away, with 1.1e-05; it would need an eclipse of 57.2 per cent",
@@ -654,6 +674,17 @@
      "holds": []
     },
     {
+     "off": "no waves beside the dip",
+     "kind": "rule",
+     "fpp": 0.00175154,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
      "off": "no neighbour can be the source",
      "kind": "rule",
      "fpp": 0.00175154,
@@ -985,6 +1016,26 @@
       "authority": true,
       "looser": 0,
       "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 -0.04, permutation p 0.53 over 2000 shuffles, 34 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
      },
      "not_chosen": []
     },
@@ -1474,6 +1525,17 @@
     },
     {
      "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.00212346,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
      "kind": "rule",
      "fpp": 0.00212346,
      "range": null,

@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-30: added earlier doubt notes and measurements for TOI-2081.02.
 
+> Updated on 2026-12-30: added known planets from NASA Exoplanet Archive.
+
 TOI-2081.02 is a statistically validated planet around TOI-2081 (TIC 321669174), 62 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | With the factor for several planets | Status |
@@ -14,6 +16,8 @@ TOI-2081.02 is a statistically validated planet around TOI-2081 (TIC 321669174),
 
 - TOI-2081.02 was first listed by TESS project on 2023-05-18.
 
+Another planet of this star is already known: TOI-2081 b, 10.51 days (Esparza-Borges et al. 2022).
+
 A search of 45 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar, GitHub, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28. AI readers also checked 29 earlier works for this signal, notably [zenodo:18355194](https://zenodo.org/records/18355195), [zenodo:25446285](https://zenodo.org/records/25446286), and found no prior validation.
 
 ## Why it passes as a planet
@@ -21,7 +25,7 @@ A search of 45 public lists and archives on 2026-12-28 found no earlier validati
 - Public TESS light curves show 111 repeating dips of TOI-2081.02 every 5.10966 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.037 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.037 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 - Without the other planets around this star, TOI-2081.02 would have a false-positive probability of 1.9 percent and would not pass validation.
 
 ## What is not established
@@ -41,15 +45,15 @@ A search of 45 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2081_TIC-321669174.json](TOI-2081_TIC-321669174.json).
 - Public light-curve file list: [TOI-2081_TIC-321669174_light-curve-files.csv](TOI-2081_TIC-321669174_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2081.02_folded-light.csv](TOI-2081.02_folded-light.csv), [TOI-2081.02_transits.csv](TOI-2081.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/290daa199ebe/src/astronomy/again.py) (`python3 ../../programs/290daa199ebe/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/290daa199ebe/src/astronomy/twice.py --odds .` (or [twice](../../programs/290daa199ebe/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
 - Star identifiers: TOI-2081, TIC 321669174, Gaia DR3 and DR4 1416730563570869376, 2MASS J17371272+5301326, WISE J173712.60+530132.2.
 - Alternate spellings: TOI2081, TIC-321669174, TIC321669174.
 
@@ -57,4 +61,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-2081.02. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-30: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.

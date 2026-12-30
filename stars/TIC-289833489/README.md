@@ -1,0 +1,62 @@
+# TIC 289833489.01: a statistically validated planet, 2.7 Earth radii, 4.3261 days
+
+TIC 289833489.01 is a statistically validated planet around TIC 289833489, 178 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
+
+| Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
+|---|---|---|---|---|---|---|
+| TIC 289833489.01 | 4.32606 | 2.74 | 4.6 % | 1 % | 0.48 % | validated |
+
+![Folded light and single transits of TIC 289833489.01, period 4.32606 days](TIC-289833489.01_transit.svg)
+
+## Who found it
+
+- TIC 289833489.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
+
+A search of 48 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28.
+
+## Why it passes as a planet
+
+- Public TESS light curves show 62 repeating dips of TIC 289833489.01 every 4.32606 days.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
+- Telescope pixel images show that the dip comes from this star, not from a nearby star.
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.48 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+
+## What is not established
+
+- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- This work has not been reviewed by referees for a journal.
+- I used no observer uploads from ExoFOP (such as high-resolution images or spectra).
+- An unseen companion star could still change the planet radius or refute the validation.
+- With public TRICERATOPS alone it would not pass (4.6 % and 1.9 % for a neighbouring star); pixel images and Gaia's limits on unseen companions bring it down.
+
+## What others doubted, and what I found
+
+- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): a chance of about a quarter that the light is lost on a nearby star.
+- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their classifier scored it above 0.99, yet left it off their validated list.
+- TIC 289833489.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their classifier labels it real in the low signal-to-noise band, flagging a close neighbour.
+- TIC 289833489.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their classifier gave a score of 0.705 and flagged a nearby star.
+- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score for ruling out a nearby false positive was 0.974.
+- TIC 289833489.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their classifier gave a score of 0.718 and flagged a nearby star.
+- What I measure for TIC 289833489.01: false-positive probability 0.48 percent, nearby false-positive probability 0 percent, on-target probability 0.9997, signal-to-noise 13.0 sigma (`fpp_01.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
+
+## Use of AI
+
+Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+
+## Check it
+
+- Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-289833489.json](TIC-289833489.json).
+- Public light-curve file list: [TIC-289833489_light-curve-files.csv](TIC-289833489_light-curve-files.csv).
+- Folded light and transit tables: [TIC-289833489.01_folded-light.csv](TIC-289833489.01_folded-light.csv), [TIC-289833489.01_transits.csv](TIC-289833489.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Star identifiers: TIC 289833489, Gaia DR3 and DR4 553366648730266240, 2MASS J04585839+7919174, WISE J045858.39+791917.8, APASS 60897240.
+- Alternate spellings: TIC-289833489, TIC289833489.
+
+Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../../programs/`). Public data from TESS and Gaia (European Space Agency Gaia Data Processing and Analysis Consortium); candidate lists from ExoFOP and NASA.
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.

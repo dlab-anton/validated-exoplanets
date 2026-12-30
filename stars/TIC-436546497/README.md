@@ -1,0 +1,51 @@
+# TIC 436546497.91: a statistically validated planet, 3.3 Earth radii, 13.8975 days
+
+TIC 436546497.91 is a statistically validated planet around TIC 436546497, 229 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
+
+| Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
+|---|---|---|---|---|---|---|
+| TIC 436546497.91 | 13.89750 | 3.31 | 1.3 % | 0.53 % | 0.31 % | validated |
+
+![Folded light and single transits of TIC 436546497.91, period 13.89750 days](TIC-436546497.91_transit.svg)
+
+## Who found it
+
+- TIC 436546497.91 was not in any public candidate list I searched.
+
+A search of 51 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
+
+## Why it passes as a planet
+
+- Public TESS light curves show 4 repeating dips of TIC 436546497.91 every 13.89750 days.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
+- Telescope pixel images show that the dip comes from this star, not from a nearby star.
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.31 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+
+## What is not established
+
+- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- This work has not been reviewed by referees for a journal.
+- I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
+- An unseen companion star could still change the planet radius or refute the validation.
+
+## Use of AI
+
+Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+
+## Check it
+
+- Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-436546497.json](TIC-436546497.json).
+- Public light-curve file list: [TIC-436546497_light-curve-files.csv](TIC-436546497_light-curve-files.csv).
+- Folded light and transit tables: [TIC-436546497.91_folded-light.csv](TIC-436546497.91_folded-light.csv), [TIC-436546497.91_transits.csv](TIC-436546497.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Star identifiers: TIC 436546497, Gaia DR3 and DR4 2803574915037650176, 2MASS J00552466+2238577, WISE J005524.66+223857.7, APASS 44894182.
+- Alternate spellings: TIC-436546497, TIC436546497.
+
+Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../../programs/`). Public data from TESS and Gaia (European Space Agency Gaia Data Processing and Analysis Consortium); candidate lists from ExoFOP and NASA.
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.

@@ -1,5 +1,7 @@
 # TIC 52005579.91: a statistically validated planet, 0.7 Earth radii, 9.6478 days
 
+> Updated on 2026-12-30: added known planets from NASA Exoplanet Archive.
+
 I first published Gliese 12.02 (TIC 52005579.91) on 2026-12-10 ([10.5281/zenodo.25051339](https://doi.org/10.5281/zenodo.25051339), December 2026). Here I measure it again with one program; it is not a new discovery. TIC 52005579.91 is a statistically validated planet around TIC 52005579, 12 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -14,6 +16,8 @@ I first published Gliese 12.02 (TIC 52005579.91) on 2026-12-10 ([10.5281/zenodo.
 
 - TIC 52005579.91 was first listed by the TESS mission's own signal search.
 
+Another planet of this star is already known: Gliese 12 b, 12.76 days (Kuzuhara et al. 2024).
+
 Earlier work was searched on 2026-12-10, before the first publication on 2026-12-10 ([10.5281/zenodo.25051339](https://doi.org/10.5281/zenodo.25051339)).
 
 ## Why it passes as a planet
@@ -21,7 +25,7 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 - Public TESS light curves show 10 repeating dips of TIC 52005579.91 every 9.64784 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 22 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -36,15 +40,15 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-52005579.json](TIC-52005579.json).
 - Public light-curve file list: [TIC-52005579_light-curve-files.csv](TIC-52005579_light-curve-files.csv).
 - Folded light and transit tables: [TIC-52005579.91_folded-light.csv](TIC-52005579.91_folded-light.csv), [TIC-52005579.91_transits.csv](TIC-52005579.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
 - Star identifiers: TIC 52005579, TOI-6251, GJ 12, Gaia DR3 and DR4 2768048564768256512, 2MASS J00154919+1333218.
 - Alternate spellings: TIC-52005579, TIC52005579, TOI6251.
 
@@ -52,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-30: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.

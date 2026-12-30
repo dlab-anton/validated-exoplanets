@@ -1,0 +1,149 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T08:01:21Z",
+   "seconds": 4.8,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T08:01:19Z",
+   "seconds": 2.0,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 2 sets of values of a planet, 1 of the star, 166 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 140215502.01",
+   "state": "NOT DONE",
+   "why": "no list gives its period"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 140215502.01",
+   "names": [
+    "TIC 140215502.01"
+   ],
+   "period": null,
+   "epoch": 2459194.45,
+   "duration_hours": 6.936,
+   "depth_ppm": 3850.0,
+   "values": {
+    "epoch": {
+     "value": 2459194.45,
+     "err_plus": 0.19,
+     "err_minus": 0.19,
+     "unit": "BJD",
+     "source": "ExoFOP (steuer)"
+    },
+    "duration": {
+     "value": 6.936,
+     "err_plus": 1.008,
+     "err_minus": 1.008,
+     "unit": "h",
+     "source": "ExoFOP (steuer)"
+    },
+    "depth": {
+     "value": 3850.0,
+     "err_plus": 380.0,
+     "err_minus": 380.0,
+     "unit": "ppm",
+     "source": "ExoFOP (steuer)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 140215502.01",
+     "by": "ExoFOP (steuer)",
+     "source": "exofop",
+     "says": "PC",
+     "epoch": {
+      "value": 2459194.45,
+      "err_plus": 0.19,
+      "err_minus": 0.19,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 6.936,
+      "err_plus": 1.008,
+      "err_minus": 1.008,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 3850.0,
+      "err_plus": 380.0,
+      "err_minus": 380.0,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 140215502.01",
+     "by": "ExoFOP (essack)",
+     "source": "exofop",
+     "says": "PC",
+     "epoch": {
+      "value": 2459194.4386,
+      "err_plus": 0.0943,
+      "err_minus": 0.0943,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 8.7,
+      "err_plus": 125.2,
+      "err_minus": 125.2,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 4239.0,
+      "err_plus": 7636.0,
+      "err_minus": 7636.0,
+      "unit": "ppm"
+     }
+    }
+   ]
+  },
+  {
+   "number": "91",
+   "name": "TIC 140215502.91",
+   "names": [
+    "TIC 140215502.91"
+   ],
+   "period": 20.843285787946503,
+   "epoch": 2458447.01773601,
+   "duration_hours": 4.2,
+   "depth_ppm": 804.6,
+   "length_from": "the search",
+   "listed_by": "this project",
+   "found_by": "tools/explain, told nothing"
+  }
+ ]
+}

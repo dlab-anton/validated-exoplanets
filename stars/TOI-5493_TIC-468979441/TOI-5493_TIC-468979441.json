@@ -1,7 +1,7 @@
 {
  "what_this_is": "The outcome for this star in one file. README.md says the same in words.",
  "format": "3",
- "title": "TOI-5493.91: a statistically validated planet, 1.5 Earth radii, 1.9526 days (TIC 468979441)",
+ "title": "TOI-5493: 2 statistically validated planets, .02 (9.4045 days), .91 (1.9526 days) (TIC 468979441)",
  "repository": "https://github.com/dlab-anton/validated-exoplanets",
  "peer_reviewed": false,
  "star": {
@@ -61,6 +61,206 @@
   }
  },
  "signals": [
+  {
+   "number": "02",
+   "name": "TOI-5493.02",
+   "verdict": "VALIDATED",
+   "values": {
+    "period": {
+     "value": 9.404544667,
+     "err_plus": 6.360392229e-05,
+     "err_minus": 5.258493061e-05,
+     "unit": "d",
+     "in": "record/planet_02.json"
+    },
+    "epoch": {
+     "value": 2458496.9049809,
+     "err_plus": 0.00651673181,
+     "err_minus": 0.008071544115,
+     "unit": "BJD_TDB",
+     "in": "record/planet_02.json"
+    },
+    "planet_radius": {
+     "value": 2.400500366,
+     "err_plus": 0.1982764538,
+     "err_minus": 0.1672023675,
+     "unit": "R_earth",
+     "in": "record/planet_02.json"
+    },
+    "radius_ratio": {
+     "value": 0.0216075315,
+     "err_plus": 0.001466173364,
+     "err_minus": 0.001134856894,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "depth": {
+     "value": 507.379542,
+     "err_plus": 44.470545,
+     "err_minus": 43.37340575,
+     "unit": "ppm",
+     "in": "record/planet_02.json"
+    },
+    "duration": {
+     "value": 4.373497804,
+     "err_plus": 0.2649367083,
+     "err_minus": 0.2210292484,
+     "unit": "h",
+     "in": "record/planet_02.json"
+    },
+    "orbit_over_star": {
+     "value": 19.30326504,
+     "err_plus": 1.017160072,
+     "err_minus": 0.9509034799,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "impact_parameter": {
+     "value": 0.4551992645,
+     "err_plus": 0.3447485577,
+     "err_minus": 0.3149020279,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "temperature": {
+     "value": 995.6870704,
+     "err_plus": 18.01078103,
+     "err_minus": 17.64900595,
+     "unit": "K",
+     "in": "record/planet_02.json"
+    },
+    "insolation": {
+     "value": 163.7770293,
+     "err_plus": 12.17554408,
+     "err_minus": 11.3069771,
+     "unit": "S_earth",
+     "in": "record/planet_02.json"
+    },
+    "transits_used": {
+     "value": 17.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "fpp": {
+     "value": 0.00474344,
+     "err_plus": 0.000340488,
+     "err_minus": 0.000349829,
+     "unit": null,
+     "in": "record/fpp_02.json"
+    },
+    "fpp_upper_95": {
+     "value": 0.00508393,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": null,
+     "in": "record/fpp_02.json"
+    },
+    "nfpp": {
+     "value": 0.0,
+     "err_plus": 0.0,
+     "err_minus": 0.0,
+     "unit": null,
+     "in": "record/fpp_02.json"
+    }
+   },
+   "rules": {
+    "at least three transits were seen, or two that are alike": "HOLDS",
+    "the signal is at least 7 times the noise": "HOLDS",
+    "there is a dip wherever one should be": "HOLDS",
+    "our answer explains all the light": "HOLDS",
+    "odd and even transits are equally deep": "HOLDS",
+    "the times of odd and even transits fit one period": "HOLDS",
+    "no second eclipse": "HOLDS",
+    "no waves beside the dip": "HOLDS",
+    "no neighbour can be the source": "HOLDS",
+    "the lost light comes from the star": "HOLDS",
+    "the length of the transit fits this star": "HOLDS",
+    "the chance of another cause is below 0.015": "HOLDS",
+    "no other period: settled, and the chance is below 0.01": "HOLDS",
+    "that is sure, also at the upper end of its range": "HOLDS",
+    "the part of known neighbours is below 0.001": "HOLDS",
+    "the data are fast enough for the method": "HOLDS",
+    "it is smaller than 8 Earth radii": "HOLDS",
+    "the star shows no sign of a companion": "HOLDS",
+    "a sharp image shows no companion": "HOLDS",
+    "no observation contradicts it": "HOLDS",
+    "nobody has shown that it is a false alarm": "HOLDS",
+    "others' refereed odds agree, or the difference is explained": "HOLDS",
+    "the search for earlier work was complete": "HOLDS",
+    "every archive that was asked about the star has answered": "HOLDS"
+   },
+   "switched_off": [
+    {
+     "off": "what others wrote",
+     "kind": "evidence",
+     "fpp": 0.00474344,
+     "verdict": "VALIDATED",
+     "changes": false
+    }
+   ],
+   "reasons": [],
+   "odds": {
+    "what_this_is": "What the rules hold against the limits. fpp: with the other sound signals of the star counted in favour, where there are any; alone: without them. nfpp: as TRICERATOPS prints it, for which the limit was made; nfpp_with_all_light: with the term for the light of each neighbour given back.",
+    "fpp": 0.00474344,
+    "fpp_upper": 0.00508393,
+    "alone": 0.00474344,
+    "factor": null,
+    "nfpp": 0.0,
+    "nfpp_with_all_light": 0.0
+   },
+   "names": [
+    "TOI-5493.02",
+    "EPIC 211265282.02",
+    "TIC 468979441.02"
+   ],
+   "listed_first": {
+    "who": "TESS project (spoc-s01-s72-b0A-PC)",
+    "when": "2022-04-20",
+    "as": "TOI 5493.02"
+   },
+   "period_by": "settled from the light by two programs that were not told the listed one",
+   "exam": {
+    "name": "exam 3 (TESS)",
+    "date": "29 December 2026",
+    "stars": 2197,
+    "stars_released": 941,
+    "stars_wrong": 0,
+    "most_wrong": 0.0039
+   },
+   "public_triceratops": {
+    "what_this_is": "The odds of public TRICERATOPS alone and with Gaia published limits (without orbits.py), for the same light curve and star. Without images.",
+    "program": "TRICERATOPS 1.1.0",
+    "trials": 10,
+    "draws": 1000000,
+    "seeds": [
+     1,
+     10
+    ],
+    "fpp": 0.0270434,
+    "nfpp": 1.13631e-08,
+    "with_gaia_limits": 0.0096225,
+    "nfpp_with_gaia_limits": 0.0,
+    "without_excluded_neighbours": {
+     "fpp": 0.0270434,
+     "nfpp": 0.0,
+     "excluded": 39
+    },
+    "seconds": 70.0
+   },
+   "three_odds": {
+    "public": 0.0270434,
+    "gaia": 0.0096225,
+    "full": 0.00474344,
+    "factor": null,
+    "with_factor": null,
+    "orbits_only": false,
+    "missing": []
+   },
+   "exominer_low": [],
+   "earlier_work_searched": "2026-12-29"
+  },
   {
    "number": "91",
    "name": "TOI-5493.91",
@@ -172,6 +372,7 @@
     "our answer explains all the light": "HOLDS",
     "odd and even transits are equally deep": "HOLDS",
     "no second eclipse": "HOLDS",
+    "no waves beside the dip": "HOLDS",
     "no neighbour can be the source": "HOLDS",
     "the lost light comes from the star": "HOLDS",
     "the length of the transit fits this star": "HOLDS",
@@ -269,7 +470,15 @@
    }
   }
  ],
- "earlier_work": "not searched",
+ "earlier_work": "searched, nothing that settles it",
+ "not_answered": [
+  "SIMBAD",
+  "DataCite",
+  "Semantic Scholar",
+  "DACE",
+  "Gemini"
+ ],
+ "not_answered_on": "2026-12-29",
  "statement": "I did not measure a mass. Statistical validation is not dynamical confirmation.",
  "names": [
   "TOI-5493",
@@ -289,7 +498,16 @@
   "made_by": [
    "921c78a036a4"
   ],
-  "folder": "33e14eeeccda"
+  "folder": "b7498a1f40d5"
  },
- "changes": []
+ "changes": [
+  {
+   "at": "2026-12-30",
+   "why": "added known planets from NASA Exoplanet Archive"
+  },
+  {
+   "at": "2026-12-30",
+   "why": "added signal 02"
+  }
+ ]
 }

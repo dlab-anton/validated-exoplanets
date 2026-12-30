@@ -1,0 +1,185 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-30T01:15:14Z",
+   "seconds": 4.8,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-30T01:15:12Z",
+   "seconds": 2.3,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "1 TOIs, 1 CTOIs, 3 sets of values of a planet, 2 of the star, 24 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "TIC 128703021.01 by ExoFOP (eisner)",
+   "state": "OK",
+   "why": "ExoFOP says that it is TOI-7952.01 now, and its transit falls on a transit of that one: one signal, listed twice"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TOI-7952.01",
+   "state": "OK",
+   "why": "in 3 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TOI-7952.01",
+   "names": [
+    "TOI-7952.01",
+    "TIC 128703021.01"
+   ],
+   "period": 23.88433567257451,
+   "epoch": 2461133.584728,
+   "duration_hours": 7.092618866388657,
+   "depth_ppm": 595.5380107762065,
+   "values": {
+    "period": {
+     "value": 23.88433567257451,
+     "err_plus": 3.427295980922159e-05,
+     "err_minus": 3.427295980922159e-05,
+     "unit": "d",
+     "source": "ExoFOP (TESS project)"
+    },
+    "epoch": {
+     "value": 2461133.584728,
+     "err_plus": 0.002725137686537266,
+     "err_minus": 0.002725137686537266,
+     "unit": "BJD",
+     "source": "ExoFOP (TESS project)"
+    },
+    "duration": {
+     "value": 7.092618866388657,
+     "err_plus": 0.9377514209942576,
+     "err_minus": 0.9377514209942576,
+     "unit": "h",
+     "source": "ExoFOP (TESS project)"
+    },
+    "depth": {
+     "value": 595.5380107762065,
+     "err_plus": 21.228635089180287,
+     "err_minus": 21.228635089180287,
+     "unit": "ppm",
+     "source": "ExoFOP (TESS project)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TOI-7952.01",
+     "by": "ExoFOP (TESS project)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 23.88433567257451,
+      "err_plus": 3.427295980922159e-05,
+      "err_minus": 3.427295980922159e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2461133.584728,
+      "err_plus": 0.002725137686537266,
+      "err_minus": 0.002725137686537266,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 7.092618866388657,
+      "err_plus": 0.9377514209942576,
+      "err_minus": 0.9377514209942576,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 595.5380107762065,
+      "err_plus": 21.228635089180287,
+      "err_minus": 21.228635089180287,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 128703021.01",
+     "by": "ExoFOP (eisner)",
+     "source": "exofop",
+     "says": "PC",
+     "epoch": {
+      "value": 2458601.85,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 7.2,
+      "err_plus": 2.0,
+      "err_minus": 2.0,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 600.0,
+      "err_plus": 200.0,
+      "err_minus": 200.0,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 128703021.01",
+     "by": "ExoFOP (mason)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 23.8843518,
+      "err_plus": 9.8e-06,
+      "err_minus": 9.8e-06,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458601.844714,
+      "err_plus": 0.0006484,
+      "err_minus": 0.0006484,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 7.2,
+      "err_plus": 0.1,
+      "err_minus": 0.1,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 573.0,
+      "err_plus": 19.0,
+      "err_minus": 19.0,
+      "unit": "ppm"
+     }
+    }
+   ]
+  }
+ ]
+}

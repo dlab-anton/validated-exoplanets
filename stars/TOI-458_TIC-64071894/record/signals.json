@@ -1,0 +1,423 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T13:35:32Z",
+   "seconds": 5.1,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T13:35:29Z",
+   "seconds": 2.3,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "1 TOIs, 0 CTOIs, 4 sets of values of a planet, 12 of the star, 123 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 1, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "number of TIC 64071894.01",
+   "state": "DIFFERS",
+   "why": "its number belongs to TOI-458.01 already, so it is 02 here"
+  },
+  {
+   "part": "signals",
+   "what": "TIC 64071894.01 by ExoFOP (eastman)",
+   "state": "DIFFERS",
+   "why": "its 17.5259 days are the period of TOI-458.01 here, and not of TIC 64071894.01: the period says which one is meant, and not the number"
+  },
+  {
+   "part": "signals",
+   "what": "TIC 64071894.01 by ExoFOP (eastman)",
+   "state": "DIFFERS",
+   "why": "its 17.526 days are the period of TOI-458.01 here, and not of TIC 64071894.01: the period says which one is meant, and not the number"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TOI-458.01",
+   "state": "OK",
+   "why": "in 4 lists: PC"
+  },
+  {
+   "part": "signals",
+   "what": "signal 02, TIC 64071894.01",
+   "state": "NOT DONE",
+   "why": "no list gives its duration"
+  }
+ ],
+ "archive": {
+  "listings": [
+   {
+    "name": "TOI-458.01",
+    "by": "NASA Exoplanet Archive, TOI",
+    "source": "toi",
+    "says": "PC",
+    "period": {
+     "value": 17.5288347,
+     "err_plus": 5.25e-05,
+     "err_minus": 5.25e-05,
+     "unit": "d"
+    },
+    "epoch": {
+     "value": 2458414.165631,
+     "err_plus": 0.001459,
+     "err_minus": 0.001459,
+     "unit": "BJD"
+    },
+    "duration": {
+     "value": 2.1115133,
+     "err_plus": 0.2885196,
+     "err_minus": 0.2885196,
+     "unit": "h"
+    },
+    "depth": {
+     "value": 1131.5075681,
+     "err_plus": 111.79175,
+     "err_minus": 111.79175,
+     "unit": "ppm"
+    },
+    "first": 1
+   }
+  ],
+  "rows": {
+   "toi": [
+    {
+     "tid": "64071894",
+     "toi": "458.01",
+     "toidisplay": "TOI-458.01",
+     "toipfx": "458",
+     "ctoi_alias": "64071894.01",
+     "pl_pnum": "1",
+     "tfopwg_disp": "PC",
+     "st_tmag": "9.6438000",
+     "st_tmagerr1": "0.006",
+     "st_tmagerr2": "-0.006",
+     "st_tmagsymerr": "1",
+     "st_tmaglim": "0",
+     "rastr": "02h36m32.71s",
+     "ra": "39.1363040",
+     "decstr": "-22d14m41.99s",
+     "dec": "-22.2449960",
+     "st_pmra": "111.6990000",
+     "st_pmraerr1": "0.066",
+     "st_pmraerr2": "-0.066",
+     "st_pmrasymerr": "1",
+     "st_pmralim": "0",
+     "st_pmdec": "27.4480000",
+     "st_pmdecerr1": "0.084",
+     "st_pmdecerr2": "-0.084",
+     "st_pmdecsymerr": "1",
+     "st_pmdeclim": "0",
+     "pl_tranmid": "2458414.1656310",
+     "pl_tranmiderr1": "0.001459",
+     "pl_tranmiderr2": "-0.001459",
+     "pl_tranmidsymerr": "1",
+     "pl_tranmidlim": "0",
+     "pl_orbper": "17.5288347",
+     "pl_orbpererr1": "0.0000525",
+     "pl_orbpererr2": "-0.0000525",
+     "pl_orbpersymerr": "1",
+     "pl_orbperlim": "0",
+     "pl_trandurh": "2.1115133",
+     "pl_trandurherr1": "0.2885196",
+     "pl_trandurherr2": "-0.2885196",
+     "pl_trandurhsymerr": "1",
+     "pl_trandurhlim": "0",
+     "pl_trandep": "1131.5075681",
+     "pl_trandeperr1": "111.7917500",
+     "pl_trandeperr2": "-111.7917500",
+     "pl_trandepsymerr": "1",
+     "pl_trandeplim": "0",
+     "pl_rade": "2.8950078",
+     "pl_radeerr1": "1.0380855",
+     "pl_radeerr2": "-1.0380855",
+     "pl_radesymerr": "1",
+     "pl_radelim": "0",
+     "pl_insol": "25.4510626",
+     "pl_eqt": "572.8570065",
+     "st_dist": "76.6986000",
+     "st_disterr1": "0.2101500",
+     "st_disterr2": "-0.2101500",
+     "st_distsymerr": "1",
+     "st_distlim": "0",
+     "st_teff": "5164.0000000",
+     "st_tefferr1": "182.0000000",
+     "st_tefferr2": "-182.0000000",
+     "st_teffsymerr": "1",
+     "st_tefflim": "0",
+     "st_logg": "4.5371000",
+     "st_loggerr1": "0.2788420",
+     "st_loggerr2": "-0.2788420",
+     "st_loggsymerr": "1",
+     "st_logglim": "0",
+     "st_rad": "0.8295190",
+     "st_raderr1": "0.0527035",
+     "st_raderr2": "-0.0527035",
+     "st_radsymerr": "1",
+     "st_radlim": "0",
+     "toi_created": "2019-02-08 19:54:07",
+     "rowupdate": "2021-10-29 12:59:15",
+     "release_date": "2026-12-13 12:45:25"
+    }
+   ],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TOI-458.01",
+   "names": [
+    "TOI-458.01"
+   ],
+   "period": 17.5288346530473,
+   "epoch": 2458414.165631,
+   "duration_hours": 2.1115133195407,
+   "depth_ppm": 1131.50756807923,
+   "values": {
+    "period": {
+     "value": 17.5288346530473,
+     "err_plus": 5.2483167e-05,
+     "err_minus": 5.2483167e-05,
+     "unit": "d",
+     "source": "ExoFOP (TESS project)"
+    },
+    "epoch": {
+     "value": 2458414.165631,
+     "err_plus": 0.001458666,
+     "err_minus": 0.001458666,
+     "unit": "BJD",
+     "source": "ExoFOP (TESS project)"
+    },
+    "duration": {
+     "value": 2.1115133195407,
+     "err_plus": 0.28851956,
+     "err_minus": 0.28851956,
+     "unit": "h",
+     "source": "ExoFOP (TESS project)"
+    },
+    "depth": {
+     "value": 1131.50756807923,
+     "err_plus": 111.79175,
+     "err_minus": 111.79175,
+     "unit": "ppm",
+     "source": "ExoFOP (TESS project)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TOI-458.01",
+     "by": "ExoFOP (TESS project)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 17.5288346530473,
+      "err_plus": 5.2483167e-05,
+      "err_minus": 5.2483167e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458414.165631,
+      "err_plus": 0.001458666,
+      "err_minus": 0.001458666,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.1115133195407,
+      "err_plus": 0.28851956,
+      "err_minus": 0.28851956,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1131.50756807923,
+      "err_plus": 111.79175,
+      "err_minus": 111.79175,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TOI-458.01",
+     "by": "NASA Exoplanet Archive, TOI",
+     "source": "toi",
+     "says": "PC",
+     "period": {
+      "value": 17.5288347,
+      "err_plus": 5.25e-05,
+      "err_minus": 5.25e-05,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458414.165631,
+      "err_plus": 0.001459,
+      "err_minus": 0.001459,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.1115133,
+      "err_plus": 0.2885196,
+      "err_minus": 0.2885196,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1131.5075681,
+      "err_plus": 111.79175,
+      "err_minus": 111.79175,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 64071894.01",
+     "by": "ExoFOP (eastman)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 17.5259,
+      "err_plus": 0.0043,
+      "err_minus": 0.0043,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458414.1635,
+      "err_plus": 0.0023,
+      "err_minus": 0.0023,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.1576,
+      "err_plus": 0.1392,
+      "err_minus": 0.1392,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1140.0,
+      "err_plus": 170.0,
+      "err_minus": 170.0,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 64071894.01",
+     "by": "ExoFOP (eastman)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 17.526,
+      "err_plus": 0.00425,
+      "err_minus": 0.00425,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458414.1635,
+      "err_plus": 0.00235,
+      "err_minus": 0.00235,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.16,
+      "err_plus": 0.138,
+      "err_minus": 0.138,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 1130.0,
+      "err_plus": 175.0,
+      "err_minus": 175.0,
+      "unit": "ppm"
+     }
+    }
+   ]
+  },
+  {
+   "number": "02",
+   "name": "TIC 64071894.01",
+   "names": [
+    "TIC 64071894.01"
+   ],
+   "period": 0.45917,
+   "epoch": 2458468.725,
+   "duration_hours": null,
+   "depth_ppm": 800.0,
+   "values": {
+    "period": {
+     "value": 0.45917,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "d",
+     "source": "ExoFOP (feigelson)"
+    },
+    "epoch": {
+     "value": 2458468.725,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "BJD",
+     "source": "ExoFOP (feigelson)"
+    },
+    "depth": {
+     "value": 800.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (feigelson)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 64071894.01",
+     "by": "ExoFOP (feigelson)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 0.45917,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458468.725,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "BJD"
+     },
+     "depth": {
+      "value": 800.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ]
+  },
+  {
+   "number": "91",
+   "name": "TOI-458.91",
+   "names": [
+    "TOI-458.91"
+   ],
+   "period": 2.7852749267729036,
+   "epoch": 2458412.357647162,
+   "duration_hours": 1.6,
+   "depth_ppm": 208.0,
+   "length_from": "the search",
+   "listed_by": "this project",
+   "found_by": "tools/explain, told nothing"
+  }
+ ]
+}
