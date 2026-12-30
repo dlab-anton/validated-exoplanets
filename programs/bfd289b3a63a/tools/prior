@@ -1,0 +1,10 @@
+#!/bin/bash
+# Has anybody written about this planet candidate before? One search of everything that is open, for every star the same.
+# The key for the full-text search of OpenAlex, if this computer has one. Only this one is taken from that file, and no record holds it.
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+keys="$(python3 -IBS "$here/own.py" keys)"
+if [ -z "${OPENALEX_API_KEY:-}" ] && [ -n "$keys" ] && [ -r "$keys" ]; then
+  OPENALEX_API_KEY=$(sed -n "s/^\(export \)\{0,1\}OPENALEX_API_KEY=//p" "$keys" | tail -1 | tr -d "\"'")
+  [ -n "$OPENALEX_API_KEY" ] && export OPENALEX_API_KEY || unset OPENALEX_API_KEY
+fi
+exec python3 -IBS "$here/prior.py" "$@"
