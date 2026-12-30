@@ -1,0 +1,143 @@
+{
+ "what_this_is": "Light curves and pixel files of the star: where each came from, its size and checksum. The files are not copied to GitHub.",
+ "parts": {
+  "data": {
+   "state": "OK",
+   "at": "2026-12-28T11:37:48Z",
+   "seconds": 3.9,
+   "holds": [
+    "chosen_for",
+    "files",
+    "full_images",
+    "left_out",
+    "not_found"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "data",
+   "what": "files",
+   "state": "OK",
+   "why": "2 of 2 files, 46 MB, each read from end to end"
+  },
+  {
+   "part": "data",
+   "what": "sectors of TESS",
+   "state": "OK",
+   "why": "SPOC light curve of 120 s: 83; SPOC pixels of 120 s: 83"
+  },
+  {
+   "part": "data",
+   "what": "list of the files",
+   "state": "DIFFERS",
+   "why": "MAST was asked for the observations of 40 stars at once, and not for the lists of files. So the names of the files follow from those of the observations, without the short cadence of Kepler, and their sizes are those that the store gives"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2024249191853-s0083-0000000238279960-0280-s_lc.fits",
+   "at": "2026-12-28T11:37:20Z",
+   "status": 200,
+   "tries": 1,
+   "bytes": 1825920,
+   "seconds": 1.7,
+   "sha256": "6ed913aebf66f9d4850dd98e3492457930a90c45f5b042f34f1ea2f58ad61a14",
+   "name": "tess2024249191853-s0083-0000000238279960-0280-s_lc.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 83,
+   "cadence_s": 120,
+   "what": "light curve",
+   "uri": "mast:TESS/product/tess2024249191853-s0083-0000000238279960-0280-s_lc.fits",
+   "size": null,
+   "parts": 3,
+   "rows": 17967
+  },
+  {
+   "name": "tess2024249191853-s0083-0000000238279960-0280-s_tp.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 83,
+   "cadence_s": 120,
+   "what": "pixels",
+   "uri": "mast:TESS/product/tess2024249191853-s0083-0000000238279960-0280-s_tp.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2024249191853-s0083-0000000238279960-0280-s_tp.fits",
+   "at": "2026-12-28T11:37:45Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 44020800,
+   "seconds": 2.7,
+   "sha256": "73ed6cfe2b78f35a6396623bb943aa15c3bca1801c1508c3aae5a3aea1746654",
+   "parts": 4,
+   "rows": 17967
+  }
+ ],
+ "left_out": [
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000238279960-s0083_tess_v1_lc.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 83,
+   "what": "light curve",
+   "uri": "mast:HLSP/tess-spoc/s0083/target/0000/0002/3827/9960/hlsp_tess-spoc_tess_phot_0000000238279960-s0083_tess_v1_lc.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000238279960-s0083_tess_v1_tp.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 83,
+   "what": "pixels",
+   "uri": "mast:HLSP/tess-spoc/s0083/target/0000/0002/3827/9960/hlsp_tess-spoc_tess_phot_0000000238279960-s0083_tess_v1_tp.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  }
+ ],
+ "not_found": [],
+ "full_images": [],
+ "chosen_for": [
+  {
+   "name": "TOI-7340.01",
+   "period": 7.489467163278589,
+   "period_err": 0.0011709956,
+   "epoch": 2460563.616921,
+   "epoch_err": 0.0015408397,
+   "hours": 1.8263380008313856
+  },
+  {
+   "name": "TOI-7340.02",
+   "period": 3.4438328,
+   "period_err": 0.0011587,
+   "epoch": 2460581.957858,
+   "epoch_err": 0.0046143,
+   "hours": 2.325
+  }
+ ],
+ "requests": [
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "at": "2026-12-28T04:54:37Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 3.0,
+   "bytes": 4241,
+   "sha256": "798eea3aa91e7789a6abff4c7503d86e08c8a053f77cef532a6970b3d3cd1e6e",
+   "together_with": 39,
+   "file": "answers/observations_d757991c"
+  },
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=359.79977&dec=17.48073",
+   "at": "2026-12-28T11:37:44Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 0.7,
+   "bytes": 84,
+   "sha256": "b268172ddb5b472f0200f6085208914ea6861f7f50fc98192e1310a3d7c9c6dd",
+   "file": "answers/sectors_bd8dfa30"
+  }
+ ]
+}

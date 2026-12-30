@@ -1,0 +1,67 @@
+# Batch 4, 2026-12-30: 49 statistically validated planets
+
+By Anton Wilhelm Doos. I did not measure planet masses. Statistical validation is not dynamical confirmation. This work has not been reviewed by referees for a journal.
+
+| Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
+|---|---|---|---|---|---|
+| [TOI-2043.01](../../stars/TOI-2043_TIC-346929661/README.md) | TIC 346929661 | 12.01357 | 4.42 | 0.3 % | validated |
+| [TOI-2067.01](../../stars/TOI-2067_TIC-147951030/README.md) | TIC 147951030 | 8.81284 | 2.40 | 0.46 % | validated |
+| [TOI-2082.01](../../stars/TOI-2082_TIC-160039081/README.md) | TIC 160039081 | 30.20051 | 2.62 | 0.16 % | validated |
+| [TOI-2083.01](../../stars/TOI-2083_TIC-233633993/README.md) | TIC 233633993 | 17.96963 | 2.61 | 0.28 % | validated |
+| [TOI-2144.01](../../stars/TOI-2144_TIC-428988981/README.md) | TIC 428988981 | 37.34152 | 2.57 | 0.21 % | validated |
+| [TOI-2273.01](../../stars/TOI-2273_TIC-142117976/README.md) | TIC 142117976 | 46.55185 | 2.32 | 0.28 % | validated |
+| [TOI-2276.01](../../stars/TOI-2276_TIC-198456933/README.md) | TIC 198456933 | 76.86595 | 1.58 | 0.75 % | validated |
+| [TOI-2286.01](../../stars/TOI-2286_TIC-237201858/README.md) | TIC 237201858 | 179.40392 | 4.05 | 0.2 % | validated |
+| [TOI-2289.91](../../stars/TOI-2289_TIC-82452140/README.md) | TIC 82452140 | 14.67798 | 2.25 | 0.54 % | validated |
+| [TOI-2297.01](../../stars/TOI-2297_TIC-233500935/README.md) | TIC 233500935 | 22.04838 | 1.80 | 0.96 % | validated |
+| [TOI-2454.01](../../stars/TOI-2454_TIC-67782629/README.md) | TIC 67782629 | 8.50811 | 2.33 | 0.23 % | validated |
+| [TOI-2465.01](../../stars/TOI-2465_TIC-146523262/README.md) | TIC 146523262 | 3.76013 | 3.48 | 0.78 % | validated |
+| [TOI-2507.01](../../stars/TOI-2507_TIC-354519019/README.md) | TIC 354519019 | 17.30518 | 2.45 | 0.58 % | validated |
+| [TOI-2807.01](../../stars/TOI-2807_TIC-11936042/README.md) | TIC 11936042 | 3.99189 | 2.53 | 0.15 % | validated |
+| [TOI-3853.01](../../stars/TOI-3853_TIC-142618165/README.md) | TIC 142618165 | 5.69226 | 4.74 | 1.3 % | validated |
+| [TOI-3858.01](../../stars/TOI-3858_TIC-86273567/README.md) | TIC 86273567 | 16.59681 | 5.59 | 0.59 % | validated |
+| [TOI-4097.01](../../stars/TOI-4097_TIC-264295655/README.md) | TIC 264295655 | 2.77419 | 3.99 | 0.42 % | validated |
+| [TOI-4301.01](../../stars/TOI-4301_TIC-307079330/README.md) | TIC 307079330 | 6.54462 | 2.49 | 0.33 % | validated |
+| [TOI-4318.01](../../stars/TOI-4318_TIC-311130133/README.md) | TIC 311130133 | 1.13436 | 1.46 | 1.4 % | validated |
+| [TOI-4322.01](../../stars/TOI-4322_TIC-13883872/README.md) | TIC 13883872 | 13.41903 | 2.36 | 0.45 % | validated |
+| [TOI-4626.01](../../stars/TOI-4626_TIC-241442273/README.md) | TIC 241442273 | 17.47580 | 2.83 | 0.3 % | validated |
+| [TOI-4631.01](../../stars/TOI-4631_TIC-313006381/README.md) | TIC 313006381 | 33.63567 | 2.36 | 0.26 % | validated |
+| [TOI-4637.01](../../stars/TOI-4637_TIC-306485267/README.md) | TIC 306485267 | 14.35731 | 2.66 | 0.28 % | validated |
+| [TOI-4685.01](../../stars/TOI-4685_TIC-431693152/README.md) | TIC 431693152 | 7.03091 | 3.96 | 0.21 % | validated |
+| [TOI-4746.01](../../stars/TOI-4746_TIC-160180298/README.md) | TIC 160180298 | 7.53967 | 4.30 | 0.15 % | validated |
+| [TOI-5034.01](../../stars/TOI-5034_TIC-306990399/README.md) | TIC 306990399 | 8.70396 | 3.59 | 0.43 % | validated |
+| [TOI-5491.01](../../stars/TOI-5491_TIC-247166992/README.md) | TIC 247166992 | 5.02870 | 2.72 | 0.24 % | validated |
+| [TOI-5495.01](../../stars/TOI-5495_TIC-380671216/README.md) | TIC 380671216 | 9.65710 | 3.28 | 0.19 % | validated |
+| [TOI-5495.91](../../stars/TOI-5495_TIC-380671216/README.md) | TIC 380671216 | 5.57577 | 2.31 | 0.61 % | validated |
+| [TOI-5504.01](../../stars/TOI-5504_TIC-95079513/README.md) | TIC 95079513 | 13.24355 | 4.89 | 0.49 % | validated |
+| [TOI-5504.91](../../stars/TOI-5504_TIC-95079513/README.md) | TIC 95079513 | 32.43812 | 3.44 | 0.18 % | validated |
+| [TOI-5582.01](../../stars/TOI-5582_TIC-392064198/README.md) | TIC 392064198 | 4.51130 | 5.17 | 0.13 % | validated |
+| [TOI-5655.01](../../stars/TOI-5655_TIC-282940781/README.md) | TIC 282940781 | 29.12035 | 2.17 | 0.36 % | validated |
+| [TOI-5707.01](../../stars/TOI-5707_TIC-441614965/README.md) | TIC 441614965 | 2.03644 | 1.50 | 0.93 % | validated |
+| [TOI-5819.01](../../stars/TOI-5819_TIC-330218897/README.md) | TIC 330218897 | 3.41757 | 3.05 | 0.36 % | validated |
+| [TOI-5989.01](../../stars/TOI-5989_TIC-154437244/README.md) | TIC 154437244 | 6.86733 | 2.93 | 0.28 % | validated |
+| [TOI-6059.01](../../stars/TOI-6059_TIC-321578632/README.md) | TIC 321578632 | 6.36677 | 2.09 | 0.5 % | validated |
+| [TOI-6254.01](../../stars/TOI-6254_TIC-432758245/README.md) | TIC 432758245 | 1.53611 | 2.19 | 0.74 % | validated |
+| [TOI-6256.01](../../stars/TOI-6256_TIC-373017793/README.md) | TIC 373017793 | 7.99254 | 3.17 | 0.12 % | validated |
+| [TOI-6266.01](../../stars/TOI-6266_TIC-193023697/README.md) | TIC 193023697 | 2.78956 | 1.07 | 0.92 % | validated |
+| [TOI-6290.01](../../stars/TOI-6290_TIC-256576519/README.md) | TIC 256576519 | 17.60374 | 2.77 | 0.31 % | validated |
+| [TOI-6345.01](../../stars/TOI-6345_TIC-241062925/README.md) | TIC 241062925 | 6.23783 | 4.54 | 0.38 % | validated |
+| [TOI-6530.01](../../stars/TOI-6530_TIC-49066806/README.md) | TIC 49066806 | 5.33282 | 2.32 | 0.31 % | validated |
+| [TOI-6648.01](../../stars/TOI-6648_TIC-440150441/README.md) | TIC 440150441 | 20.86260 | 4.35 | 0.16 % | validated |
+| [TOI-6652.01](../../stars/TOI-6652_TIC-283884522/README.md) | TIC 283884522 | 3.83884 | 2.15 | 0.32 % | validated |
+| [TOI-7069.01](../../stars/TOI-7069_TIC-160428500/README.md) | TIC 160428500 | 8.72018 | 2.50 | 0.31 % | validated |
+| [TOI-7180.01](../../stars/TOI-7180_TIC-314992600/README.md) | TIC 314992600 | 3.26083 | 3.09 | 0.11 % | validated |
+| [TOI-7181.01](../../stars/TOI-7181_TIC-419878733/README.md) | TIC 419878733 | 5.17947 | 7.10 | 0.25 % | validated |
+| [TOI-7340.02](../../stars/TOI-7340_TIC-238279960/README.md) | TIC 238279960 | 3.44413 | 2.81 | 0.18 % | validated |
+
+[`planets.csv`](planets.csv) lists all values.
+
+## Use of AI
+
+Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+
+The equations and published sources behind the rules are in [basis.json](../../programs/d447829fa3b2/src/astronomy/basis.json).
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1.0.0, updated 2026-12-30: batch 4: 49 validated planets added or updated. Each batch has its own Zenodo record; full history is in [log.jsonl](../../log.jsonl).
