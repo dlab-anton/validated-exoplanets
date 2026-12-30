@@ -6,7 +6,7 @@ For the exact change of one star, open its folder and click History. Each batch 
 
 ## Batch 7 (2026-12-30)
 
-[61 planets](batches/batch-007/README.md) around 58 stars added.
+[61 planets](batches/batch-007/README.md) around 58 stars added. DOI [10.5281/zenodo.25779271](https://doi.org/10.5281/zenodo.25779271).
 
 Programs: [a1a6b6ba93c0](programs/a1a6b6ba93c0/README.md).
 
