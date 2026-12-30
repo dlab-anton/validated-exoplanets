@@ -1,0 +1,4 @@
+#!/bin/bash
+# Measures a transiting planet candidate again from its archived light curves and pixel files. Needs NumPy, SciPy and Astropy.
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+exec "${MEASURE_PYTHON:-$(p=$(python3 -IBS "$here/own.py" python_measure); echo "${p:-python3}")}" -IB "$here/measure.py" "$@"
