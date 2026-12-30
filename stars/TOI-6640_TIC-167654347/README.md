@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-29: corrected who first listed the signal.
 
+> Updated on 2026-12-30: corrected who first listed the signal.
+
 TOI-6640 (TIC 167654347), 201 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -16,7 +18,7 @@ TOI-6640 (TIC 167654347), 201 parsecs away, has 2 statistically validated planet
 ## Who found it
 
 - TOI-6640.01 was first listed by TESS project on 2023-08-15.
-- TOI-6640.91 was first listed by the TESS mission's own signal search, and as a planet candidate by Zacharopoulos on 2026-12-17 in Zenodo record 25327939.
+- TOI-6640.91 was first listed by the TESS mission's own signal search, then the Bayesian Exoplanets catalogue on 2026-09-24, and in a report by Zacharopoulos on 2026-12-17 in Zenodo record 25327939.
 
 A search of 41 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 23 earlier works for this signal, notably [zenodo:25446285](https://zenodo.org/records/25446286), [github:mariyaholic/ad_astra](https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-a6595fee2744ffc9/REPORT.md), and found no prior validation.
 
@@ -43,15 +45,15 @@ A search of 41 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/6b41a388d5fb/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-6640_TIC-167654347.json](TOI-6640_TIC-167654347.json).
 - Public light-curve file list: [TOI-6640_TIC-167654347_light-curve-files.csv](TOI-6640_TIC-167654347_light-curve-files.csv).
 - Folded light and transit tables: [TOI-6640.01_folded-light.csv](TOI-6640.01_folded-light.csv), [TOI-6640.01_transits.csv](TOI-6640.01_transits.csv), [TOI-6640.91_folded-light.csv](TOI-6640.91_folded-light.csv), [TOI-6640.91_transits.csv](TOI-6640.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/6b41a388d5fb/src/astronomy/again.py) (`python3 ../../programs/6b41a388d5fb/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/6b41a388d5fb/src/astronomy/twice.py --odds .` (or [twice](../../programs/6b41a388d5fb/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/290daa199ebe/src/astronomy/again.py) (`python3 ../../programs/290daa199ebe/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/290daa199ebe/src/astronomy/twice.py --odds .` (or [twice](../../programs/290daa199ebe/tools/twice)).
 - Star identifiers: TOI-6640, TIC 167654347, Gaia DR3 and DR4 5286334331619918336, 2MASS J06500974-6327568, WISE J065009.75-632756.3.
 - Alternate spellings: TOI6640, TIC-167654347, TIC167654347.
 
@@ -59,4 +61,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-29: corrected who first listed the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-30: corrected who first listed the signal. Earlier versions remain in the repository log.

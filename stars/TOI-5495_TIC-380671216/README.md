@@ -1,5 +1,7 @@
 # TOI-5495: 2 statistically validated planets, .01 (9.6571 days), .91 (5.5758 days) (TIC 380671216)
 
+> Updated on 2026-12-30: added earlier doubt notes and measurements for TOI-5495.01.
+
 TOI-5495 (EPIC 202043133, TIC 380671216), 189 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -41,20 +43,21 @@ A search of 52 public lists and archives on 2026-12-29 found no earlier validati
 - TOI-5495.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
 - TOI-5495.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the depth differs from sector to sector.
 - What I measure for TOI-5495.91: false-positive probability 0.61 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 7.9 sigma (`fpp_91.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
+- For TOI-5495.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io) noted: from the folded light alone, other causes came out above the limit. I measure false-positive probability 0.19 percent and nearby false-positive probability 0 percent, with pixel images and Gaia data added.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/d447829fa3b2/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-5495_TIC-380671216.json](TOI-5495_TIC-380671216.json).
 - Public light-curve file list: [TOI-5495_TIC-380671216_light-curve-files.csv](TOI-5495_TIC-380671216_light-curve-files.csv).
 - Folded light and transit tables: [TOI-5495.01_folded-light.csv](TOI-5495.01_folded-light.csv), [TOI-5495.01_transits.csv](TOI-5495.01_transits.csv), [TOI-5495.91_folded-light.csv](TOI-5495.91_folded-light.csv), [TOI-5495.91_transits.csv](TOI-5495.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/d447829fa3b2/src/astronomy/again.py) (`python3 ../../programs/d447829fa3b2/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/d447829fa3b2/src/astronomy/twice.py --odds .` (or [twice](../../programs/d447829fa3b2/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/290daa199ebe/src/astronomy/again.py) (`python3 ../../programs/290daa199ebe/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/290daa199ebe/src/astronomy/twice.py --odds .` (or [twice](../../programs/290daa199ebe/tools/twice)).
 - Star identifiers: TOI-5495, EPIC 202043133, TIC 380671216, Gaia DR3 and DR4 3919410343412442240, 2MASS J11582277+1143548.
 - Alternate spellings: TOI5495, EPIC-202043133, EPIC202043133, TIC-380671216, TIC380671216.
 
@@ -62,4 +65,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-5495.01. Earlier versions remain in the repository log.

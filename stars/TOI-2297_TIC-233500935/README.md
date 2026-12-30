@@ -1,5 +1,7 @@
 # TOI-2297.01: a statistically validated planet, 1.8 Earth radii, 22.0484 days (TIC 233500935)
 
+> Updated on 2026-12-30: added earlier doubt notes and measurements for TOI-2297.01.
+
 TOI-2297.01 is a statistically validated planet around TOI-2297 (TIC 233500935), 167 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -36,20 +38,21 @@ A search of 49 public lists and archives on 2026-12-29 found no earlier validati
 - TOI-2297.01, [Guerrero et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021ApJS..254...39G): the dip is pointed, as a grazing pair of stars would make it.
 - TOI-2297.01, [Hotnisky et al. (2026)](https://arxiv.org/abs/2606.13789): the signal stays below the limit of their search.
 - What I measure for TOI-2297.01: false-positive probability 0.96 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 10.8 sigma (`fpp_01.json`). All rules hold, also those for the source of the light and the strength of the signal.
+- For TOI-2297.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io) noted: from the folded light alone, other causes came out above the limit. I measure false-positive probability 0.96 percent and nearby false-positive probability 0 percent, with pixel images and Gaia data added.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/d447829fa3b2/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2297_TIC-233500935.json](TOI-2297_TIC-233500935.json).
 - Public light-curve file list: [TOI-2297_TIC-233500935_light-curve-files.csv](TOI-2297_TIC-233500935_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2297.01_folded-light.csv](TOI-2297.01_folded-light.csv), [TOI-2297.01_transits.csv](TOI-2297.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/d447829fa3b2/src/astronomy/again.py) (`python3 ../../programs/d447829fa3b2/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/d447829fa3b2/src/astronomy/twice.py --odds .` (or [twice](../../programs/d447829fa3b2/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/290daa199ebe/src/astronomy/again.py) (`python3 ../../programs/290daa199ebe/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/290daa199ebe/src/astronomy/twice.py --odds .` (or [twice](../../programs/290daa199ebe/tools/twice)).
 - Star identifiers: TOI-2297, TIC 233500935, Gaia DR3 and DR4 1704917234135541760, 2MASS J16425760+7626570, WISE J164257.58+762658.1.
 - Alternate spellings: TOI2297, TIC-233500935, TIC233500935.
 
@@ -57,4 +60,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-2297.01. Earlier versions remain in the repository log.

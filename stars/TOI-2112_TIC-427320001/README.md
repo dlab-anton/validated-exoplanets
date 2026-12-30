@@ -1,5 +1,7 @@
 # TOI-2112: 2 statistically validated planets, .01 (14.0110 days), .03 (28.3715 days) (TIC 427320001)
 
+> Updated on 2026-12-30: corrected who first listed the signal.
+
 TOI-2112 (TIC 427320001), 86 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -14,14 +16,14 @@ TOI-2112 (TIC 427320001), 86 parsecs away, has 2 statistically validated planets
 ## Who found it
 
 - TOI-2112.01 was first listed by TESS project on 2020-07-28.
-- TOI-2112.03 was first listed by TESS project on 2026-11-06.
+- TOI-2112.03 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user osborn on 2022-12-22.
 
 A search of 45 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar, GitHub, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28. AI readers also checked 22 earlier works for this signal, notably [zenodo:25532748](https://zenodo.org/records/25532749), and found no prior validation.
 
 ## Why these pass as planets
 
 - Public TESS light curves show 14 dips of TOI-2112.01 (14.01099 days) and 8 dips of TOI-2112.03 (28.37145 days).
-- Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets (exam 3 (TESS)), 0 of 941 recovered periods were wrong.
+- Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
 - TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.18 percent and 0.21 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
 
@@ -29,7 +31,7 @@ A search of 45 public lists and archives on 2026-12-28 found no earlier validati
 
 - I did not measure planet masses. Statistical validation is not dynamical confirmation.
 - This work has not been reviewed by referees for a journal.
-- I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
+- I used no observer uploads from ExoFOP (such as high-resolution images or spectra).
 - An unseen companion star could still change the planet radius or refute the validation.
 - One external automated catalogue flagged a signal here as doubtful without settling it.
 
@@ -37,15 +39,15 @@ A search of 45 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ec5abc8efd5e/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2112_TIC-427320001.json](TOI-2112_TIC-427320001.json).
 - Public light-curve file list: [TOI-2112_TIC-427320001_light-curve-files.csv](TOI-2112_TIC-427320001_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2112.01_folded-light.csv](TOI-2112.01_folded-light.csv), [TOI-2112.01_transits.csv](TOI-2112.01_transits.csv), [TOI-2112.03_folded-light.csv](TOI-2112.03_folded-light.csv), [TOI-2112.03_transits.csv](TOI-2112.03_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ec5abc8efd5e/src/astronomy/again.py) (`python3 ../../programs/ec5abc8efd5e/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ec5abc8efd5e/src/astronomy/twice.py --odds .` (or [twice](../../programs/ec5abc8efd5e/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/290daa199ebe/src/astronomy/again.py) (`python3 ../../programs/290daa199ebe/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/290daa199ebe/src/astronomy/twice.py --odds .` (or [twice](../../programs/290daa199ebe/tools/twice)).
 - Star identifiers: TOI-2112, HD 216925, HIP 113195, TIC 427320001, Gaia DR3 and DR4 2225859933504206080.
 - Alternate spellings: TOI2112, HD-216925, HD216925, HIP-113195, HIP113195, TIC-427320001.
 
@@ -53,4 +55,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 2 planets. Earlier versions remain in the repository log and under their Zenodo DOIs.
+Version 2, updated 2026-12-30: corrected who first listed the signal. Earlier versions remain in the repository log.

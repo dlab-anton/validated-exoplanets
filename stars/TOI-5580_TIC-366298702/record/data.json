@@ -1,0 +1,213 @@
+{
+ "what_this_is": "Light curves and pixel files of the star: where each came from, its size and checksum. The files are not copied to GitHub.",
+ "parts": {
+  "data": {
+   "state": "OK",
+   "at": "2026-12-28T13:19:33Z",
+   "seconds": 5.0,
+   "holds": [
+    "chosen_for",
+    "files",
+    "full_images",
+    "left_out",
+    "not_found"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "data",
+   "what": "files",
+   "state": "OK",
+   "why": "6 of 6 files, 61 MB, each read from end to end"
+  },
+  {
+   "part": "data",
+   "what": "sectors of TESS",
+   "state": "OK",
+   "why": "SPOC light curve of 120 s: 60; SPOC pixels of 120 s: 60; TESS-SPOC light curve: 20, 47; TESS-SPOC pixels: 20, 47"
+  },
+  {
+   "part": "data",
+   "what": "list of the files",
+   "state": "DIFFERS",
+   "why": "MAST was asked for the observations of 40 stars at once, and not for the lists of files. So the names of the files follow from those of the observations, without the short cadence of Kepler, and their sizes are those that the store gives"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0020/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0020_tess_v1_lc.fits",
+   "at": "2026-12-28T13:18:53Z",
+   "status": 200,
+   "tries": 1,
+   "bytes": 155520,
+   "seconds": 0.7,
+   "sha256": "3f7cd9204c6c36fb676f0c1b6e8f370ef9cd5a522f3215c897a9c15847571c52",
+   "name": "hlsp_tess-spoc_tess_phot_0000000366298702-s0020_tess_v1_lc.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 20,
+   "cadence_s": null,
+   "what": "light curve",
+   "uri": "mast:HLSP/tess-spoc/s0020/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0020_tess_v1_lc.fits",
+   "size": null,
+   "parts": 3,
+   "rows": 1263
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000366298702-s0020_tess_v1_tp.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 20,
+   "cadence_s": null,
+   "what": "pixels",
+   "uri": "mast:HLSP/tess-spoc/s0020/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0020_tess_v1_tp.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0020/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0020_tess_v1_tp.fits",
+   "at": "2026-12-28T13:19:29Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 3130560,
+   "seconds": 1.2,
+   "sha256": "417cf7909a476183b6e8378356e93d32f072c30af6fd320728810c031301af0f",
+   "parts": 4,
+   "rows": 1263
+  },
+  {
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0047/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0047_tess_v1_lc.fits",
+   "at": "2026-12-28T13:18:53Z",
+   "status": 200,
+   "tries": 1,
+   "bytes": 420480,
+   "seconds": 0.9,
+   "sha256": "8d07904716588fcafc9dcc7dc2e414fbbccd6321bf6ff44357e4a825318f6770",
+   "name": "hlsp_tess-spoc_tess_phot_0000000366298702-s0047_tess_v1_lc.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 47,
+   "cadence_s": null,
+   "what": "light curve",
+   "uri": "mast:HLSP/tess-spoc/s0047/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0047_tess_v1_lc.fits",
+   "size": null,
+   "parts": 3,
+   "rows": 3908
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000366298702-s0047_tess_v1_tp.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 47,
+   "cadence_s": null,
+   "what": "pixels",
+   "uri": "mast:HLSP/tess-spoc/s0047/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0047_tess_v1_tp.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0047/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0047_tess_v1_tp.fits",
+   "at": "2026-12-28T13:19:29Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 9604800,
+   "seconds": 1.3,
+   "sha256": "b87cecd574d9d4584a01cb9c96da137c49344d7a44ba9f0b287220d069fb334f",
+   "parts": 4,
+   "rows": 3908
+  },
+  {
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2022357055054-s0060-0000000366298702-0249-s_lc.fits",
+   "at": "2026-12-28T13:18:53Z",
+   "status": 200,
+   "tries": 1,
+   "bytes": 1880640,
+   "seconds": 1.5,
+   "sha256": "c20538747bffd8237ebd6c7d0580f236ed002131847a2d0f72fb9046f9a4f7e6",
+   "name": "tess2022357055054-s0060-0000000366298702-0249-s_lc.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 60,
+   "cadence_s": 120,
+   "what": "light curve",
+   "uri": "mast:TESS/product/tess2022357055054-s0060-0000000366298702-0249-s_lc.fits",
+   "size": null,
+   "parts": 3,
+   "rows": 18494
+  },
+  {
+   "name": "tess2022357055054-s0060-0000000366298702-0249-s_tp.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 60,
+   "cadence_s": 120,
+   "what": "pixels",
+   "uri": "mast:TESS/product/tess2022357055054-s0060-0000000366298702-0249-s_tp.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2022357055054-s0060-0000000366298702-0249-s_tp.fits",
+   "at": "2026-12-28T13:19:29Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 45311040,
+   "seconds": 3.1,
+   "sha256": "a2b9ceb56f91f08c0fa398c8d1a824b021c89c6f2b673e21f4e2fab50a04e4eb",
+   "parts": 4,
+   "rows": 18494
+  }
+ ],
+ "left_out": [
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000366298702-s0060_tess_v1_lc.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 60,
+   "what": "light curve",
+   "uri": "mast:HLSP/tess-spoc/s0060/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0060_tess_v1_lc.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000366298702-s0060_tess_v1_tp.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 60,
+   "what": "pixels",
+   "uri": "mast:HLSP/tess-spoc/s0060/target/0000/0003/6629/8702/hlsp_tess-spoc_tess_phot_0000000366298702-s0060_tess_v1_tp.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  }
+ ],
+ "not_found": [],
+ "full_images": [],
+ "chosen_for": [
+  {
+   "name": "TOI-5580.01",
+   "period": 5.2782582,
+   "period_err": 5.71e-05,
+   "epoch": 2459603.122108,
+   "epoch_err": 0.0057285,
+   "hours": 3.379
+  }
+ ],
+ "requests": [
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "at": "2026-12-28T04:50:30Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 21.2,
+   "bytes": 11747,
+   "sha256": "7a28fffd881db758eb7f4386cc5d23b5ce8da92b48ab023e7a426493e95d5d13",
+   "together_with": 39,
+   "file": "answers/observations_d757991c"
+  },
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=112.26255&dec=42.03189",
+   "at": "2026-12-28T13:19:28Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 0.9,
+   "bytes": 226,
+   "sha256": "86998ebba103f58e9b775ebfe4d7f6a41e513a6f9d18974402b85675fdc18f79",
+   "file": "answers/sectors_265d9b4d"
+  }
+ ]
+}

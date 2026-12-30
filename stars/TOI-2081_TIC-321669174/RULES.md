@@ -86,8 +86,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-2081.02_folded-light.csv](TOI-2081.02_folded-light.csv), [TOI-2081.02_transits.csv](TOI-2081.02_transits.csv): folded light curve and individual transits
 - [TOI-2081_TIC-321669174_light-curve-files.csv](TOI-2081_TIC-321669174_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/ec5abc8efd5e/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 1 planet. Earlier versions remain in the repository log and under their Zenodo DOIs.
+Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-2081.02. Earlier versions remain in the repository log.

@@ -1,5 +1,7 @@
 # TOI-7753: 2 statistically validated planets, .01 (10.6781 days), .02 (4.8633 days) (TIC 38579332)
 
+> Updated on 2026-12-30: added earlier doubt notes and measurements for TOI-7753.01, TOI-7753.02.
+
 TOI-7753 (TIC 38579332), 125 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -42,20 +44,22 @@ A search of 50 public lists and archives on 2026-12-28 found no earlier validati
 - What I measure for TOI-7753.01: false-positive probability 0.11 percent, nearby false-positive probability 0 percent, on-target probability 0.9993, signal-to-noise 11.5 sigma (`fpp_01.json`). All rules hold, also those for the odds.
 - TOI-7753.02, [Machine-learned rankings of open TESS candidates](https://zenodo.org/records/25532749): the score for a planet is low or unsure.
 - What I measure for TOI-7753.02: false-positive probability 0.3 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 12.2 sigma (`fpp_02.json`). All rules hold, also those for the odds.
+- For TOI-7753.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io) noted: from the folded light alone, other causes came out above the limit. I measure false-positive probability 0.11 percent and nearby false-positive probability 0 percent, with pixel images and Gaia data added.
+- For TOI-7753.02, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io) noted: from the folded light alone, other causes came out above the limit. I measure false-positive probability 0.3 percent and nearby false-positive probability 0 percent, with pixel images and Gaia data added.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/6b41a388d5fb/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-7753_TIC-38579332.json](TOI-7753_TIC-38579332.json).
 - Public light-curve file list: [TOI-7753_TIC-38579332_light-curve-files.csv](TOI-7753_TIC-38579332_light-curve-files.csv).
 - Folded light and transit tables: [TOI-7753.01_folded-light.csv](TOI-7753.01_folded-light.csv), [TOI-7753.01_transits.csv](TOI-7753.01_transits.csv), [TOI-7753.02_folded-light.csv](TOI-7753.02_folded-light.csv), [TOI-7753.02_transits.csv](TOI-7753.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/6b41a388d5fb/src/astronomy/again.py) (`python3 ../../programs/6b41a388d5fb/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/6b41a388d5fb/src/astronomy/twice.py --odds .` (or [twice](../../programs/6b41a388d5fb/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/290daa199ebe/src/astronomy/again.py) (`python3 ../../programs/290daa199ebe/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/290daa199ebe/src/astronomy/twice.py --odds .` (or [twice](../../programs/290daa199ebe/tools/twice)).
 - Star identifiers: TOI-7753, TIC 38579332, Gaia DR3 and DR4 3567089709355071744, 2MASS J12011761-1807510, WISE J120117.56-180751.2.
 - Alternate spellings: TOI7753, TIC-38579332, TIC38579332.
 
@@ -63,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-7753.01, TOI-7753.02. Earlier versions remain in the repository log.
