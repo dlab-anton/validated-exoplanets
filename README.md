@@ -89,19 +89,19 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-004](batches/batch-004/README.md) | 2026-12-30 | 49 | not yet |
+| [batch-004](batches/batch-004/README.md) | 2026-12-30 | 49 | [10.5281/zenodo.25774574](https://doi.org/10.5281/zenodo.25774574) |
 | [batch-003](batches/batch-003/README.md) | 2026-12-29 | 16 | [10.5281/zenodo.25771232](https://doi.org/10.5281/zenodo.25771232) |
 | [batch-002](batches/batch-002/README.md) | 2026-12-29 | 106 | [10.5281/zenodo.25760107](https://doi.org/10.5281/zenodo.25760107) |
 | [batch-001](batches/batch-001/README.md) | 2026-12-29 | 24 | [10.5281/zenodo.25750348](https://doi.org/10.5281/zenodo.25750348) |
 
 ## What happened
 
+- 2026-12-30, batch-004: published, doi 10.5281/zenodo.25774574
 - 2026-12-29, batch-003: published, doi 10.5281/zenodo.25771232
 - 2026-12-29, TOI-6710_TIC-143842198: replaced, why added signal 02
 - 2026-12-29, TOI-6898_TIC-441158994, TOI-6851_TIC-350861689, TOI-6826_TIC-55450156, TOI-6640_TIC-167654347, TIC-462551899, TIC-440769121, TIC-363779498, TIC-32152429, TIC-313303774, TIC-231015381: replaced, why corrected who first listed the signal
 - 2026-12-29, TIC-363779498: replaced, why added earlier doubt notes and measurements for TIC 363779498.91
 - 2026-12-29, TOI-7047_TIC-31142436: replaced, why added earlier doubt notes and measurements for TOI-7047.01
-- 2026-12-29, TOI-4172_TIC-359388309: replaced, why added earlier doubt notes and measurements for TOI-4172.01
 
 ## How to read it
 
@@ -136,4 +136,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4.0.0, updated 2026-12-30: froze batch-004 (49 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 4.0.0, updated 2026-12-30: recorded DOI 10.5281/zenodo.25774574 for batch-004. Earlier versions remain in [log.jsonl](log.jsonl).
