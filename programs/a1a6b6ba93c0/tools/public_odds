@@ -1,0 +1,4 @@
+#!/bin/bash
+# What the public TRICERATOPS says by itself, beside our odds
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+exec "${FPP_PYTHON:-$(p=$(python3 -IBS "$here/own.py" python_fpp 2>/dev/null); echo "${p:-python3}")}" -IB "$here/public_odds.py" "$@"

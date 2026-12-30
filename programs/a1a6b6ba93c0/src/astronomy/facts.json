@@ -1,0 +1,3489 @@
+{
+ "about": "Each place is read once. See facts.py. A fact counts when two different readers have signed what it says now.",
+ "facts": [
+  {
+   "id": "muller2024.eq5",
+   "doi": "10.1051/0004-6361/202348690",
+   "at": [
+    "E5"
+   ],
+   "says": "the mass-radius relation in three mass ranges: small, intermediate and giant planets",
+   "quote": "R = \\begin{cases} (1.02 \\pm 0.03) \\, M^{(0.27 \\pm 0.04)} & M < (4.37 \\pm 0.72) \\\\ (0.56 \\pm 0.03) \\, M^{(0.67 \\pm 0.05)} & (4.37 \\pm 0.72) < M < (127 \\pm 7) \\\\ (18.6 \\pm 6.7) \\, M^{(-0.06 \\pm 0.07)} & M > (127 \\pm 7) \\end{cases}",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition",
+   "never": [
+    {
+     "if": "14\\.3\\d?\\s*(?:\\\\,)?\\s*\\\\?(?:rearth|R_)",
+     "why": "the paper gives no radius for the step to giant planets, its Eq. (5) works out to 14.4"
+    }
+   ],
+   "also": {
+    "4.4": "the abstract's rounding of 4.37",
+    "1.64": "the radius break of Eq. (7), which is about density"
+   },
+   "laws": [
+    [
+     "1.02",
+     "0.27"
+    ],
+    [
+     "0.56",
+     "0.67"
+    ],
+    [
+     "18.6",
+     "-0.06"
+    ]
+   ],
+   "open": true,
+   "mark": "(?i)M|R|mass",
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "mueller24.mass_mearth_rocky",
+     "formula": "(R/1.02)**(1/0.27)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 0.9
+       },
+       "names": {
+        "R": 0.9
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.3
+       },
+       "names": {
+        "R": 1.3
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.6
+       },
+       "names": {
+        "R": 1.6
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "mueller24.mass_mearth_volatile",
+     "formula": "(R/0.56)**(1/0.67)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.8
+       },
+       "names": {
+        "R": 1.8
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 2.6
+       },
+       "names": {
+        "R": 2.6
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 4.1
+       },
+       "names": {
+        "R": 4.1
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 8
+       },
+       "names": {
+        "R": 8
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "mueller24.mass_mearth",
+     "formula": "(R/1.02)**(1/0.27)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.0
+       },
+       "names": {
+        "R": 1.0
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.5
+       },
+       "names": {
+        "R": 1.5
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "mueller24.mass_mearth",
+     "formula": "(R/0.56)**(1/0.67)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.9
+       },
+       "names": {
+        "R": 1.9
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 3.3
+       },
+       "names": {
+        "R": 3.3
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 9
+       },
+       "names": {
+        "R": 9
+       }
+      }
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "d10dead76056a69d"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "d10dead76056a69d"
+    }
+   ]
+  },
+  {
+   "id": "muller2024.t1",
+   "doi": "10.1051/0004-6361/202348690",
+   "at": [
+    "T1"
+   ],
+   "says": "the fitted slopes and breakpoints of the mass-radius relation, in logarithms",
+   "quote": "Results for the parameters in Eq. (2) from fitting the exoplanetary mass",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition|slope|breakpoint|parameter",
+   "placed_by": "caption in the journal version",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "ee93277719c26699"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "ee93277719c26699"
+    }
+   ]
+  },
+  {
+   "id": "tayar2022.floors",
+   "doi": "10.3847/1538-4357/ac4bbc",
+   "at": [
+    "S2.1",
+    "S2.2",
+    "S2.3",
+    "S3"
+   ],
+   "says": "systematic floors for host stars: 2.4% in luminosity and bolometric flux, 2.0% in temperature, 4.2% in radius (Secs. 2.1-2.3, journal version), about 5% in mass (Sec. 3.3)",
+   "quote": "properties of stellar luminosity (2.4% ± 0.6%) and effective temperature (2.0% ± 0.5%) and thus stellar radius (4.2% ± 0.9%)",
+   "called": "(?i)floor|systematic|uncertaint|quadrature|\\\\%|error|inflat",
+   "never": [
+    {
+     "if": "(?i)(?<!conservative )(?<!conservative \\$)2\\.4\\s*\\\\?%\\$?\\s*(?:in|on|for)?\\s*\\$?\\\\?teff(?![^.;]{0,60}(?:conservative|abstract|scale))",
+     "why": "2.4% belongs to luminosity in Secs. 2.1-2.3, temperature has 2.0%"
+    }
+   ],
+   "also": {
+    "5.0": "about 5% in mass, Sec. 3",
+    "5": "mass",
+    "20": "age, in the abstract and Sec. 5",
+    "0.6": "",
+    "2.4": "",
+    "2": "",
+    "4.2": ""
+   },
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "561a647fad9b7ab0"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "561a647fad9b7ab0"
+    }
+   ]
+  },
+  {
+   "id": "tayar2022.t2",
+   "doi": "10.3847/1538-4357/ac4bbc",
+   "at": [
+    "T2"
+   ],
+   "says": "nothing. The paper has only Table 1, on the physics of the models",
+   "quote": "Summary of the Input Physics",
+   "called": ".",
+   "placed_by": "only Table 1 exists in both versions",
+   "missing": "the paper has no Table 2. The floors stand in the text of Secs. 2.1-2.3",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "817045c15d61f08e"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "817045c15d61f08e"
+    }
+   ]
+  },
+  {
+   "id": "kempton2018.t1",
+   "doi": "10.1088/1538-3873/aadf6f",
+   "at": [
+    "T1"
+   ],
+   "says": "cutoffs of the Transmission Spectroscopy Metric by planet size, and the scale factors",
+   "quote": "Fourth quartile (rank 75-100) & --- & \\textbf{92} & \\textbf{84} & 12 ... Scale factor & 0.190 & 1.26 & 1.28 & 1.15",
+   "called": "(?i)TSM|scale|quartile|cut-?off|transmission|s_f|top-|Q[1-4]|bench|threshold",
+   "never": [
+    {
+     "if": "(?i)(?:TSM[^.;]{0,30})?(?:9[02])[^.;]{0,40}(?:top|first)[- ]quartile",
+     "why": "92 and 84 are the cutoffs of the fourth quartile, the first is 178 and 146"
+    }
+   ],
+   "also": {
+    "90": "rounded in Sec. 5"
+   },
+   "open": true,
+   "mark": "(?i)scale|quartile|s_\\{?f|top-|cut-?off|bin|bench|1\\.15|1\\.26|1\\.28|0\\.19|\\bQ[1-4]|TSM|bound",
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "compute_tsm_esm",
+     "take": "tsm",
+     "formula": "0.190*R**3*800/(M*0.9**2)*10**(-10.2/5)",
+     "at": [
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 1.2,
+        "mp_mearth": 2.0
+       },
+       "names": {
+        "R": 1.2,
+        "M": 2.0
+       }
+      }
+     ],
+     "within": 0.0006,
+     "units": {
+      "800": "T_eq",
+      "0.9": "R_star",
+      "10.2": "J",
+      "10": "magnitudes"
+     }
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "compute_tsm_esm",
+     "take": "tsm",
+     "formula": "1.26*R**3*800/(M*0.9**2)*10**(-10.2/5)",
+     "at": [
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 1.6,
+        "mp_mearth": 4.0
+       },
+       "names": {
+        "R": 1.6,
+        "M": 4.0
+       }
+      },
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 2.7,
+        "mp_mearth": 7.0
+       },
+       "names": {
+        "R": 2.7,
+        "M": 7.0
+       }
+      }
+     ],
+     "within": 0.0006,
+     "units": {
+      "800": "T_eq",
+      "0.9": "R_star",
+      "10.2": "J",
+      "10": "magnitudes"
+     }
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "compute_tsm_esm",
+     "take": "tsm",
+     "formula": "1.28*R**3*800/(M*0.9**2)*10**(-10.2/5)",
+     "at": [
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 2.8,
+        "mp_mearth": 8.0
+       },
+       "names": {
+        "R": 2.8,
+        "M": 8.0
+       }
+      },
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 3.9,
+        "mp_mearth": 11.0
+       },
+       "names": {
+        "R": 3.9,
+        "M": 11.0
+       }
+      }
+     ],
+     "within": 0.0006,
+     "units": {
+      "800": "T_eq",
+      "0.9": "R_star",
+      "10.2": "J",
+      "10": "magnitudes"
+     }
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "compute_tsm_esm",
+     "take": "tsm",
+     "formula": "1.15*R**3*800/(M*0.9**2)*10**(-10.2/5)",
+     "at": [
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 4.1,
+        "mp_mearth": 15.0
+       },
+       "names": {
+        "R": 4.1,
+        "M": 15.0
+       }
+      },
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 9.0,
+        "mp_mearth": 60.0
+       },
+       "names": {
+        "R": 9.0,
+        "M": 60.0
+       }
+      }
+     ],
+     "within": 0.0006,
+     "units": {
+      "800": "T_eq",
+      "0.9": "R_star",
+      "10.2": "J",
+      "10": "magnitudes"
+     }
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "6f0ba6960e4b063f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "6f0ba6960e4b063f"
+    }
+   ]
+  },
+  {
+   "id": "kempton2018.eq1",
+   "doi": "10.1088/1538-3873/aadf6f",
+   "at": [
+    "E1"
+   ],
+   "says": "the Transmission Spectroscopy Metric TSM",
+   "quote": "\\textrm{TSM} = (\\textrm{Scale factor}) \\times \\frac{R_{p}^3\\ T_{eq}}{M_{p}\\ R_{*}^2} \\times \\large{10^{-m_{J}/5}}",
+   "called": "(?i)TSM|transmission",
+   "open": true,
+   "mark": "(?i)TSM|transmission|J\\s*=",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "b89daf12b7918292"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "b89daf12b7918292"
+    }
+   ]
+  },
+  {
+   "id": "kempton2018.eq2",
+   "doi": "10.1088/1538-3873/aadf6f",
+   "at": [
+    "E2"
+   ],
+   "says": "the mass-radius relation used where a mass is not measured, after Chen and Kipping",
+   "quote": "\\begin{aligned} M_{p} & = 0.9718\\,R_{p}^{3.58}\\ \\mathrm{for}\\ R_{p} < 1.23 R_{\\oplus}, \\\\ M_{p} & = 1.436\\,R_{p}^{1.70}\\ \\ \\mathrm{for}\\ 1.23 < R_{p} < 14.26 R_{\\oplus}, \\end{aligned}",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition",
+   "laws": [
+    [
+     "0.9718",
+     "3.58"
+    ],
+    [
+     "1.436",
+     "1.7"
+    ]
+   ],
+   "open": true,
+   "mark": "(?i)M\\s*=|mass|mearth|1\\.436|M_p|TSM|valid|V-sh|relation",
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "chen_kipping17_legacy.mass_mearth",
+     "formula": "0.9718*R**3.58",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 0.8
+       },
+       "names": {
+        "R": 0.8
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.0
+       },
+       "names": {
+        "R": 1.0
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.2
+       },
+       "names": {
+        "R": 1.2
+       }
+      }
+     ],
+     "close": 0.005
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "chen_kipping17_legacy.mass_mearth",
+     "formula": "1.436*R**1.70",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.3
+       },
+       "names": {
+        "R": 1.3
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 2.6
+       },
+       "names": {
+        "R": 2.6
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 8
+       },
+       "names": {
+        "R": 8
+       }
+      }
+     ],
+     "close": 0.005
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "33bfda539f254270"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "33bfda539f254270"
+    }
+   ]
+  },
+  {
+   "id": "kempton2018.eq4",
+   "doi": "10.1088/1538-3873/aadf6f",
+   "at": [
+    "E4"
+   ],
+   "says": "the Emission Spectroscopy Metric ESM",
+   "quote": "\\textrm{ESM} = 4.29\\times10^6 \\times \\frac{B_{7.5}(T_{day})}{B_{7.5}(T_{*})} \\times \\left(\\frac{R_p}{R_*}\\right)^2 \\times 10^{-m_K/5}",
+   "called": "(?i)ESM|emission",
+   "never": [
+    {
+     "if": "(?i)transmission spectroscopy metric",
+     "why": "Eq. (4) is the emission metric, transmission is Eq. (1)"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)ESM|emission",
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "compute_tsm_esm",
+     "take": "esm",
+     "formula": "4.29e6*(exp(1918.369/5400)-1)/(exp(1918.369/(1.10*800))-1)*(R/(0.9*109.07637))**2*10**(-9.8/5)",
+     "at": [
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 1.2,
+        "mp_mearth": 2.0
+       },
+       "names": {
+        "R": 1.2,
+        "M": 2.0
+       }
+      },
+      {
+       "args": {
+        "t_eq_k": 800.0,
+        "r_star_rsun": 0.9,
+        "teff_k": 5400.0,
+        "jmag": 10.2,
+        "kmag": 9.8,
+        "rp_rearth": 2.6,
+        "mp_mearth": 7.0
+       },
+       "names": {
+        "R": 2.6,
+        "M": 7.0
+       }
+      }
+     ],
+     "close": 0.002,
+     "within": 0.0006,
+     "units": {
+      "1918.369": "h c / (7.5 micron k)",
+      "5400": "T_star",
+      "800": "T_eq",
+      "0.9": "R_star",
+      "109.07637": "Earth radii in a solar radius",
+      "9.8": "K",
+      "10": "magnitudes",
+      "1.1": "T_day = 1.10 T_eq, in the text under the equation"
+     }
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "0a618db835377cd1"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "0a618db835377cd1"
+    }
+   ]
+  },
+  {
+   "id": "kempton2018.s5",
+   "doi": "10.1088/1538-3873/aadf6f",
+   "at": [
+    "S5"
+   ],
+   "says": "the recommended thresholds: TSM above 10 below 1.5 Earth radii, above 90 from 1.5 to 10, ESM 7.5 for terrestrial planets",
+   "quote": "we recommend that planets with TSM >10 for Rp<1.5 R⊕ and TSM >90 for 1.5<Rp<10 R⊕ be selected",
+   "called": "(?i)threshold|TSM|ESM|recommend|cut-?off|terrestrial|bench",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "17f445806686826f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "17f445806686826f"
+    }
+   ]
+  },
+  {
+   "id": "claret2017.t25",
+   "doi": "10.1051/0004-6361/201629705",
+   "at": [
+    "T25"
+   ],
+   "says": "TESS quadratic limb darkening from plane-parallel ATLAS models",
+   "quote": "Table25 &{\\sc ATLAS}& 3500 K-50000 K & 0.0-5.0& -5.0-+1.0 & 0-8 km/s&{\\sc TESS} & LSM/FCM/Eq. 2",
+   "called": "(?i)limb|LD|ATLAS|PHOENIX|LSM|FCM|grid|u_1|q_1|prior|coefficient",
+   "never": [
+    {
+     "if": "(?i)PHOENIX(?![^;]{0,80}Tables?[~ ]*15)(?<!not PHOENIX)",
+     "why": "Table 25 is the ATLAS grid, PHOENIX-COND stands in Tables 15 and 16"
+    }
+   ],
+   "placed_by": "its row in the paper's Table 1 describes this online table",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "5a2cd4bf73fbddde"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "5a2cd4bf73fbddde"
+    }
+   ]
+  },
+  {
+   "id": "claret2017.t15",
+   "doi": "10.1051/0004-6361/201629705",
+   "at": [
+    "T15",
+    "T16"
+   ],
+   "says": "TESS quadratic limb darkening from spherical PHOENIX-COND models",
+   "quote": "Table15 &{\\sc PHOENIX-COND}& 2300 K-12000 K & 2.5-6.0& 0.0 & 2 km/s&{\\sc TESS} & LSM/FCM/Eq. 2 quasi-spherical ... Table16 &{\\sc PHOENIX-COND}& 2300 K-12000 K",
+   "called": "(?i)limb|LD|ATLAS|PHOENIX|LSM|FCM|grid|u_1|q_1|prior|coefficient",
+   "never": [
+    {
+     "if": "(?i)ATLAS(?![^;]{0,80}Table[~ ]*25)(?<!25 ATLAS)",
+     "why": "Tables 15 and 16 are PHOENIX-COND, ATLAS is Table 25"
+    }
+   ],
+   "placed_by": "its row in the paper's Table 1 describes this online table",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "75d53625a63852c4"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "75d53625a63852c4"
+    }
+   ]
+  },
+  {
+   "id": "rappaport2013.eq1",
+   "doi": "10.1088/2041-8205/773/1/L15",
+   "at": [
+    "E1"
+   ],
+   "says": "the Roche limit of an incompressible fluid planet as a distance, 2.44 R (rho_s/rho_p)^(1/3)",
+   "quote": "a_{\\rm min} \\simeq 2.44~ R \\left(\\frac{\\rho_s}{\\rho_p}\\right)^{1/3}",
+   "called": "(?i)roche|tidal|P_|fluid|incompress|disrupt|condens|hydrostatic|a_|2\\.44|12\\.6|density|limit",
+   "never": [
+    {
+     "if": "(?i)rigid(?![^;]{0,30}omitted)",
+     "why": "the paper is about fluid bodies"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)a_|2\\.44|distance|separation|AU",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "f5197c50f0c9cc14"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "f5197c50f0c9cc14"
+    }
+   ]
+  },
+  {
+   "id": "rappaport2013.eq2",
+   "doi": "10.1088/2041-8205/773/1/L15",
+   "at": [
+    "E2"
+   ],
+   "says": "the same limit as a period, 12.6 hr for a density of 1 g/cm3, uniform density",
+   "quote": "P_{\\rm min} \\simeq \\sqrt{\\frac{3\\pi~(2.44)^{3}}{G\\rho_p}} \\simeq 12.6~{\\rm hr} \\left( \\frac{\\rho_p}{1~{\\rm g~cm}^{-3}} \\right)^{-1/2},",
+   "called": "(?i)roche|tidal|P_|fluid|incompress|disrupt|condens|hydrostatic|a_|2\\.44|12\\.6|density|limit",
+   "never": [
+    {
+     "if": "(?i)rigid(?![^;]{0,30}omitted)",
+     "why": "the paper is about fluid bodies"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)P_|12\\.6(?![^;]{0,60}0\\.16)|period|\\\\rho_|minimum|hr\\b",
+   "tests": [
+    {
+     "file": "scripts/v24/dynamics_v24.py",
+     "function": "usp_roche_and_tidal_decay",
+     "take": "roche_min_density_fluid_gcm3",
+     "formula": "(12.6/P)**2",
+     "at": [
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 0.3
+       },
+       "names": {
+        "P": 7.199999999999999
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 0.5
+       },
+       "names": {
+        "P": 12.0
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 1.0
+       },
+       "names": {
+        "P": 24.0
+       }
+      }
+     ],
+     "within": 0.0006
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "eb2013ddf800669f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "eb2013ddf800669f"
+    }
+   ]
+  },
+  {
+   "id": "rappaport2013.eq4",
+   "doi": "10.1088/2041-8205/773/1/L15",
+   "at": [
+    "E4"
+   ],
+   "says": "the limit for a highly compressible fluid, 9.6 hr",
+   "quote": "P_{\\rm min} \\simeq \\sqrt{\\frac{3\\pi}{(0.49)^3~G\\rho_p}} \\simeq 9.6~{\\rm hr} \\left( \\frac{\\rho_p}{1~{\\rm g~cm}^{-3}} \\right)^{-1/2}.",
+   "called": "(?i)roche|tidal|P_|fluid|incompress|disrupt|condens|hydrostatic|a_|2\\.44|12\\.6|density|limit|9\\.6",
+   "never": [
+    {
+     "if": "(?i)incompressible fluid limit \\(",
+     "why": "Eq. (4) is the compressible case"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)9\\.6|highly|(?<!in)compressib",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9f3899a784277979"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9f3899a784277979"
+    }
+   ]
+  },
+  {
+   "id": "rappaport2013.eq5",
+   "doi": "10.1088/2041-8205/773/1/L15",
+   "at": [
+    "E5"
+   ],
+   "says": "an approximate formula between Eqs. (2) and (4), with the ratio of central to mean density to the power -0.16",
+   "quote": "P_{\\rm min} \\simeq 12.6~{\\rm hr} \\left( \\frac{\\rho_p}{1~{\\rm g~cm}^{-3}} \\right)^{-1/2} \\left(\\frac{\\rho_{0p}}{\\rho_p}\\right)^{-0.16},",
+   "called": "(?i)roche|tidal|P_|fluid|incompress|disrupt|condens|hydrostatic|a_|2\\.44|12\\.6|density|limit|0\\.16",
+   "never": [
+    {
+     "if": "(?i)rigid(?![^;]{0,30}omitted)",
+     "why": "the paper is about fluid bodies"
+    },
+    {
+     "if": "\\)\\^\\{?\\+?0\\.16",
+     "why": "the exponent is -0.16"
+    }
+   ],
+   "also": {
+    "11.28": "12.6 x 2^-0.16",
+    "11.3": "rounded"
+   },
+   "open": true,
+   "mark": "(?i)0\\.16|condens|differentiat|11\\.[23]|hydrostatic|0p",
+   "tests": [
+    {
+     "file": "scripts/v24/dynamics_v24.py",
+     "function": "usp_roche_and_tidal_decay",
+     "take": "roche_min_density_rigid_gcm3",
+     "formula": "(12.6*2**-0.16/P)**2",
+     "at": [
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 0.3
+       },
+       "names": {
+        "P": 7.199999999999999
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 0.5
+       },
+       "names": {
+        "P": 12.0
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 1.0
+       },
+       "names": {
+        "P": 24.0
+       }
+      }
+     ],
+     "close": 0.006,
+     "within": 0.0006
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "e74d8587375e09af"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "e74d8587375e09af"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.eq11",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "E11"
+   ],
+   "says": "the definition of the angular momentum deficit",
+   "quote": "C = \\sum_{k=1}^n \\L_k\\left(1-\\sqrt{1-e_k^2}\\cos i_k\\right)",
+   "called": "(?i)AMD|deficit|C/|C\\s*=|\\\\Lambda",
+   "open": true,
+   "mark": "(?i)defini|deficit|AMD|C/|identically",
+   "sec": "2.2",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "598db3bae84ab801"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "598db3bae84ab801"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.s2.2",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "S2.2"
+   ],
+   "says": "the section that defines the angular momentum deficit",
+   "quote": "2.2. Angular momentum deficit (AMD)",
+   "called": "(?i)AMD|deficit",
+   "placed_by": "heading in the arXiv text",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "d8a3ff6614df2cc0"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "d8a3ff6614df2cc0"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.eq35",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "E35"
+   ],
+   "says": "the equation whose root is the critical eccentricity for a collision",
+   "quote": "F(e,\\a,\\ga) = \\a e + \\Frac{\\ga e}{\\sqrt{\\a(1-e^2) +\\ga^2e^2}} -1 +\\a =0 .",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "open": true,
+   "mark": "(?i)collision|root|crossing|e_|secular",
+   "sec": "3.1",
+   "tests": [
+    {
+     "file": "scripts/v24/dynamics_v24.py",
+     "function": "compute_amd_laskar_petit",
+     "take": "pairs.0.e1_crit",
+     "formula": "A*GOT+G*GOT/sqrt(A*(1-GOT**2)+G**2*GOT**2)-1+A",
+     "at": [
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "planets": [
+         {
+          "name": "b",
+          "period_days": 10.0,
+          "mass_mearth": 5.0,
+          "ecc": 0.0
+         },
+         {
+          "name": "c",
+          "period_days": 20.0,
+          "mass_mearth": 5.0,
+          "ecc": 0.0
+         }
+        ]
+       },
+       "names": {
+        "A": 0.6299605249474366,
+        "G": 1.0
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "planets": [
+         {
+          "name": "b",
+          "period_days": 10.0,
+          "mass_mearth": 3.0,
+          "ecc": 0.0
+         },
+         {
+          "name": "c",
+          "period_days": 17.0,
+          "mass_mearth": 9.0,
+          "ecc": 0.0
+         }
+        ]
+       },
+       "names": {
+        "A": 0.7020489364278453,
+        "G": 0.3333333333333333
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "planets": [
+         {
+          "name": "b",
+          "period_days": 10.0,
+          "mass_mearth": 12.0,
+          "ecc": 0.0
+         },
+         {
+          "name": "c",
+          "period_days": 45.0,
+          "mass_mearth": 2.0,
+          "ecc": 0.0
+         }
+        ]
+       },
+       "names": {
+        "A": 0.3668808054327363,
+        "G": 6.0
+       }
+      }
+     ],
+     "solves": true,
+     "within": 2e-05
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "24d2d6679f2478df"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "24d2d6679f2478df"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.eq39",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "E39"
+   ],
+   "says": "the condition for AMD stability, relative AMD below its critical value",
+   "quote": "\\cC=\\Frac{C }{\\Lambda'} < C_c (\\a,\\ga) \\ .",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "open": true,
+   "mark": "(?i)stab|criti|C_c|<",
+   "sec": "3.2",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "528a0e22ecc8307f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "528a0e22ecc8307f"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.eq58",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "E58"
+   ],
+   "says": "the AMD-stability coefficient beta, relative AMD over its critical value",
+   "quote": "\\beta = \\frac{\\cC}{C_c}=\\frac{C}{\\Lambda'C_c} \\ .",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "open": true,
+   "mark": "(?i)beta|deficit|AMD|coefficient|C/",
+   "sec": "5",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "adc33b3fc0921486"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "adc33b3fc0921486"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.s3.1",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "S3.1"
+   ],
+   "says": "the condition for a collision",
+   "quote": "3.1. Collisional condition",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "6f522f4b8a0481c9"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "6f522f4b8a0481c9"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.s3.2",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "S3.2"
+   ],
+   "says": "the critical AMD",
+   "quote": "3.2. Critical AMD Cc (α, γ)",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "placed_by": "heading in the arXiv text",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "f44c90053957e238"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "f44c90053957e238"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.s5",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "S5"
+   ],
+   "says": "AMD classification of planetary systems",
+   "quote": "AMD-classification of planetary systems",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9c744e3094f58d5f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9c744e3094f58d5f"
+    }
+   ]
+  },
+  {
+   "id": "laskar2017.eq28_38",
+   "doi": "10.1051/0004-6361/201630022",
+   "at": [
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E33",
+    "E34",
+    "E36",
+    "E37",
+    "E38"
+   ],
+   "says": "the way from the collision condition (28) to the critical AMD, cited only as a range",
+   "quote": "\\cD(e,e') &=\\a e +e' - 1+\\a =0",
+   "called": "(?i)AMD|deficit|collision|secular|stab|critical|crossing|C_c|\\\\beta|root",
+   "placed_by": "all lie in Secs. 3.1 and 3.2, between Eq. (28) and Eq. (39)",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "400f59c01e0f9582"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "400f59c01e0f9582"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.eq77",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "E77"
+   ],
+   "says": "the overlap limit of first-order resonances for circular orbits, 1-alpha = 1.46 eps^(2/7)",
+   "quote": "1-\\alpha_{\\mathrm{overlap}}=\\frac{4 r^{2/7}}{3^{6/7}}\\epsilon^{2/7}=1.46 \\epsilon^{2/7}.",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "never": [
+    {
+     "if": "2\\.02\\s*\\\\?,?\\s*\\\\(?:var)?epsilon",
+     "why": "the coefficient is 1.46"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)1\\.46|circular|cir|overlap(?!-critical)|2/7",
+   "sec": "3.4",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "18d82ddb85b2a9ee"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "18d82ddb85b2a9ee"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.eq100",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "E100"
+   ],
+   "says": "alpha_R, where resonance overlap takes over from collision as the limit, 1-alpha_R = 1.50 eps^(1/4) + 0.316 eps^(1/2)",
+   "quote": "&=1.50\\eps^{1/4}+0.316\\sqrt{\\eps}+\\O(\\eps^{3/4})",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "placed_by": "printed directly before (100)",
+   "open": true,
+   "mark": "(?i)alpha_\\{?\\\\?(?:mathrm\\{)?R|collision|1\\.50|transition|critical|1/4|stable|companion|equal",
+   "sec": "4.2",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "f83aa1e771c83779"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "f83aa1e771c83779"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.eq89",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "E89"
+   ],
+   "says": "g(alpha, eps), the smallest eccentricity term at which resonances overlap",
+   "quote": "g(\\alpha,\\epsilon)&=\\frac{3^4(1-\\alpha)^5}{2^9r\\epsilon}-\\frac{32r\\epsilon}{9(1-\\alpha)^2} & \\alpha<\\acir,\\nonumber &=0& \\alpha>\\acir.",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "open": true,
+   "sec": "4.1",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "fda7d31ff25166cd"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "fda7d31ff25166cd"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.eq91_97",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "E91",
+    "E92",
+    "E93",
+    "E94",
+    "E95",
+    "E96",
+    "E97"
+   ],
+   "says": "the way to the critical AMD under resonance overlap, cited only as a range",
+   "quote": "\\cC=\\frac{C}{\\Lambda_2}=\\frac{1}{2}\\left(\\gamma\\sqrt{\\alpha}c_1^2+c_2^2\\right).",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "placed_by": "all lie in Sec. 4.1",
+   "open": true,
+   "sec": "4.1",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "ff991c35120f203d"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "ff991c35120f203d"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.eq98_101",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "E98",
+    "E99",
+    "E101"
+   ],
+   "says": "the comparison of the two critical AMDs around alpha_R",
+   "quote": "3^6(1-\\alpha)^7-3^22^9r\\eps(1-\\alpha)^3-2^{14}(r\\eps)^2=0",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "placed_by": "all lie in Sec. 4.2",
+   "open": true,
+   "sec": "4.2",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "aa4878a2bbbcec85"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "aa4878a2bbbcec85"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.s3.3",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "S3.3"
+   ],
+   "says": "the implicit overlap criterion",
+   "quote": "Implicit overlap criterion",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "08205c91d5acc61c"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "08205c91d5acc61c"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.s3.4",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "S3.4"
+   ],
+   "says": "the overlap criterion for circular orbits",
+   "quote": "Overlap criterion for circular orbits",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "placed_by": "fourth subsection of Sec. 3 in the LaTeX",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "4cdd5e12d61a53df"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "4cdd5e12d61a53df"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.s4.1",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "S4.1"
+   ],
+   "says": "critical AMD under resonance overlap",
+   "quote": "Critical AMD in a context of resonance overlap",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "4cfbbe7ab0903d4e"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "4cfbbe7ab0903d4e"
+    }
+   ]
+  },
+  {
+   "id": "petit2017.s4.2",
+   "doi": "10.1051/0004-6361/201731196",
+   "at": [
+    "S4.2"
+   ],
+   "says": "the comparison with the collision criterion",
+   "quote": "Comparison with the collision criterion",
+   "called": "(?i)overlap|resonan|MMR|AMD|\\\\alpha|envelope|spacing|critical|stab|1\\.46",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "7c75ae6f829e5690"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "7c75ae6f829e5690"
+    }
+   ]
+  },
+  {
+   "id": "kipping2014.eq2",
+   "doi": "10.1093/mnras/stu1561",
+   "at": [
+    "E2"
+   ],
+   "says": "the geometric transit probability, (1/a_R)(1+e sin w)/(1-e^2)",
+   "quote": "\\mathrm{P}(\\hat{b}|e,\\omega,a_R) &= \\Big(\\frac{1}{a_R}\\Big) \\Big(\\frac{1+e\\sin\\omega}{1-e^2}\\Big),",
+   "called": "(?i)geometric|transit|weight|prior|probab",
+   "open": true,
+   "mark": "(?i)geometric|1\\s*\\+\\s*e|transit-?\\s?prob|weight|transit",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "b12428acb1b07fda"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "b12428acb1b07fda"
+    }
+   ]
+  },
+  {
+   "id": "kipping2014.eq23",
+   "doi": "10.1093/mnras/stu1561",
+   "at": [
+    "E23"
+   ],
+   "says": "the joint prior of e and w for a transiting planet",
+   "quote": "\\mathrm{P}(e,\\omega|\\hat{b}) &= \\Big(\\frac{\\beta-1}{2\\pi \\tilde{\\gamma}_1 \\Gamma[\\alpha+\\beta]}\\Big) \\Big(\\frac{1+e\\sin\\omega}{1-e^2}\\Big) \\Big(\\frac{(1-e)^{\\beta-1} e^{\\alpha-1}}{\\mathrm{B}[\\alpha,\\beta]}\\Big).",
+   "called": "(?i)prior|PDF|joint|density|weight",
+   "never": [
+    {
+     "if": "(?i)cumulative|CDF",
+     "why": "the cumulative function is Eq. (24)"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)joint|PDF|density|prior",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "1d4ce802448df70a"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "1d4ce802448df70a"
+    }
+   ]
+  },
+  {
+   "id": "sagear2023.t2",
+   "doi": "10.1073/pnas.2217398120",
+   "at": [
+    "T2"
+   ],
+   "says": "the eccentricity distributions: Rayleigh 0.19 single and 0.03 multi, half-Gaussian 0.25 and 0.04",
+   "quote": "Rayleigh & $(\\sigma_{s}, \\sigma_{m})$ & ${0.19}^{+0.04}_{-0.03}$, ${0.03}^{+0.02}_{-0.01}$",
+   "called": "(?i)rayleigh|gaussian|\\\\sigma|HG|eccentric|prior",
+   "never": [
+    {
+     "if": "(?i)rayleigh(?:(?!gauss|normal)[^;,)]){0,40}0\\.25(?!\\d)",
+     "why": "0.25 is the half-Gaussian"
+    },
+    {
+     "if": "(?i)half-?gaussian(?:(?!rayleigh)[^;,)]){0,40}0\\.19(?!\\d)",
+     "why": "0.19 is the Rayleigh"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "78f4d90f1461f88f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "78f4d90f1461f88f"
+    }
+   ]
+  },
+  {
+   "id": "sagear2023.t1",
+   "doi": "10.1073/pnas.2217398120",
+   "at": [
+    "T1"
+   ],
+   "says": "transit fits of planets in the sample, an excerpt of the full list",
+   "quote": "Transit fit parameters. We report the median",
+   "called": "(?i)transit fit|KOI|posterior",
+   "never": [
+    {
+     "if": "(?i)rayleigh|gaussian|\\\\sigma|HG|prior|0\\.19|0\\.25",
+     "why": "the eccentricity distributions stand in Table 2"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "b33668d043c81b07"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "b33668d043c81b07"
+    }
+   ]
+  },
+  {
+   "id": "parc2024.s2.2",
+   "doi": "10.1051/0004-6361/202449911",
+   "at": [
+    "S2.2"
+   ],
+   "says": "the mass-radius relations, printed without a number: R = 1.02 M^0.28 and 0.61 M^0.67, M = 0.98 R^3.57 and 1.64 R^1.49",
+   "quote": "R= \\begin{cases}(1.02 \\pm 0.01) M^{(0.28 \\pm 0.01)} ... (0.61 \\pm 0.04) M^{(0.67 \\pm 0.02)} & , \\text { if } \\rho<\\rho_{20\\%\\mathrm{H}_2 \\mathrm{O}} \\text { and } M<138M_{\\oplus} ... M= \\begin{cases}(0.98 \\pm 0.01) R^{(3.57 \\pm 0.13)} ... (1.64 \\pm 0.11) R^{(1.49 \\pm 0.04)}",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition",
+   "laws": [
+    [
+     "1.02",
+     "0.28"
+    ],
+    [
+     "0.61",
+     "0.67"
+    ],
+    [
+     "11.9",
+     "0.01"
+    ],
+    [
+     "0.98",
+     "3.57"
+    ],
+    [
+     "1.64",
+     "1.49"
+    ]
+   ],
+   "placed_by": "between the headings 2.2 and 3 in both versions",
+   "open": true,
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "parc24.mass_mearth_rocky",
+     "formula": "0.98*R**3.57",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 0.9
+       },
+       "names": {
+        "R": 0.9
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.3
+       },
+       "names": {
+        "R": 1.3
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.7
+       },
+       "names": {
+        "R": 1.7
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "parc24.mass_mearth_volatile",
+     "formula": "1.64*R**1.49",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.8
+       },
+       "names": {
+        "R": 1.8
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 2.6
+       },
+       "names": {
+        "R": 2.6
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 4.1
+       },
+       "names": {
+        "R": 4.1
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 8
+       },
+       "names": {
+        "R": 8
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "parc24.mass_mearth_rm_inverse",
+     "formula": "(R/0.61)**(1/0.67)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.8
+       },
+       "names": {
+        "R": 1.8
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 2.6
+       },
+       "names": {
+        "R": 2.6
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 4.1
+       },
+       "names": {
+        "R": 4.1
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 8
+       },
+       "names": {
+        "R": 8
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "parc24.mass_mearth_rm_inverse",
+     "formula": "(R/1.02)**(1/0.28)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 0.9
+       },
+       "names": {
+        "R": 0.9
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.3
+       },
+       "names": {
+        "R": 1.3
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.7
+       },
+       "names": {
+        "R": 1.7
+       }
+      }
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "deaa25cba0483c92"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "deaa25cba0483c92"
+    }
+   ]
+  },
+  {
+   "id": "parc2024.eq1",
+   "doi": "10.1051/0004-6361/202449911",
+   "at": [
+    "E1",
+    "E2"
+   ],
+   "says": "nothing. The numbered equations are A.1 to A.3 and C.1, C.2",
+   "quote": "We fit the three populations using a Orthogonal Distance Regression",
+   "called": ".",
+   "placed_by": "read in both versions",
+   "missing": "the paper prints its mass-radius relations without a number, in Sec. 2.2",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "58a92cad1134e158"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "58a92cad1134e158"
+    }
+   ]
+  },
+  {
+   "id": "parc2024.t1",
+   "doi": "10.1051/0004-6361/202449911",
+   "at": [
+    "T1"
+   ],
+   "says": "nothing",
+   "quote": "Updated mass-radius relationships",
+   "called": ".",
+   "placed_by": "read in both versions",
+   "missing": "the paper has no Table 1",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "822d9b8a11cc61b5"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "822d9b8a11cc61b5"
+    }
+   ]
+  },
+  {
+   "id": "weiss2014.eq1",
+   "doi": "10.1088/2041-8205/783/1/L6",
+   "at": [
+    "E1"
+   ],
+   "says": "density below 1.5 Earth radii, 2.43 + 3.39 R",
+   "quote": "\\rhopl = 2.43 + 3.39 \\left(\\frac{\\rpl}{\\rearth}\\right) \\gcc.",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition|densit|rho",
+   "open": true,
+   "mark": "(?i)densit|2\\.43|3\\.39|1\\.5",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "6207df1e98e42537"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "6207df1e98e42537"
+    }
+   ]
+  },
+  {
+   "id": "weiss2014.eq2",
+   "doi": "10.1088/2041-8205/783/1/L6",
+   "at": [
+    "E2"
+   ],
+   "says": "how a density becomes a mass",
+   "quote": "\\frac{\\mpl}{\\mearth} = \\left(\\frac{\\rhopl}{\\rho_\\oplus}\\right) \\left(\\frac{\\rpl}{\\rearth}\\right)^3",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition|densit|rho",
+   "never": [
+    {
+     "if": "2\\.69|0\\.93",
+     "why": "2.69 R^0.93 is Eq. (3)"
+    }
+   ],
+   "open": true,
+   "mark": "(?i)convert|densit",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "0a4f37544b5360ee"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "0a4f37544b5360ee"
+    }
+   ]
+  },
+  {
+   "id": "weiss2014.eq3",
+   "doi": "10.1088/2041-8205/783/1/L6",
+   "at": [
+    "E3"
+   ],
+   "says": "mass from 1.5 to 4 Earth radii, 2.69 R^0.93",
+   "quote": "\\frac{\\mpl}{\\mearth} = 2.69 \\left(\\frac{\\rpl}{\\rearth}\\right)^{0.93}",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition",
+   "laws": [
+    [
+     "2.69",
+     "0.93"
+    ]
+   ],
+   "open": true,
+   "mark": "(?i)2\\.69|0\\.93|M\\s*=|mass|mearth|valid",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "6a2d87312433e072"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "6a2d87312433e072"
+    }
+   ]
+  },
+  {
+   "id": "lissauer2012.eq8",
+   "doi": "10.1088/0004-637X/750/2/112",
+   "at": [
+    "E8"
+   ],
+   "says": "the probability of a planet in a system with two candidates, with the factor 25",
+   "quote": "P_2&\\approx& \\frac{25P_1}{25P_1+ (1-P_1)}",
+   "called": "(?i)multiplic|boost|X_|M\\s*=|factor|FPP|two-planet",
+   "never": [
+    {
+     "if": "X_\\{?3\\}?\\s*=\\s*50\\$?\\s*(?:following|from|of|after|in|\\()",
+     "why": "the factor 50 for three or more is Eq. (9)",
+     "before": true
+    }
+   ],
+   "open": true,
+   "mark": "25|X_\\{?2|two|M\\s*=\\s*2(?!\\d)|boost",
+   "sec": "2.1",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "7ac8c74b611dc2e8"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "7ac8c74b611dc2e8"
+    }
+   ]
+  },
+  {
+   "id": "lissauer2012.eq9",
+   "doi": "10.1088/0004-637X/750/2/112",
+   "at": [
+    "E9"
+   ],
+   "says": "the same for three or more candidates, with the factor 50",
+   "quote": "P_{3+} &\\approx& \\frac{50P_1}{50P_1+ (1-P_1)}",
+   "called": "(?i)multiplic|boost|X_|M\\s*=|factor|FPP|three",
+   "open": true,
+   "mark": "50|X_\\{?3|three|M\\s*=\\s*3",
+   "sec": "2.1",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "fc6ddef9032f2437"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "fc6ddef9032f2437"
+    }
+   ]
+  },
+  {
+   "id": "lissauer2012.s4",
+   "doi": "10.1088/0004-637X/750/2/112",
+   "at": [
+    "S4"
+   ],
+   "says": "the validation of the five planets of Kepler-33",
+   "quote": "VALIDATION OF THE FIVE-PLANET",
+   "called": "(?i)Kepler-33|validat",
+   "never": [
+    {
+     "if": "(?i)X_|boost|factor|M=",
+     "why": "the multiplicity factors stand in Sec. 2.1, Eqs. (8) and (9)"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "74bc8fbb55fdad48"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "74bc8fbb55fdad48"
+    }
+   ]
+  },
+  {
+   "id": "lissauer2012.s5",
+   "doi": "10.1088/0004-637X/750/2/112",
+   "at": [
+    "S5"
+   ],
+   "says": "the conclusions",
+   "quote": "CONCLUSIONS",
+   "called": "(?i)conclu|caveat|binary",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "7ee94e829cd0738e"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "7ee94e829cd0738e"
+    }
+   ]
+  },
+  {
+   "id": "mann2015.t1",
+   "doi": "10.1088/0004-637X/804/1/64",
+   "at": [
+    "T1"
+   ],
+   "says": "mass and radius relations from absolute K magnitude",
+   "quote": "Mass and Radius Relations",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition|M_\\{?K",
+   "placed_by": "heading of the table in the arXiv text",
+   "open": true,
+   "mark": "(?i)radius|mass|R_|M_\\{K|\\\\rsun",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9a168b00a808aed7"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9a168b00a808aed7"
+    }
+   ]
+  },
+  {
+   "id": "mann2015.t2",
+   "doi": "10.1088/0004-637X/804/1/64",
+   "at": [
+    "T2"
+   ],
+   "says": "temperature from colour",
+   "quote": "Teff Relation Coefficients",
+   "called": "(?i)teff|colou?r|temperature|V\\s*-\\s*J|BP",
+   "placed_by": "heading of the table in the arXiv text",
+   "open": true,
+   "mark": "(?i)teff|colou?r|temperature|V\\s*-\\s*J\\s*=",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9cdc596665a7de11"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9cdc596665a7de11"
+    }
+   ]
+  },
+  {
+   "id": "mann2015.t3",
+   "doi": "10.1088/0004-637X/804/1/64",
+   "at": [
+    "T3"
+   ],
+   "says": "bolometric corrections from colour",
+   "quote": "Bolometric Correction Formulae",
+   "called": "(?i)bolometric|BC|correction",
+   "open": true,
+   "mark": "(?i)BC|bolometric",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "35f573a49817afca"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "35f573a49817afca"
+    }
+   ]
+  },
+  {
+   "id": "mann2019.eq2",
+   "doi": "10.3847/1538-4357/aaf3bc",
+   "at": [
+    "E2"
+   ],
+   "says": "stellar mass from absolute K magnitude",
+   "quote": "\\log_{10} \\left( \\frac{M_*}{M_\\odot} \\right) = \\sum_{i=0}^{n} a_i(M_{K_S}-zp)^i,",
+   "called": "(?i)mass|M_|\\\\msun",
+   "open": true,
+   "mark": "(?i)mass",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "01b15bba34f159a6"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "01b15bba34f159a6"
+    }
+   ]
+  },
+  {
+   "id": "mann2019.eq5",
+   "doi": "10.3847/1538-4357/aaf3bc",
+   "at": [
+    "E5"
+   ],
+   "says": "the same with metallicity, the factor 1 + f [Fe/H]",
+   "quote": "M_{tot,pre} = (1+f[\\rm{Fe/H]})\\times",
+   "called": "(?i)mass|M_|\\\\msun|metal",
+   "placed_by": "the first line of the equation numbered (5)",
+   "open": true,
+   "mark": "(?i)mass|metal",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "b785b3bd754f48b4"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "b785b3bd754f48b4"
+    }
+   ]
+  },
+  {
+   "id": "katz2023.s3.6.2",
+   "doi": "10.1051/0004-6361/202244220",
+   "at": [
+    "S3.6.2"
+   ],
+   "says": "radial velocities from several transits combined",
+   "quote": "Multiple Transit Analysis",
+   "called": "(?i)RVS|method|velocit|transit|combin|uncertaint|RV",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9f1c79f64cecc903"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9f1c79f64cecc903"
+    }
+   ]
+  },
+  {
+   "id": "katz2023.eq1",
+   "doi": "10.1051/0004-6361/202244220",
+   "at": [
+    "E1"
+   ],
+   "says": "the uncertainty of the combined velocity, with a floor of 0.113 km/s",
+   "quote": "\\epsilon_{V_{\\rm R}} = [(\\sqrt{{\\pi}\\over{2 N}} \\sigma_{V_{\\rm R}^{\\rm t}})^2 + (0.113)^2]^{0.5}",
+   "called": "(?i)uncertaint|method|floor|velocit|combin",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "99d10db58ffda8a9"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "99d10db58ffda8a9"
+    }
+   ]
+  },
+  {
+   "id": "otegi2020.eq1",
+   "doi": "10.1051/0004-6361/201936482",
+   "at": [
+    "E1"
+   ],
+   "says": "radius from mass, rocky and volatile, divided at 3.3 g/cm3",
+   "quote": "\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ R= \\begin{cases} (1.03 \\pm 0.02) \\ M^{(0.29 \\pm 0.01)} &, \\ if \\ \\rho > 3.3~g \\, cm^{-3} \\\\ (0.70 \\pm 0.11) \\ M^{(0.63 \\pm 0.04)}& , \\ if \\ \\rho < 3.3~g \\, cm^{-3} \\\\ \\end{cases}",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition",
+   "laws": [
+    [
+     "1.03",
+     "0.29"
+    ],
+    [
+     "0.70",
+     "0.63"
+    ]
+   ],
+   "open": true,
+   "mark": "(?i)R\\s*=|R\\(M\\)|inver|0\\.70|1\\.03|0\\.63|0\\.29|rock\\)|vol\\.\\)",
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "otegi20.mass_mearth_volatile_rm_inv",
+     "formula": "(R/0.70)**(1/0.63)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.8
+       },
+       "names": {
+        "R": 1.8
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 2.6
+       },
+       "names": {
+        "R": 2.6
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 4.1
+       },
+       "names": {
+        "R": 4.1
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 8
+       },
+       "names": {
+        "R": 8
+       }
+      }
+     ]
+    },
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "otegi20.mass_mearth_rocky_rm_inv",
+     "formula": "(R/1.03)**(1/0.29)",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 0.9
+       },
+       "names": {
+        "R": 0.9
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.3
+       },
+       "names": {
+        "R": 1.3
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 1.6
+       },
+       "names": {
+        "R": 1.6
+       }
+      }
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "10d8f21bcd0f62be"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "10d8f21bcd0f62be"
+    }
+   ]
+  },
+  {
+   "id": "otegi2020.eq2",
+   "doi": "10.1051/0004-6361/201936482",
+   "at": [
+    "E2"
+   ],
+   "says": "mass from radius, rocky and volatile, divided at 3.3 g/cm3",
+   "quote": "\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ M= \\begin{cases} (0.90 \\pm 0.06) \\ R^{(3.45 \\pm 0.12)} &, \\ if \\ \\rho > 3.3~g \\, cm^{-3} \\\\ (1.74 \\pm 0.38) \\ R^{(1.58 \\pm 0.10)}& , \\ if \\ \\rho < 3.3~g \\, cm^{-3} \\\\ \\end{cases}",
+   "called": "(?i)mass|\\\\mearth|M_p|M\\s*=|R\\s*=|R_p|relation|branch|regime|volatile|rocky|intermed|power|regression|transition",
+   "laws": [
+    [
+     "0.90",
+     "3.45"
+    ],
+    [
+     "1.74",
+     "1.58"
+    ]
+   ],
+   "open": true,
+   "mark": "(?i)M\\(R\\)|direct|M\\s*=|1\\.74|3\\.45|1\\.58|0\\.90",
+   "tests": [
+    {
+     "file": "scripts/v24/host_astro_v24.py",
+     "function": "predict_mass_modern_mr",
+     "take": "otegi20.mass_mearth_direct_M_of_R_volatile",
+     "formula": "1.74*R**1.58",
+     "at": [
+      {
+       "args": {
+        "rp_rearth": 1.8
+       },
+       "names": {
+        "R": 1.8
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 2.6
+       },
+       "names": {
+        "R": 2.6
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 4.1
+       },
+       "names": {
+        "R": 4.1
+       }
+      },
+      {
+       "args": {
+        "rp_rearth": 8
+       },
+       "names": {
+        "R": 8
+       }
+      }
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "ce18fb714ccef79a"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "ce18fb714ccef79a"
+    }
+   ]
+  },
+  {
+   "id": "fabrycky2014.eq4",
+   "doi": "10.1088/0004-637X/790/2/146",
+   "at": [
+    "E4"
+   ],
+   "says": "the ratio of transit durations divided by the cube root of the periods, inner over outer",
+   "quote": "\\xi \\equiv \\frac{T_{\\rm dur,in} / P_{\\rm in}^{1/3}}{T_{\\rm dur,out} / P_{\\rm out}^{1/3}} ,",
+   "called": "(?i)duration|\\\\xi|ratio",
+   "never": [
+    {
+     "if": "(?i)outer over inner",
+     "why": "the inner planet is on top"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "d740aed7afa35331"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "d740aed7afa35331"
+    }
+   ]
+  },
+  {
+   "id": "fabrycky2014.eq1",
+   "doi": "10.1088/0004-637X/790/2/146",
+   "at": [
+    "E1"
+   ],
+   "says": "a power law from radius to mass",
+   "quote": "M_p = M_\\oplus (R_p/R_\\oplus)^{\\alpha},",
+   "called": "(?i)mass",
+   "never": [
+    {
+     "if": "(?i)duration|\\\\xi",
+     "why": "the duration ratio is Eq. (4)"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "e8882181bc6b514b"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "e8882181bc6b514b"
+    }
+   ]
+  },
+  {
+   "id": "patra2017.eq14",
+   "doi": "10.3847/1538-3881/aa6d75",
+   "at": [
+    "E14"
+   ],
+   "says": "the rate at which tides shorten the period",
+   "quote": "\\frac{dP}{dt} = -\\frac{27\\pi}{2Q_\\star}\\left(\\frac{M_{\\rm p}}{M_\\star}\\right)\\left(\\frac{R_\\star}{a}\\right)^5,",
+   "called": "(?i)tid|decay|dP|\\\\dot|Q",
+   "open": true,
+   "tests": [
+    {
+     "file": "scripts/v24/dynamics_v24.py",
+     "function": "usp_roche_and_tidal_decay",
+     "take": "tidal_decay.0.dp_dt_ms_per_yr",
+     "formula": "-27*pi/(2*1e5)*(5*3.003489e-6)/A**5*365.25*86400000",
+     "at": [
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 0.5
+       },
+       "names": {
+        "A": 2.652
+       }
+      },
+      {
+       "args": {
+        "m_star_msun": 1.0,
+        "r_star_rsun": 1.0,
+        "mp_mearth": 5.0,
+        "period_days": 1.0
+       },
+       "names": {
+        "A": 4.2093
+       }
+      }
+     ],
+     "close": 0.004,
+     "units": {
+      "3.003489": "Earth masses in a solar mass, times 1e-6",
+      "365.25": "days in a year",
+      "86400000": "milliseconds in a day"
+     }
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "c7ca47a3272fcbaa"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "c7ca47a3272fcbaa"
+    }
+   ]
+  },
+  {
+   "id": "hadden2018.eq6",
+   "doi": "10.3847/1538-3881/aad32c",
+   "at": [
+    "E6"
+   ],
+   "says": "the eccentricity at which orbits cross",
+   "quote": "e_{\\rm cross}\\equiv {a'-a\\over a} \\ ,",
+   "called": "(?i)cross|eccentric|MMR|overlap",
+   "open": true,
+   "mark": "(?i)cross",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "3b07eeb1ea30f43a"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "3b07eeb1ea30f43a"
+    }
+   ]
+  },
+  {
+   "id": "hadden2018.eq16",
+   "doi": "10.3847/1538-3881/aad32c",
+   "at": [
+    "E16"
+   ],
+   "says": "the relative eccentricity Z",
+   "quote": "{\\cal Z}={1\\over\\sqrt{2}}\\left( e_2e^{i\\varpi_2} - e_1e^{i\\varpi_1}\\right)~.",
+   "called": "(?i)relative|eccentric|Z|MMR",
+   "open": true,
+   "mark": "(?i)relative|\\bZ\\b(?!_)",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "2e6696fd4e10871f"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "2e6696fd4e10871f"
+    }
+   ]
+  },
+  {
+   "id": "hadden2018.eq19",
+   "doi": "10.3847/1538-3881/aad32c",
+   "at": [
+    "E19"
+   ],
+   "says": "the critical Z for overlap of resonances, approximate",
+   "quote": "Z \\approx \\frac{e_\\text{cross}}{\\sqrt{2}}\\exp\\left[-2.2(\\mu_1+\\mu_2)^{1/3}\\left(\\frac{a_2}{a_2-a_1}\\right)^{4/3}\\right]",
+   "called": "(?i)crit|Z|MMR|overlap",
+   "open": true,
+   "mark": "(?i)crit|overlap",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "a30c441044810812"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "a30c441044810812"
+    }
+   ]
+  },
+  {
+   "id": "lithwick2012.eq9",
+   "doi": "10.1088/0004-637x/761/2/122",
+   "at": [
+    "E9"
+   ],
+   "says": "the complex amplitude of the timing variations of the outer planet",
+   "quote": "V&=& P{\\mu' \\over \\pi j^{2/3}(j-1)^{1/3}\\Delta}",
+   "called": "(?i)TTV|timing|amplitude|super-?period|resonan",
+   "placed_by": "the equation after (8), read in the journal version",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "0030f8416168b7fc"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "0030f8416168b7fc"
+    }
+   ]
+  },
+  {
+   "id": "lithwick2012.eq8",
+   "doi": "10.1088/0004-637x/761/2/122",
+   "at": [
+    "E8"
+   ],
+   "says": "the complex amplitude of the timing variations of the inner planet",
+   "quote": "V&=& P{\\mu' \\over \\pi j^{2/3}(j-1)^{1/3}\\Delta} \\left( -f-{3\\over 2}{\\E^*\\over\\Delta} \\right)\\, ,",
+   "called": "(?i)TTV|timing|amplitude|super-?period|resonan",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "b500b683d64ea711"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "b500b683d64ea711"
+    }
+   ]
+  },
+  {
+   "id": "pecaut2013.t5",
+   "doi": "10.1088/0067-0049/208/1/9",
+   "at": [
+    "T5"
+   ],
+   "says": "intrinsic colours, temperatures and bolometric corrections of dwarfs from O9 to M9 in the journal version. On arXiv it is Table 4",
+   "quote": "Intrinsic Colors of O9-M9 Dwarfs",
+   "called": "(?i)colou?r|dwarf|temperature|teff|bolometric|main-sequence|magnitude|mass",
+   "placed_by": "caption in the journal version",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9a9834a1d5f91761"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9a9834a1d5f91761"
+    }
+   ]
+  },
+  {
+   "id": "chen2017.t1",
+   "doi": "10.3847/1538-4357/834/1/17",
+   "at": [
+    "T1"
+   ],
+   "says": "the masses and radii the relation was fitted to, in the journal version",
+   "quote": "Masses and radii used for this study",
+   "called": "(?i)data|sample|masses and radii used",
+   "never": [
+    {
+     "if": "(?i)\\^|invers|relation|=",
+     "why": "the parameters of the relation stand in Table 2 of the journal version. The arXiv print labels both tables Table 1"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "abeb4b5662408ff5"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "abeb4b5662408ff5"
+    }
+   ]
+  },
+  {
+   "id": "giacalone2021.t6",
+   "doi": "10.3847/1538-3881/abc6af",
+   "at": [
+    "T6"
+   ],
+   "says": "the validated TOIs",
+   "quote": "Statistically Validated TOIs",
+   "called": "(?i)TOI|validat",
+   "never": [
+    {
+     "if": "(?i)undesignated|without",
+     "why": "candidates without a verdict stand in Table 7"
+    }
+   ],
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "a727272e1092fe71"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "a727272e1092fe71"
+    }
+   ]
+  },
+  {
+   "id": "guerrero2021.s10.5",
+   "doi": "10.3847/1538-4365/abefe1",
+   "at": [
+    "S10.5"
+   ],
+   "says": "false positives in systems with several planets",
+   "quote": "Multi-Planet Systems and Multi-Planet False Positive Probability",
+   "called": "(?i)multi|boost|false",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "62ca42497cf0b396"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "62ca42497cf0b396"
+    }
+   ]
+  },
+  {
+   "id": "furlan2017.t3",
+   "doi": "10.3847/1538-3881/153/2/71",
+   "at": [
+    "T3"
+   ],
+   "says": "the high-resolution images of each KOI",
+   "quote": "Summary of High-Resolution Imaging Observations of KOI Host Stars",
+   "called": "(?i)imag|contrast|KOI|bound|summary",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "c1cfeebc1c3bc794"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "c1cfeebc1c3bc794"
+    }
+   ]
+  },
+  {
+   "id": "ziegler2018.t9",
+   "doi": "10.3847/1538-3881/aab042",
+   "at": [
+    "T9"
+   ],
+   "says": "the full list of Robo-AO observations",
+   "quote": "Full Robo-AO Observation List",
+   "called": "(?i)observ|companion|Robo",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "80b52e5b4317e9e9"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "80b52e5b4317e9e9"
+    }
+   ]
+  },
+  {
+   "id": "valizadegan2023.t14",
+   "doi": "10.3847/1538-3881/acd344",
+   "at": [
+    "T14"
+   ],
+   "says": "KOIs with low signal and a high score that were not validated",
+   "quote": "List of low-MES KOIs",
+   "called": "(?i)ExoMiner|score|list|validat|MES",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "345fe3f76eda393c"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "345fe3f76eda393c"
+    }
+   ]
+  },
+  {
+   "id": "christiansen2022.s4",
+   "doi": "10.3847/1538-3881/ac5c4c",
+   "at": [
+    "S4"
+   ],
+   "says": "candidates that did not pass validation",
+   "quote": "Planet candidates that did not pass our validation tests",
+   "called": "(?i)candidate|valid|categor|pass",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "2cc220e27588c330"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "2cc220e27588c330"
+    }
+   ]
+  },
+  {
+   "id": "christiansen2022.t1",
+   "doi": "10.3847/1538-3881/ac5c4c",
+   "at": [
+    "T1",
+    "T2"
+   ],
+   "says": "parameters of the stars (1) and of the validation (2)",
+   "quote": "Stellar parameters of the candidate systems as derived in Paper I ... Validation parameters of the candidate systems",
+   "called": "(?i)candidate|valid|stellar|system|table",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "7f5c96010278d608"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "7f5c96010278d608"
+    }
+   ]
+  },
+  {
+   "id": "ziegler2021.t3",
+   "doi": "10.3847/1538-3881/ac17f6",
+   "at": [
+    "T3"
+   ],
+   "says": "TIC stars matched to the binaries SOAR resolved, in the journal version. On arXiv it is Table 2",
+   "quote": "TIC Matches to Resolved Binaries Detected by SOAR",
+   "called": "(?i)binar|companion|SOAR|TIC|resolved",
+   "placed_by": "caption in the journal version",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "73973c2bf3c4928b"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "73973c2bf3c4928b"
+    }
+   ]
+  },
+  {
+   "id": "ziegler2021.t2",
+   "doi": "10.3847/1538-3881/ac17f6",
+   "at": [
+    "T2"
+   ],
+   "says": "the eclipsing binaries among the targets, in the journal version. What arXiv prints as Table 2, the TIC matches, is Table 3 in the journal",
+   "quote": "TIC Matches to Resolved Binaries Detected by SOAR",
+   "called": "(?i)not used",
+   "never": [
+    {
+     "if": "(?i)(?<!eclipsing )binar|companion|SOAR|TIC|resolved|S/N",
+     "why": "the TIC matches of the resolved binaries are Table 3 in the journal, Table 2 only on arXiv"
+    }
+   ],
+   "placed_by": "caption in the journal version",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "c9a2cbfd1e4901d6"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "c9a2cbfd1e4901d6"
+    }
+   ]
+  },
+  {
+   "id": "collier2026.s5",
+   "doi": "10.48550/arXiv.2608.21560",
+   "at": [
+    "S5"
+   ],
+   "says": "the results",
+   "quote": "Results",
+   "called": "(?i)validat|TOI|withheld",
+   "open": true,
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "9440068d61757fe7"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "9440068d61757fe7"
+    }
+   ]
+  },
+  {
+   "id": "wood2021.all",
+   "doi": "10.3847/1538-3881/ac0ae9",
+   "at": [
+    "*"
+   ],
+   "says": "MOLUSC, limits on unseen companions from several kinds of data. Its RUWE model is a Gaussian process in separation and contrast",
+   "quote": "fit using a Gaussian process kernel",
+   "called": ".",
+   "never": [
+    {
+     "if": "(?i)quadratic|curvature|/P\\)\\^2",
+     "why": "the scaling with (T/P)^2 is this project's own (ADV-013), Wood et al. use a Gaussian process",
+     "note": true
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "60f03ec9048ba688"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "60f03ec9048ba688"
+    }
+   ]
+  },
+  {
+   "id": "kipping2013b.beta",
+   "doi": "10.1093/mnrasl/slt075",
+   "at": [
+    "*"
+   ],
+   "says": "the Beta distribution of eccentricities: a = 0.867 and b = 3.03 for all planets, 0.697 and 3.27 for short periods, 1.12 and 3.09 for long ones",
+   "quote": "Beta[$a$,$b$] & $+374.705\\pm0.046$ & $0.867_{-0.044}^{+0.044}$ & $3.03_{-0.16}^{+0.17}$ ... $1.12_{-0.10}^{+0.11}$ & $3.09_{-0.29}^{+0.32}$ & $0.697_{-0.481}^{+0.066}$ & $3.27_{-0.32}^{+0.35}$",
+   "called": ".",
+   "values": [
+    {
+     "read": "(?i)Beta\\}?\\$?\\s*\\$?(?:\\\\?[,;! ])*\\(\\$?\\s*([0-9]\\.[0-9]+)\\$?\\s*,(?:\\\\[,;! ])?\\s*\\$?([0-9]\\.[0-9]+)",
+     "allow": [
+      [
+       "0.867",
+       "3.03"
+      ],
+      [
+       "0.697",
+       "3.27"
+      ],
+      [
+       "1.12",
+       "3.09"
+      ]
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "d9b2abb717eec4fa"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "d9b2abb717eec4fa"
+    }
+   ]
+  },
+  {
+   "id": "vaneylen2019.widths",
+   "doi": "10.3847/1538-3881/aaf22f",
+   "at": [
+    "*"
+   ],
+   "says": "Table 3, eccentricities of single / multi-planet systems: Rayleigh 0.24 / 0.061, half-Gaussian 0.32 / 0.083. In the mixture model half-Gaussian 0.049 and Rayleigh 0.26",
+   "quote": "Rayleigh & $\\{ \\sigma_\\mathrm{single}, \\sigma_\\mathrm{multi} \\}$ & $\\{0.24^{+0.04}_{-0.04}, 0.061^{+0.010}_{-0.012} \\}$ ... Half-Gaussian & $\\{ \\sigma_\\mathrm{single}, \\sigma_\\mathrm{multi} \\}$ & $\\{0.32^{+0.06}_{-0.06}, 0.083^{+0.015}_{-0.020} \\}$ ... \\{0.049^{+0.017}_{-0.024}, 0.26^{+0.04}_{-0.06}",
+   "called": ".",
+   "never": [
+    {
+     "if": "(?i)multi[^;,)]{0,45}[=(]\\s*\\$?0\\.(?:32|24)(?!\\d)",
+     "why": "0.32 and 0.24 are for single planets"
+    },
+    {
+     "if": "(?i)single[^;,)]{0,45}[=(]\\s*\\$?0\\.(?:083|061)",
+     "why": "0.083 and 0.061 are for systems with several planets"
+    },
+    {
+     "if": "(?i)(?:rayleigh|sigma_R)(?:(?!rayleigh|gauss|normal)[^;,)]){0,30}[=(]\\s*\\$?0\\.049",
+     "why": "Rayleigh 0.049 is from Van Eylen & Albrecht 2015, here it is 0.061 for several planets"
+    },
+    {
+     "if": "(?i)rayleigh(?:(?!rayleigh|gauss|normal)[^;,)]){0,30}[=(]\\s*\\$?0\\.(?:32|083)(?!\\d)",
+     "why": "0.32 and 0.083 are half-Gaussian widths"
+    },
+    {
+     "if": "(?i)half-?(?:gaussian|normal)(?:(?!rayleigh|gauss|normal)[^;,)]){0,30}[=(]\\s*\\$?0\\.(?:24|061|26)(?!\\d)",
+     "why": "0.24, 0.061 and 0.26 are Rayleigh widths"
+    }
+   ],
+   "values": [
+    {
+     "read": "(?i)(?:\\\\sigma(?:_\\{?\\\\?[a-zA-Z]*\\{?[a-zA-Z]*\\}?\\}?)?\\s*(?:=|\\\\simeq|\\\\approx)\\s*|(?:Rayleigh|Half-?(?:Normal|Gaussian)|\\\\mathrm\\{(?:HalfNormal|Rayleigh)\\})\\}?\\$?\\s*\\(\\$?)([0-9]\\.[0-9]{2,3}(?![0-9]))",
+     "allow": [
+      [
+       "0.24"
+      ],
+      [
+       "0.061"
+      ],
+      [
+       "0.32"
+      ],
+      [
+       "0.083"
+      ],
+      [
+       "0.26"
+      ],
+      [
+       "0.049"
+      ]
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "1f6038076e17c937"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "1f6038076e17c937"
+    }
+   ]
+  },
+  {
+   "id": "vaneylen2015.width",
+   "doi": "10.1088/0004-637X/808/2/126",
+   "at": [
+    "*"
+   ],
+   "says": "Rayleigh eccentricities in multi-planet systems, 0.049",
+   "quote": "Rayleigh distribution with $\\sigma = 0.049 \\pm 0.013$",
+   "called": ".",
+   "never": [
+    {
+     "if": "(?i)half-?gaussian[^;,)]{0,40}0\\.049",
+     "why": "0.049 is a Rayleigh width"
+    }
+   ],
+   "values": [
+    {
+     "read": "(?i)(?:\\\\sigma(?:_\\{?\\\\?[a-zA-Z]*\\{?[a-zA-Z]*\\}?\\}?)?\\s*(?:=|\\\\simeq|\\\\approx)\\s*|(?:Rayleigh|Half-?(?:Normal|Gaussian)|\\\\mathrm\\{(?:HalfNormal|Rayleigh)\\})\\}?\\$?\\s*\\(\\$?)([0-9]\\.[0-9]{2,3}(?![0-9]))",
+     "allow": [
+      [
+       "0.049"
+      ]
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "186facb8d64a2cef"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "186facb8d64a2cef"
+    }
+   ]
+  },
+  {
+   "id": "sagear2023.widths",
+   "doi": "10.1073/pnas.2217398120",
+   "at": [
+    "*"
+   ],
+   "says": "eccentricities around M dwarfs: Rayleigh 0.19 and half-Gaussian 0.25 for single, 0.03 and 0.04 for multi-planet systems. All planets together are a mixture of Rayleigh 0.21 and 0.04",
+   "quote": "Rayleigh & $(\\sigma_{s}, \\sigma_{m})$ & ${0.19}^{+0.04}_{-0.03}$, ${0.03}^{+0.02}_{-0.01}$ ... Half-Gaussian & $(\\sigma_{s}, \\sigma_{m})$ & ${0.25} ^{+0.06}_{-0.05}$, ${0.04}^{+0.03}_{-0.02}$ ... one peaking at $\\sigma_2 = {0.21} ^{+0.28}_{-0.01}$, and the other at $\\sigma = {0.04}^{+0.02}_{-0.02}$",
+   "called": ".",
+   "never": [
+    {
+     "if": "(?i)half-?(?:gaussian|normal)(?:(?!rayleigh|gauss|normal)[^;,)]){0,40}[=(]\\s*\\$?0\\.21(?!\\d)|(?i:half-?normal)\\}\\$\\s*\\$\\\\sigma_e = 0\\.21",
+     "why": "0.21 is the wider Rayleigh of the mixture for all planets, the half-Gaussian of single planets is 0.25"
+    },
+    {
+     "if": "(?i)rayleigh(?:(?!rayleigh|gauss|normal)[^;,)]){0,40}[=(]\\s*\\$?0\\.25(?!\\d)",
+     "why": "0.25 is the half-Gaussian"
+    },
+    {
+     "if": "(?i)half-?gaussian(?:(?!rayleigh|gauss|normal)[^;,)]){0,40}[=(]\\s*\\$?0\\.19(?!\\d)",
+     "why": "0.19 is the Rayleigh"
+    }
+   ],
+   "values": [
+    {
+     "read": "(?i)(?:\\\\sigma(?:_\\{?\\\\?[a-zA-Z]*\\{?[a-zA-Z]*\\}?\\}?)?\\s*(?:=|\\\\simeq|\\\\approx)\\s*|(?:Rayleigh|Half-?(?:Normal|Gaussian)|\\\\mathrm\\{(?:HalfNormal|Rayleigh)\\})\\}?\\$?\\s*\\(\\$?)([0-9]\\.[0-9]{2,3}(?![0-9]))",
+     "allow": [
+      [
+       "0.19"
+      ],
+      [
+       "0.25"
+      ],
+      [
+       "0.03"
+      ],
+      [
+       "0.04"
+      ],
+      [
+       "0.21"
+      ]
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "72da2642ed17adc5"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "72da2642ed17adc5"
+    }
+   ]
+  },
+  {
+   "id": "giacalone2021.thresholds",
+   "doi": "10.3847/1538-3881/abc6af",
+   "at": [
+    "*"
+   ],
+   "says": "a planet is validated with FPP below 0.015 and NFPP below 10^-3, likely with FPP below 0.5",
+   "quote": "validated planets (FPP<0.015 and NFPP<10−3), likely planets (FPP<0.5 and NFPP<10−3)",
+   "called": ".",
+   "values": [
+    {
+     "read": "(?<!N)FPP\\}?\\s*(?:<|\\\\le)\\s*([0-9]\\.[0-9]+)(?=[^0-9])",
+     "allow": [
+      [
+       "0.015"
+      ],
+      [
+       "0.5"
+      ]
+     ],
+     "else": "LOOK",
+     "reach": 75
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "58e3a174a6029bd4"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "58e3a174a6029bd4"
+    }
+   ]
+  },
+  {
+   "id": "otegi2020.density",
+   "doi": "10.1051/0004-6361/201936482",
+   "at": [
+    "*"
+   ],
+   "says": "rocky and volatile planets are divided at 3.3 g/cm3",
+   "quote": "\\rho > 3.3~g \\, cm^{-3} \\\\ (0.70 \\pm 0.11) \\ M^{(0.63 \\pm 0.04)}& , \\ if \\ \\rho < 3.3~g \\, cm^{-3}",
+   "called": ".",
+   "values": [
+    {
+     "read": "\\\\rho(?:_p)?\\s*[<>]\\s*([0-9.]*[0-9])",
+     "allow": [
+      [
+       "3.3"
+      ]
+     ]
+    }
+   ],
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "ad91606d3d972c8d"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "ad91606d3d972c8d"
+    }
+   ]
+  },
+  {
+   "id": "goldreich1966.eq20",
+   "doi": "10.1016/0019-1035(66)90051-0",
+   "at": [
+    "E20"
+   ],
+   "says": "orbital change by tides raised in the star, with a constant quality factor. Patra et al. (2017) get their Eq. (14) for dP/dt from it with Kepler's third law",
+   "through": "10.3847/1538-3881/aa6d75",
+   "quote": "which we obtained by applying Kepler's third law to Eqn.~(20) of \\citet{GoldreichSoter1966}",
+   "called": "(?i)decay|\\\\dot|tid|Q",
+   "placed_by": "named by Patra et al. (2017). The paper itself has no open copy",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "b429ff593b0fa863"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "b429ff593b0fa863"
+    }
+   ]
+  },
+  {
+   "id": "goldreich1966.eq25",
+   "doi": "10.1016/0019-1035(66)90051-0",
+   "at": [
+    "E25"
+   ],
+   "says": "circularization of an orbit by tides raised in the planet. Patra et al. (2017) rewrite it as their Eq. (17)",
+   "through": "10.3847/1538-3881/aa6d75",
+   "quote": "Eqn.~(25) of \\citet{GoldreichSoter1966}, relevant to this case, can be rewritten",
+   "called": "(?i)circulari|eccentric|tau_?\\{?\\\\?(?:mathrm\\{)?(?:e|circ)",
+   "placed_by": "named by Patra et al. (2017). The paper itself has no open copy",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "535f70b033aeaba6"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "535f70b033aeaba6"
+    }
+   ]
+  },
+  {
+   "id": "goldreich1966.method",
+   "doi": "10.1016/0019-1035(66)90051-0",
+   "at": [
+    "*"
+   ],
+   "says": "the origin of the tidal evolution with a constant quality factor, for orbital decay and for circularization, as Patra et al. (2017) use it",
+   "through": "10.3847/1538-3881/aa6d75",
+   "quote": "which we obtained by applying Kepler's third law to Eqn.~(20) of \\citet{GoldreichSoter1966} ... Eqn.~(25) of \\citet{GoldreichSoter1966}, relevant to this case",
+   "called": ".",
+   "method": "(?i)tid(?:al|e)|decay|circulari",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "322f990c1fc5e521"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "322f990c1fc5e521"
+    }
+   ]
+  },
+  {
+   "id": "gelman1992.method",
+   "doi": "10.1214/ss/1177011136",
+   "at": [
+    "*"
+   ],
+   "says": "a convergence diagnostic from several independent sequences: how much sharper an estimate might become if the simulation went on",
+   "quote": "Our recommended strategy is to use several independent sequences ... an estimate of how much sharper the distributional estimate might become if the simulations were continued indefinitely",
+   "called": ".",
+   "method": "(?i)rhat|hat\\{?\\\\?(?:mathrm\\{)?R|converge|Gelman--Rubin",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "24ec9045d4301cf5"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "24ec9045d4301cf5"
+    }
+   ]
+  },
+  {
+   "id": "read2002.method",
+   "doi": "10.1088/0954-3899/28/10/313",
+   "at": [
+    "*"
+   ],
+   "says": "the CLs technique for setting limits, appropriate for exclusion intervals",
+   "quote": "technique for setting limits is appropriate for determining exclusion intervals",
+   "called": ".",
+   "method": "(?i)CL\\}?_\\{?s|CLs|CL_s",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "db8f81b797784e87"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "db8f81b797784e87"
+    }
+   ]
+  },
+  {
+   "id": "gladman1993.hill",
+   "doi": "10.1006/icar.1993.1169",
+   "at": [
+    "*"
+   ],
+   "says": "two planets on circular orbits are Hill stable if their fractional separation is more than 2.4 (mu1 + mu2)^(1/3), which is 2 sqrt(3) = 3.46 mutual Hill radii",
+   "quote": "for initially circular planetary orbits the system will be Hill stable (that is, stable against close approaches for all time) if the fractional orbital separation Δ > 2.4(μ1 + μ2)1/3",
+   "called": ".",
+   "method": "(?i)Hill|Delta_\\{?\\\\?(?:mathrm\\{)?H",
+   "values": [
+    {
+     "read": "2\\s*\\\\sqrt\\{?([0-9])\\}?",
+     "allow": [
+      [
+       "3"
+      ]
+     ],
+     "reach": 110
+    }
+   ],
+   "also": {
+    "3": "2.4 = 2 sqrt(3) / 3^(1/3)"
+   },
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "733367ad2479062c"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "733367ad2479062c"
+    }
+   ]
+  },
+  {
+   "id": "wilks1938.method",
+   "doi": "10.1214/aoms/1177732360",
+   "at": [
+    "*"
+   ],
+   "says": "the theorem that the likelihood ratio statistic of nested models follows a chi-squared distribution, as Algeri et al. (2020) state it",
+   "through": "10.1038/s42254-020-0169-5",
+   "quote": "Theorem (Wilks, 1938). Under suitable regularity conditions",
+   "called": ".",
+   "method": "(?i)likelihood|LRT|chi\\^?2|Lambda",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "0badded46de14e70"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "0badded46de14e70"
+    }
+   ]
+  },
+  {
+   "id": "scargle1982.method",
+   "doi": "10.1086/160554",
+   "at": [
+    "*"
+   ],
+   "says": "the periodogram for unevenly spaced data and the significance of its peaks",
+   "quote": "A modification of the classical definition of the periodogram is necessary in order to retain the simple statistical behavior of the evenly spaced case",
+   "called": ".",
+   "method": "(?i)periodogram|Lomb|GLS|FAP",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "f168958644286375"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "f168958644286375"
+    }
+   ]
+  },
+  {
+   "id": "morris1985.method",
+   "doi": "10.1086/163359",
+   "at": [
+    "*"
+   ],
+   "says": "ellipsoidal variable stars, and a method of analysing their light curves",
+   "quote": "provides a method of analyzing the light curves and spectroscopic information to determine the physical parameters of such systems",
+   "called": ".",
+   "method": "(?i)ellip",
+   "read": [
+    {
+     "who": "first reader",
+     "day": "2026-12-22",
+     "seal": "5950fae3aaee56c0"
+    },
+    {
+     "who": "second reader",
+     "day": "2026-12-22",
+     "seal": "5950fae3aaee56c0"
+    }
+   ]
+  }
+ ]
+}

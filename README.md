@@ -121,7 +121,7 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-006](batches/batch-006/README.md) | 2026-12-30 | 81 | not yet |
+| [batch-006](batches/batch-006/README.md) | 2026-12-30 | 81 | [10.5281/zenodo.25777712](https://doi.org/10.5281/zenodo.25777712) |
 | [batch-005](batches/batch-005/README.md) | 2026-12-30 | 29 | [10.5281/zenodo.25776163](https://doi.org/10.5281/zenodo.25776163) |
 | [batch-004](batches/batch-004/README.md) | 2026-12-30 | 49 | [10.5281/zenodo.25774574](https://doi.org/10.5281/zenodo.25774574) |
 | [batch-003](batches/batch-003/README.md) | 2026-12-29 | 16 | [10.5281/zenodo.25771232](https://doi.org/10.5281/zenodo.25771232) |
@@ -130,12 +130,12 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 ## What happened
 
+- 2026-12-30, batch-006: published, doi 10.5281/zenodo.25777712
 - 2026-12-30, TOI-5582_TIC-392064198, TOI-5504_TIC-95079513, TOI-4318_TIC-311130133: replaced, why says that one test, which is shown and does not decide, is not met
 - 2026-12-30, batch-005: published, doi 10.5281/zenodo.25776163
 - 2026-12-30, TOI-7753_TIC-38579332: replaced, why added earlier doubt notes and measurements for TOI-7753.01, TOI-7753.02
 - 2026-12-30, TOI-7739_TIC-47055436: replaced, why added earlier doubt notes and measurements for TOI-7739.01
 - 2026-12-30, TOI-7710_TIC-261746870: replaced, why added earlier doubt notes and measurements for TOI-7710.01
-- 2026-12-30, TOI-7698_TIC-241577487: replaced, why added earlier doubt notes and measurements for TOI-7698.01, TOI-7698.02, TOI-7698.03
 
 ## How to read it
 
@@ -147,9 +147,9 @@ For programs, [planets.csv](planets.csv) lists all planets, and `stars/STAR/STAR
 
 ## How to check
 
-Run [again.py](programs/cdd655b225ab/src/astronomy/again.py) (`python3 programs/cdd655b225ab/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
-Run [findings.py](programs/cdd655b225ab/src/astronomy/findings.py) (`python3 programs/cdd655b225ab/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
-Run [twice](programs/cdd655b225ab/tools/twice) (`python3 programs/cdd655b225ab/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/cdd655b225ab/README.md) lists dependencies).
+Run [again.py](programs/a1a6b6ba93c0/src/astronomy/again.py) (`python3 programs/a1a6b6ba93c0/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
+Run [findings.py](programs/a1a6b6ba93c0/src/astronomy/findings.py) (`python3 programs/a1a6b6ba93c0/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
+Run [twice](programs/a1a6b6ba93c0/tools/twice) (`python3 programs/a1a6b6ba93c0/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/a1a6b6ba93c0/README.md) lists dependencies).
 
 ## How the programs were tested
 
@@ -160,14 +160,14 @@ Measured calibrations and blind tests with planted planets are in [laws/](laws/R
 Anton Wilhelm Doos, “Statistically validated exoplanets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/validated-exoplanets. Each batch has its own Zenodo DOI in the table above.
 The transit signals were found by the TESS, Kepler and K2 projects and by the discoverers named in each star folder; please cite them as well.
 Gaia data come from the European Space Agency (ESA) Gaia Data Processing and Analysis Consortium (DPAC).
-Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/cdd655b225ab/LICENSE) and [NOTICE.md](programs/cdd655b225ab/NOTICE.md)).
+Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/a1a6b6ba93c0/LICENSE) and [NOTICE.md](programs/a1a6b6ba93c0/NOTICE.md)).
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [basis.json](programs/cdd655b225ab/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [basis.json](programs/a1a6b6ba93c0/src/astronomy/basis.json).
 
 Written in the format that Askully suggests (askully.org).
 
-Version 6.0.0, updated 2026-12-30: froze batch-006 (81 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 6.0.0, updated 2026-12-30: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).

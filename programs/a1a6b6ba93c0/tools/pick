@@ -1,0 +1,3 @@
+#!/bin/bash
+# Which candidates are worth a record? The strongest open ones, from the lists kept here
+exec python3 -IBS "$(dirname -- "$(realpath -- "$0")")/../src/astronomy/pick.py" "$@"
