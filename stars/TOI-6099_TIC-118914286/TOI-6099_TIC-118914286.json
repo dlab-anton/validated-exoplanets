@@ -1,0 +1,291 @@
+{
+ "what_this_is": "The outcome for this star in one file. README.md says the same in words.",
+ "format": "3",
+ "title": "TOI-6099.01: a statistically validated planet, 1.8 Earth radii, 5.2888 days (TIC 118914286)",
+ "repository": "https://github.com/dlab-anton/validated-exoplanets",
+ "peer_reviewed": false,
+ "star": {
+  "name": "TOI-6099",
+  "tic": "118914286",
+  "kic": null,
+  "epic": null,
+  "gaia_dr4": "5656170628287068160",
+  "ra_deg": 135.336268650077,
+  "dec_deg": -20.973248012307,
+  "epoch_of_place": 2000,
+  "values": {
+   "star_distance": {
+    "value": 52.7703,
+    "err_plus": 0.0322664,
+    "err_minus": 0.0326361,
+    "unit": "pc",
+    "in": "record/star.json"
+   },
+   "star_temperature": {
+    "value": 4771.48,
+    "err_plus": 127.263,
+    "err_minus": 121.637,
+    "unit": "K",
+    "in": "record/star.json"
+   },
+   "star_radius": {
+    "value": 0.711853,
+    "err_plus": 0.0366453,
+    "err_minus": 0.0333311,
+    "unit": "solar radii",
+    "in": "record/star.json"
+   },
+   "star_mass": {
+    "value": 0.755797,
+    "err_plus": 0.070313,
+    "err_minus": 0.0643369,
+    "unit": "solar masses",
+    "in": "record/star.json"
+   },
+   "star_luminosity": {
+    "value": 0.237433,
+    "err_plus": 0.0204301,
+    "err_minus": 0.0191518,
+    "unit": "solar luminosities",
+    "in": "record/star.json"
+   },
+   "star_density": {
+    "value": 2.9519,
+    "err_plus": 0.597119,
+    "err_minus": 0.514851,
+    "unit": "g/cm3",
+    "in": "record/star.json"
+   }
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TOI-6099.01",
+   "verdict": "VALIDATED",
+   "values": {
+    "period": {
+     "value": 5.288752504,
+     "err_plus": 5.578616512e-06,
+     "err_minus": 6.182336378e-06,
+     "unit": "d",
+     "in": "record/planet_01.json"
+    },
+    "epoch": {
+     "value": 2458518.4629295,
+     "err_plus": 0.002385492902,
+     "err_minus": 0.002231907099,
+     "unit": "BJD_TDB",
+     "in": "record/planet_01.json"
+    },
+    "planet_radius": {
+     "value": 1.763949194,
+     "err_plus": 0.115004551,
+     "err_minus": 0.09072522881,
+     "unit": "R_earth",
+     "in": "record/planet_01.json"
+    },
+    "radius_ratio": {
+     "value": 0.02299985747,
+     "err_plus": 0.0006244263749,
+     "err_minus": 0.0006437527282,
+     "unit": "",
+     "in": "record/planet_01.json"
+    },
+    "depth": {
+     "value": 624.2097993,
+     "err_plus": 25.74219251,
+     "err_minus": 25.46619489,
+     "unit": "ppm",
+     "in": "record/planet_01.json"
+    },
+    "duration": {
+     "value": 2.349896487,
+     "err_plus": 0.06030444333,
+     "err_minus": 0.04635936416,
+     "unit": "h",
+     "in": "record/planet_01.json"
+    },
+    "orbit_over_star": {
+     "value": 16.58933257,
+     "err_plus": 0.7519063806,
+     "err_minus": 0.9022507069,
+     "unit": "",
+     "in": "record/planet_01.json"
+    },
+    "impact_parameter": {
+     "value": 0.330630716,
+     "err_plus": 0.1305210925,
+     "err_minus": 0.1870588978,
+     "unit": "",
+     "in": "record/planet_01.json"
+    },
+    "temperature": {
+     "value": 833.6585494,
+     "err_plus": 20.47496913,
+     "err_minus": 20.28706222,
+     "unit": "K",
+     "in": "record/planet_01.json"
+    },
+    "insolation": {
+     "value": 80.48488953,
+     "err_plus": 8.2030529,
+     "err_minus": 7.553028573,
+     "unit": "S_earth",
+     "in": "record/planet_01.json"
+    },
+    "transits_used": {
+     "value": 27.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "",
+     "in": "record/planet_01.json"
+    },
+    "fpp": {
+     "value": 0.00454519,
+     "err_plus": 0.000255779,
+     "err_minus": 0.000261298,
+     "unit": null,
+     "in": "record/fpp_01.json"
+    },
+    "fpp_upper_95": {
+     "value": 0.00480096,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": null,
+     "in": "record/fpp_01.json"
+    },
+    "nfpp": {
+     "value": 0.0,
+     "err_plus": 0.0,
+     "err_minus": 0.0,
+     "unit": null,
+     "in": "record/fpp_01.json"
+    }
+   },
+   "rules": {
+    "at least three transits were seen, or two that are alike": "HOLDS",
+    "the signal is at least 7 times the noise": "HOLDS",
+    "there is a dip wherever one should be": "HOLDS",
+    "our answer explains all the light": "HOLDS",
+    "odd and even transits are equally deep": "HOLDS",
+    "the times of odd and even transits fit one period": "HOLDS",
+    "no second eclipse": "HOLDS",
+    "no neighbour can be the source": "HOLDS",
+    "the lost light comes from the star": "HOLDS",
+    "the length of the transit fits this star": "HOLDS",
+    "the chance of another cause is below 0.015": "HOLDS",
+    "no other period: settled, and the chance is below 0.01": "HOLDS",
+    "that is sure, also at the upper end of its range": "HOLDS",
+    "the part of known neighbours is below 0.001": "HOLDS",
+    "the data are fast enough for the method": "HOLDS",
+    "it is smaller than 8 Earth radii": "HOLDS",
+    "the star shows no sign of a companion": "HOLDS",
+    "a sharp image shows no companion": "HOLDS",
+    "no observation contradicts it": "HOLDS",
+    "nobody has shown that it is a false alarm": "HOLDS",
+    "others' refereed odds agree, or the difference is explained": "HOLDS",
+    "the search for earlier work was complete": "HOLDS",
+    "every archive that was asked about the star has answered": "HOLDS"
+   },
+   "switched_off": [
+    {
+     "off": "what others wrote",
+     "kind": "evidence",
+     "fpp": 0.00454519,
+     "verdict": "VALIDATED",
+     "changes": false
+    }
+   ],
+   "reasons": [],
+   "odds": {
+    "what_this_is": "What the rules hold against the limits. fpp: with the other sound signals of the star counted in favour, where there are any; alone: without them. nfpp: as TRICERATOPS prints it, for which the limit was made; nfpp_with_all_light: with the term for the light of each neighbour given back.",
+    "fpp": 0.00454519,
+    "fpp_upper": 0.00480096,
+    "alone": 0.00454519,
+    "factor": null,
+    "nfpp": 0.0,
+    "nfpp_with_all_light": 0.0
+   },
+   "names": [
+    "TOI-6099.01",
+    "TIC 118914286.01"
+   ],
+   "listed_first": {
+    "who": "TESS project (qlp-s62-ffi)",
+    "when": "2023-03-23",
+    "as": "TOI 6099.01"
+   },
+   "period_by": "settled from the light by two programs that were not told the listed one",
+   "exam": {
+    "name": "exam 3 (TESS)",
+    "date": "29 December 2026",
+    "stars": 2197,
+    "stars_released": 941,
+    "stars_wrong": 0,
+    "most_wrong": 0.0039
+   },
+   "public_triceratops": {
+    "what_this_is": "The odds of public TRICERATOPS alone and with Gaia published limits (without orbits.py), for the same light curve and star. Without images.",
+    "program": "TRICERATOPS 1.1.0",
+    "trials": 10,
+    "draws": 1000000,
+    "seeds": [
+     1,
+     10
+    ],
+    "fpp": 0.0402846,
+    "nfpp": 0.000727039,
+    "with_gaia_limits": 0.00633492,
+    "nfpp_with_gaia_limits": 0.0,
+    "without_excluded_neighbours": {
+     "fpp": 0.0395862,
+     "nfpp": 0.0,
+     "excluded": 73
+    },
+    "seconds": 115.5
+   },
+   "three_odds": {
+    "public": 0.0402846,
+    "gaia": 0.00633492,
+    "full": 0.00454519,
+    "factor": null,
+    "with_factor": null,
+    "orbits_only": false,
+    "missing": []
+   },
+   "exominer_low": [],
+   "earlier_work_searched": "2026-12-29"
+  }
+ ],
+ "earlier_work": "searched, nothing that settles it",
+ "not_answered": [
+  "SIMBAD",
+  "DataCite",
+  "Semantic Scholar",
+  "DACE",
+  "Gemini"
+ ],
+ "not_answered_on": "2026-12-29",
+ "statement": "I did not measure a mass. Statistical validation is not dynamical confirmation.",
+ "names": [
+  "TOI-6099",
+  "TIC 118914286",
+  "Gaia DR3 5656170628287068160",
+  "Gaia DR4 5656170628287068160",
+  "2MASS J09012070-2058236",
+  "WISE J090120.65-205824.0",
+  "TYC 6026-01649-1",
+  "TYC 6026-1649-1",
+  "APASS 10933625",
+  "Gaia DR2 5656170628287068160",
+  "UCAC4 346-054999"
+ ],
+ "programs": {
+  "made_by": [
+   "921c78a036a4"
+  ],
+  "folder": "cdd655b225ab"
+ },
+ "changes": []
+}

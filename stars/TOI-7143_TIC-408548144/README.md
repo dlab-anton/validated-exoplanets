@@ -1,0 +1,61 @@
+# TOI-7143.01: a statistically validated planet, 2.5 Earth radii, 1.1377 days (TIC 408548144)
+
+TOI-7143.01 is a statistically validated planet around TOI-7143 (TIC 408548144), 177 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
+
+| Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
+|---|---|---|---|---|---|---|
+| TOI-7143.01 | 1.13770 | 2.50 | 8.4 % | 2.8 % | 1.3 % | validated |
+
+![Folded light and single transits of TOI-7143.01, period 1.13770 days](TOI-7143.01_transit.svg)
+
+## Who found it
+
+- TOI-7143.01 was first listed by TESS project on 2024-10-24.
+
+A search of 49 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
+
+## Why it passes as a planet
+
+- Public TESS light curves show 251 repeating dips of TOI-7143.01 every 1.13770 days.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
+- Telescope pixel images show that the dip comes from this star, not from a nearby star.
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+
+## What is not established
+
+- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- This work has not been reviewed by referees for a journal.
+- I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
+- An unseen companion star could still change the planet radius or refute the validation.
+- With public TRICERATOPS alone it would not pass (8.4 % and 0.82 % for a neighbouring star); pixel images and Gaia's limits on unseen companions bring it down.
+- TOI-7143.01 passes below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
+
+## What others doubted, and what I found
+
+- TOI-7143.01, [Machine-learned rankings of open TESS candidates](https://zenodo.org/records/25532749): the score for a planet is low or unsure.
+- TOI-7143.01, [The TESS-Gaia hybrid catalogue](https://zenodo.org/records/25446286): the dip is too weak in the slow images to say which star it comes from.
+- TOI-7143.01, [The TESS-Gaia hybrid catalogue](https://zenodo.org/records/25446286): the signal is weak in their measurement.
+- TOI-7143.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
+- What I measure for TOI-7143.01: false-positive probability 1.3 percent, nearby false-positive probability 0 percent, on-target probability 0.9970, signal-to-noise 13.9 sigma (`fpp_01.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
+
+## Use of AI
+
+Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json).
+
+## Check it
+
+- Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-7143_TIC-408548144.json](TOI-7143_TIC-408548144.json).
+- Public light-curve file list: [TOI-7143_TIC-408548144_light-curve-files.csv](TOI-7143_TIC-408548144_light-curve-files.csv).
+- Folded light and transit tables: [TOI-7143.01_folded-light.csv](TOI-7143.01_folded-light.csv), [TOI-7143.01_transits.csv](TOI-7143.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/cdd655b225ab/src/astronomy/again.py) (`python3 ../../programs/cdd655b225ab/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/cdd655b225ab/src/astronomy/twice.py --odds .` (or [twice](../../programs/cdd655b225ab/tools/twice)).
+- Star identifiers: TOI-7143, TIC 408548144, Gaia DR3 and DR4 1150488736347710080, 2MASS J06093170+8549157, WISE J060931.65+854914.8.
+- Alternate spellings: TOI7143, TIC-408548144, TIC408548144.
+
+Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../../programs/`). Public data from TESS and Gaia (European Space Agency Gaia Data Processing and Analysis Consortium); candidate lists from ExoFOP and NASA.
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
