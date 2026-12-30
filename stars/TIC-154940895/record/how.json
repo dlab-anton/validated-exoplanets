@@ -1,13 +1,13 @@
 {
  "what_this_is": "What this folder says that does not follow from the other files: which programs, who listed the signal first, which exam covers it.",
  "format": "3",
- "title": "TIC 154940895.91: a statistically validated planet, 1.2 Earth radii, 4.8992 days",
+ "title": "TIC 154940895: 2 statistically validated planets, .01 (13.4756 days), .91 (4.8992 days)",
  "repository": "https://github.com/dlab-anton/validated-exoplanets",
  "programs": {
   "made_by": [
    "921c78a036a4"
   ],
-  "folder": "cdd655b225ab"
+  "folder": "33e14eeeccda"
  },
  "author": "Anton Wilhelm Doos",
  "licence": "CC-BY-4.0",
@@ -77,11 +77,27 @@
   "Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them."
  ],
  "signals": {
+  "01": {
+   "listed_first": {
+    "who": "TESS project (spoc-s14-s86-b0A)",
+    "when": "2021-11-01",
+    "as": "TOI 4572.01"
+   },
+   "exam": {
+    "name": "exam 2",
+    "date": "28 December 2026",
+    "stars": 1478,
+    "stars_released": 812,
+    "stars_wrong": 1,
+    "most_wrong": 0.0068
+   },
+   "period_by": "settled from the light by two programs that were not told the listed one"
+  },
   "91": {
    "listed_first": {
     "who": "Tschudi in arXiv:2607.23781, as a planet candidate named TOI-4572.03",
     "when": "2026-07-26",
-    "as": "TIC 154940895.91"
+    "as": "TOI-4572.91"
    },
    "exam": {
     "name": "exam 2",
@@ -94,9 +110,10 @@
    "period_by": "settled from the light by two programs that were not told the listed one"
   }
  },
- "gaia_dr4_epoch_sha256": "5af4edf5c931bf93e6dd1ef1b775732553ed6aa85f1ebb5c01e77bc506500815",
+ "gaia_dr4_epoch_sha256": "ec31a96bf2a8f566b86e170b2416beeafbfc2ee7aa428aa1a27eee22d13e49a3",
  "updated": "2026-12-30",
- "version": 1,
+ "version": 2,
+ "what_changed": "added signal 01",
  "ai": {
   "systems": "Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text.",
   "decided": "Fixed programs with published rules decided every result; no AI model decides on a planet.",

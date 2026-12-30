@@ -1,13 +1,13 @@
 {
  "what_this_is": "What this folder says that does not follow from the other files: which programs, who listed the signal first, which exam covers it.",
  "format": "3",
- "title": "TOI-6257.02: a statistically validated planet, 2.2 Earth radii, 3.0465 days (TIC 237204346)",
+ "title": "TOI-6257: 2 statistically validated planets, .01 (6.5452 days), .02 (3.0465 days) (TIC 237204346)",
  "repository": "https://github.com/dlab-anton/validated-exoplanets",
  "programs": {
   "made_by": [
    "921c78a036a4"
   ],
-  "folder": "290daa199ebe"
+  "folder": "33e14eeeccda"
  },
  "author": "Anton Wilhelm Doos",
  "licence": "CC-BY-4.0",
@@ -78,6 +78,22 @@
   "Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them."
  ],
  "signals": {
+  "01": {
+   "listed_first": {
+    "who": "ExoFOP user spencer (community candidate)",
+    "when": "2022-01-29",
+    "as": "TIC 237204346.02"
+   },
+   "exam": {
+    "name": "exam 3 (TESS)",
+    "date": "29 December 2026",
+    "stars": 2197,
+    "stars_released": 941,
+    "stars_wrong": 0,
+    "most_wrong": 0.0039
+   },
+   "period_by": "settled from the light by two programs that were not told the listed one"
+  },
   "02": {
    "listed_first": {
     "who": "ExoFOP user spencer (community candidate)",
@@ -95,9 +111,10 @@
    "period_by": "settled from the light by two programs that were not told the listed one"
   }
  },
- "gaia_dr4_epoch_sha256": "733467c983d0a43470b62f635b2f189ea5edfcfef0e54daa3b141b13a37af547",
+ "gaia_dr4_epoch_sha256": "04483324aed9f4b4e8c61a070c900595ba0f0445389b568ed6c836b60100d206",
  "updated": "2026-12-30",
- "version": 1,
+ "version": 2,
+ "what_changed": "added signal 01",
  "ai": {
   "systems": "Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text.",
   "decided": "Fixed programs with published rules decided every result; no AI model decides on a planet.",

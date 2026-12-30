@@ -4,7 +4,17 @@ Newest first. Withdrawn planets and changed verdicts stand on top of each batch.
 
 For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/validated-exoplanets/releases). The full record with checksums is [log.jsonl](log.jsonl).
 
-## Since the last batch (2026-12-30)
+## Batch 8 (2026-12-30)
+
+[106 planets](batches/batch-008/README.md) around 81 stars added.
+
+**More planets of listed stars**
+
+- 2026-12-30, [TIC 154940895](stars/TIC-154940895/README.md): TIC 154940895.01 validated
+- 2026-12-30, [TOI-6257](stars/TOI-6257_TIC-237204346/README.md): TOI-6257.01 validated
+- 2026-12-30, [TIC 294394558](stars/TIC-294394558/README.md): TIC 294394558.01 validated
+- 2026-12-30, [TOI-5034](stars/TOI-5034_TIC-306990399/README.md): TOI-5034.91 validated
+- 2026-12-30, [TOI-6558](stars/TOI-6558_TIC-420529106/README.md): TOI-6558.91 validated
 
 Programs: [33e14eeeccda](programs/33e14eeeccda/README.md).
 

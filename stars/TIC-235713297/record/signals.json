@@ -1,0 +1,144 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-24T03:53:23Z",
+   "seconds": 0.0,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-24T03:53:25Z",
+   "seconds": 2.5,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "duration of TIC 235713297.01 by ExoFOP (montalto)",
+   "state": "DIFFERS",
+   "why": "0.165 hours are far too short for 14.0662 days; as days they fit, so 3.96 hours are taken"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 235713297.01",
+   "state": "OK",
+   "why": "in 1 lists: PC"
+  }
+ ],
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 235713297.01",
+   "names": [
+    "TIC 235713297.01"
+   ],
+   "period": 14.06616,
+   "epoch": 2458671.1732,
+   "duration_hours": 3.96,
+   "depth_ppm": 365.0,
+   "values": {
+    "period": {
+     "value": 14.06616,
+     "err_plus": 0.00185,
+     "err_minus": 0.00185,
+     "unit": "d",
+     "source": "ExoFOP (montalto)"
+    },
+    "epoch": {
+     "value": 2458671.1732,
+     "err_plus": 0.0252,
+     "err_minus": 0.0252,
+     "unit": "BJD",
+     "source": "ExoFOP (montalto)"
+    },
+    "duration": {
+     "value": 3.96,
+     "err_plus": 0.43199999999999994,
+     "err_minus": 0.43199999999999994,
+     "unit": "h",
+     "source": "ExoFOP (montalto)"
+    },
+    "depth": {
+     "value": 365.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 235713297.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 14.06616,
+      "err_plus": 0.00185,
+      "err_minus": 0.00185,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458671.1732,
+      "err_plus": 0.0252,
+      "err_minus": 0.0252,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 3.96,
+      "err_plus": 0.43199999999999994,
+      "err_minus": 0.43199999999999994,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 365.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ]
+  },
+  {
+   "number": "91",
+   "name": "TIC 235713297.91",
+   "names": [
+    "TIC 235713297.91"
+   ],
+   "period": 5.553040002393697,
+   "epoch": 2458687.7273684884,
+   "duration_hours": 6.8,
+   "depth_ppm": 260.8,
+   "length_from": "the search",
+   "listed_by": "this project",
+   "found_by": "tools/explain, told nothing"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ }
+}

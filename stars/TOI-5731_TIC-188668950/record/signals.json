@@ -1,0 +1,392 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-24T05:24:59Z",
+   "seconds": 9.0,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-24T05:24:56Z",
+   "seconds": 5.4,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "1 TOIs, 1 CTOIs, 4 sets of values of a planet, 4 of the star, 37 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 1, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "number of TIC 188668950.01",
+   "state": "DIFFERS",
+   "why": "its number belongs to TOI-5731.01 already, so it is 02 here"
+  },
+  {
+   "part": "signals",
+   "what": "TIC 188668950.01 by ExoFOP (mason)",
+   "state": "DIFFERS",
+   "why": "its 90.1026 days are the period of TOI-5731.01 here, and not of TIC 188668950.01: the period says which one is meant, and not the number"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TOI-5731.01",
+   "state": "OK",
+   "why": "in 3 lists: PC"
+  },
+  {
+   "part": "signals",
+   "what": "signal 02, TIC 188668950.01",
+   "state": "OK",
+   "why": "in 2 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [
+   {
+    "name": "TOI-5731.01",
+    "by": "NASA Exoplanet Archive, TOI",
+    "source": "toi",
+    "says": "PC",
+    "period": {
+     "value": 90.1031641,
+     "err_plus": 0.0006608,
+     "err_minus": 0.0006608,
+     "unit": "d"
+    },
+    "epoch": {
+     "value": 2459040.218007,
+     "err_plus": 0.006356,
+     "err_minus": 0.006356,
+     "unit": "BJD"
+    },
+    "duration": {
+     "value": 6.5802615,
+     "err_plus": 0.3008397,
+     "err_minus": 0.3008397,
+     "unit": "h"
+    },
+    "depth": {
+     "value": 2574.3101739,
+     "err_plus": 146.81335,
+     "err_minus": 146.81335,
+     "unit": "ppm"
+    },
+    "first": 1
+   }
+  ],
+  "rows": {
+   "toi": [
+    {
+     "tid": "188668950",
+     "toi": "5731.01",
+     "toidisplay": "TOI-5731.01",
+     "toipfx": "5731",
+     "ctoi_alias": "188668950.01",
+     "pl_pnum": "1",
+     "tfopwg_disp": "PC",
+     "st_tmag": "11.2410000",
+     "st_tmagerr1": "0.006",
+     "st_tmagerr2": "-0.006",
+     "st_tmagsymerr": "1",
+     "st_tmaglim": "0",
+     "rastr": "17h20m23.72s",
+     "ra": "260.0988220",
+     "decstr": "+52d26m00.47s",
+     "dec": "52.4334650",
+     "st_pmra": "-61.3260000",
+     "st_pmraerr1": "0.039",
+     "st_pmraerr2": "-0.039",
+     "st_pmrasymerr": "1",
+     "st_pmralim": "0",
+     "st_pmdec": "49.1190000",
+     "st_pmdecerr1": "0.048",
+     "st_pmdecerr2": "-0.048",
+     "st_pmdecsymerr": "1",
+     "st_pmdeclim": "0",
+     "pl_tranmid": "2459040.2180070",
+     "pl_tranmiderr1": "0.006356",
+     "pl_tranmiderr2": "-0.006356",
+     "pl_tranmidsymerr": "1",
+     "pl_tranmidlim": "0",
+     "pl_orbper": "90.1031641",
+     "pl_orbpererr1": "0.0006608",
+     "pl_orbpererr2": "-0.0006608",
+     "pl_orbpersymerr": "1",
+     "pl_orbperlim": "0",
+     "pl_trandurh": "6.5802615",
+     "pl_trandurherr1": "0.3008397",
+     "pl_trandurherr2": "-0.3008397",
+     "pl_trandurhsymerr": "1",
+     "pl_trandurhlim": "0",
+     "pl_trandep": "2574.3101739",
+     "pl_trandeperr1": "146.8133500",
+     "pl_trandeperr2": "-146.8133500",
+     "pl_trandepsymerr": "1",
+     "pl_trandeplim": "0",
+     "pl_rade": "4.3538225",
+     "pl_radeerr1": "0.3842502",
+     "pl_radeerr2": "-0.3842502",
+     "pl_radesymerr": "1",
+     "pl_radelim": "0",
+     "pl_insol": "1.6966780",
+     "pl_eqt": "291.0848521",
+     "st_dist": "109.8350000",
+     "st_disterr1": "0.2585000",
+     "st_disterr2": "-0.2585000",
+     "st_distsymerr": "1",
+     "st_distlim": "0",
+     "st_teff": "4448.2500000",
+     "st_tefferr1": "107.4540000",
+     "st_tefferr2": "-107.4540000",
+     "st_teffsymerr": "1",
+     "st_tefflim": "0",
+     "st_logg": "4.5112500",
+     "st_loggerr1": "0.0899981",
+     "st_loggerr2": "-0.0899981",
+     "st_loggsymerr": "1",
+     "st_logglim": "0",
+     "st_rad": "0.7674090",
+     "st_raderr1": "0.0542789",
+     "st_raderr2": "-0.0542789",
+     "st_radsymerr": "1",
+     "st_radlim": "0",
+     "toi_created": "2022-08-18 20:04:14",
+     "rowupdate": "2026-10-14 16:00:01",
+     "release_date": "2026-12-13 12:45:25"
+    }
+   ],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TOI-5731.01",
+   "names": [
+    "TOI-5731.01"
+   ],
+   "period": 90.10316410175949,
+   "epoch": 2459040.218007,
+   "duration_hours": 6.580261481766685,
+   "depth_ppm": 2574.3101738707146,
+   "values": {
+    "period": {
+     "value": 90.10316410175949,
+     "err_plus": 0.00066082313,
+     "err_minus": 0.00066082313,
+     "unit": "d",
+     "source": "ExoFOP (TESS project)"
+    },
+    "epoch": {
+     "value": 2459040.218007,
+     "err_plus": 0.006355606,
+     "err_minus": 0.006355606,
+     "unit": "BJD",
+     "source": "ExoFOP (TESS project)"
+    },
+    "duration": {
+     "value": 6.580261481766685,
+     "err_plus": 0.30083966,
+     "err_minus": 0.30083966,
+     "unit": "h",
+     "source": "ExoFOP (TESS project)"
+    },
+    "depth": {
+     "value": 2574.3101738707146,
+     "err_plus": 146.81335,
+     "err_minus": 146.81335,
+     "unit": "ppm",
+     "source": "ExoFOP (TESS project)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TOI-5731.01",
+     "by": "ExoFOP (TESS project)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 90.10316410175949,
+      "err_plus": 0.00066082313,
+      "err_minus": 0.00066082313,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459040.218007,
+      "err_plus": 0.006355606,
+      "err_minus": 0.006355606,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 6.580261481766685,
+      "err_plus": 0.30083966,
+      "err_minus": 0.30083966,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 2574.3101738707146,
+      "err_plus": 146.81335,
+      "err_minus": 146.81335,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TOI-5731.01",
+     "by": "NASA Exoplanet Archive, TOI",
+     "source": "toi",
+     "says": "PC",
+     "period": {
+      "value": 90.1031641,
+      "err_plus": 0.0006608,
+      "err_minus": 0.0006608,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459040.218007,
+      "err_plus": 0.006356,
+      "err_minus": 0.006356,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 6.5802615,
+      "err_plus": 0.3008397,
+      "err_minus": 0.3008397,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 2574.3101739,
+      "err_plus": 146.81335,
+      "err_minus": 146.81335,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 188668950.01",
+     "by": "ExoFOP (mason)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 90.10256,
+      "err_plus": 0.00282,
+      "err_minus": 0.00282,
+      "unit": "d"
+     }
+    }
+   ]
+  },
+  {
+   "number": "02",
+   "name": "TIC 188668950.01",
+   "names": [
+    "TIC 188668950.01"
+   ],
+   "period": 57.337,
+   "epoch": 2459400.6204,
+   "duration_hours": 5.8,
+   "depth_ppm": 2580.0,
+   "values": {
+    "period": {
+     "value": 57.337,
+     "err_plus": 0.001,
+     "err_minus": 0.001,
+     "unit": "d",
+     "source": "ExoFOP (eisner)"
+    },
+    "epoch": {
+     "value": 2459400.6204,
+     "err_plus": 0.006,
+     "err_minus": 0.006,
+     "unit": "BJD",
+     "source": "ExoFOP (eisner)"
+    },
+    "duration": {
+     "value": 5.8,
+     "err_plus": 0.3,
+     "err_minus": 0.3,
+     "unit": "h",
+     "source": "ExoFOP (eisner)"
+    },
+    "depth": {
+     "value": 2580.0,
+     "err_plus": 300.0,
+     "err_minus": 300.0,
+     "unit": "ppm",
+     "source": "ExoFOP (eisner)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 188668950.01",
+     "by": "ExoFOP (eisner)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 57.337,
+      "err_plus": 0.001,
+      "err_minus": 0.001,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2459400.6204,
+      "err_plus": 0.006,
+      "err_minus": 0.006,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 5.8,
+      "err_plus": 0.3,
+      "err_minus": 0.3,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 2580.0,
+      "err_plus": 300.0,
+      "err_minus": 300.0,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "TIC 188668950.01",
+     "by": "ExoFOP (silvadjahjah)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 51.48804,
+      "err_plus": 0.0006,
+      "err_minus": 0.0006,
+      "unit": "d"
+     },
+     "duration": {
+      "value": 6.312,
+      "err_plus": 0.013,
+      "err_minus": 0.013,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 0.002418,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ]
+  }
+ ]
+}

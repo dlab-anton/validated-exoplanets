@@ -1,0 +1,292 @@
+{
+ "what_this_is": "The outcome for this star in one file. README.md says the same in words.",
+ "format": "3",
+ "title": "TOI-790.02: a statistically validated planet, 2.5 Earth radii, 41.0175 days (TIC 308994098)",
+ "repository": "https://github.com/dlab-anton/validated-exoplanets",
+ "peer_reviewed": false,
+ "star": {
+  "name": "TOI-790",
+  "tic": "308994098",
+  "kic": null,
+  "epic": null,
+  "gaia_dr4": "5277235112690260864",
+  "ra_deg": 123.398022746334,
+  "dec_deg": -64.0911068918793,
+  "epoch_of_place": 2000,
+  "values": {
+   "star_distance": {
+    "value": 166.085,
+    "err_plus": 0.291104,
+    "err_minus": 0.293766,
+    "unit": "pc",
+    "in": "record/star.json"
+   },
+   "star_temperature": {
+    "value": 6751.94,
+    "err_plus": 166.864,
+    "err_minus": 153.185,
+    "unit": "K",
+    "in": "record/star.json"
+   },
+   "star_radius": {
+    "value": 1.47597,
+    "err_plus": 0.0699209,
+    "err_minus": 0.064873,
+    "unit": "solar radii",
+    "in": "record/star.json"
+   },
+   "star_mass": {
+    "value": 1.3893,
+    "err_plus": 0.111443,
+    "err_minus": 0.102204,
+    "unit": "solar masses",
+    "in": "record/star.json"
+   },
+   "star_luminosity": {
+    "value": 4.08948,
+    "err_plus": 0.221622,
+    "err_minus": 0.207488,
+    "unit": "solar luminosities",
+    "in": "record/star.json"
+   },
+   "star_density": {
+    "value": 0.608361,
+    "err_plus": 0.110207,
+    "err_minus": 0.094926,
+    "unit": "g/cm3",
+    "in": "record/star.json"
+   }
+  }
+ },
+ "signals": [
+  {
+   "number": "02",
+   "name": "TOI-790.02",
+   "verdict": "VALIDATED",
+   "values": {
+    "period": {
+     "value": 41.01752004,
+     "err_plus": 0.0001268361344,
+     "err_minus": 0.0001505555885,
+     "unit": "d",
+     "in": "record/planet_02.json"
+    },
+    "epoch": {
+     "value": 2458345.4390863,
+     "err_plus": 0.004758561961,
+     "err_minus": 0.003569831606,
+     "unit": "BJD_TDB",
+     "in": "record/planet_02.json"
+    },
+    "planet_radius": {
+     "value": 2.465659215,
+     "err_plus": 0.1506558326,
+     "err_minus": 0.1383268266,
+     "unit": "R_earth",
+     "in": "record/planet_02.json"
+    },
+    "radius_ratio": {
+     "value": 0.01545431007,
+     "err_plus": 0.0006501849097,
+     "err_minus": 0.0006816848611,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "depth": {
+     "value": 263.7513811,
+     "err_plus": 22.50507106,
+     "err_minus": 21.57537654,
+     "unit": "ppm",
+     "in": "record/planet_02.json"
+    },
+    "duration": {
+     "value": 7.987994096,
+     "err_plus": 0.1433903846,
+     "err_minus": 0.1218858322,
+     "unit": "h",
+     "in": "record/planet_02.json"
+    },
+    "orbit_over_star": {
+     "value": 38.40406173,
+     "err_plus": 1.219876809,
+     "err_minus": 1.780114438,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "impact_parameter": {
+     "value": 0.2573692477,
+     "err_plus": 0.1404540968,
+     "err_minus": 0.1644673984,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "temperature": {
+     "value": 775.6740044,
+     "err_plus": 13.53542668,
+     "err_minus": 13.11011973,
+     "unit": "K",
+     "in": "record/planet_02.json"
+    },
+    "insolation": {
+     "value": 60.32237982,
+     "err_plus": 4.321971955,
+     "err_minus": 3.975943829,
+     "unit": "S_earth",
+     "in": "record/planet_02.json"
+    },
+    "transits_used": {
+     "value": 15.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "",
+     "in": "record/planet_02.json"
+    },
+    "fpp": {
+     "value": 0.00184021,
+     "err_plus": 0.000222576,
+     "err_minus": 0.0002127,
+     "unit": null,
+     "in": "record/fpp_02.json"
+    },
+    "fpp_upper_95": {
+     "value": 0.00206279,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": null,
+     "in": "record/fpp_02.json"
+    },
+    "nfpp": {
+     "value": 4.43298e-06,
+     "err_plus": 1.2106e-07,
+     "err_minus": 1.2634e-07,
+     "unit": null,
+     "in": "record/fpp_02.json"
+    }
+   },
+   "rules": {
+    "at least three transits were seen, or two that are alike": "HOLDS",
+    "the signal is at least 7 times the noise": "HOLDS",
+    "there is a dip wherever one should be": "HOLDS",
+    "our answer explains all the light": "HOLDS",
+    "odd and even transits are equally deep": "HOLDS",
+    "the times of odd and even transits fit one period": "HOLDS",
+    "no second eclipse": "HOLDS",
+    "no neighbour can be the source": "HOLDS",
+    "the lost light comes from the star": "HOLDS",
+    "the length of the transit fits this star": "HOLDS",
+    "the chance of another cause is below 0.015": "HOLDS",
+    "no other period: settled, and the chance is below 0.01": "HOLDS",
+    "that is sure, also at the upper end of its range": "HOLDS",
+    "the part of known neighbours is below 0.001": "HOLDS",
+    "the data are fast enough for the method": "HOLDS",
+    "it is smaller than 8 Earth radii": "HOLDS",
+    "the star shows no sign of a companion": "HOLDS",
+    "a sharp image shows no companion": "HOLDS",
+    "no observation contradicts it": "HOLDS",
+    "nobody has shown that it is a false alarm": "HOLDS",
+    "others' refereed odds agree, or the difference is explained": "HOLDS",
+    "the search for earlier work was complete": "HOLDS",
+    "every archive that was asked about the star has answered": "HOLDS"
+   },
+   "switched_off": [
+    {
+     "off": "what others wrote",
+     "kind": "evidence",
+     "fpp": 0.00184021,
+     "verdict": "VALIDATED",
+     "changes": false
+    }
+   ],
+   "reasons": [],
+   "odds": {
+    "what_this_is": "What the rules hold against the limits. fpp: with the other sound signals of the star counted in favour, where there are any; alone: without them. nfpp: as TRICERATOPS prints it, for which the limit was made; nfpp_with_all_light: with the term for the light of each neighbour given back.",
+    "fpp": 0.00184021,
+    "fpp_upper": 0.00206279,
+    "alone": 0.00184021,
+    "factor": null,
+    "nfpp": 4.06892e-09,
+    "nfpp_with_all_light": 4.43298e-06
+   },
+   "names": [
+    "TOI-790.02",
+    "TIC 308994098.02"
+   ],
+   "listed_first": {
+    "who": "TESS project (spoc-s01-s69-b0A-PC)",
+    "when": "2022-03-24",
+    "as": "TOI 790.02"
+   },
+   "period_by": "settled from the light by two programs that were not told the listed one",
+   "exam": {
+    "name": "exam 3 (TESS)",
+    "date": "29 December 2026",
+    "stars": 2197,
+    "stars_released": 941,
+    "stars_wrong": 0,
+    "most_wrong": 0.0039
+   },
+   "public_triceratops": {
+    "what_this_is": "The odds of public TRICERATOPS alone and with Gaia published limits (without orbits.py), for the same light curve and star. Without images.",
+    "program": "TRICERATOPS 1.1.0",
+    "trials": 10,
+    "draws": 1000000,
+    "seeds": [
+     1,
+     10
+    ],
+    "fpp": 0.0123698,
+    "nfpp": 7.27151e-05,
+    "with_gaia_limits": 0.00356301,
+    "nfpp_with_gaia_limits": 3.96392e-09,
+    "without_excluded_neighbours": {
+     "fpp": 0.012298,
+     "nfpp": 3.68441e-09,
+     "excluded": 176
+    },
+    "seconds": 60.6
+   },
+   "three_odds": {
+    "public": 0.0123698,
+    "gaia": 0.00356301,
+    "full": 0.00184021,
+    "factor": null,
+    "with_factor": null,
+    "orbits_only": false,
+    "missing": []
+   },
+   "exominer_low": [],
+   "earlier_work_searched": "2026-12-16",
+   "previous_publication": {
+    "first_published": "2026-12-16",
+    "doi": "10.5281/zenodo.25309209",
+    "url": "https://doi.org/10.5281/zenodo.25309209",
+    "search_date": "2026-12-16",
+    "old_period_d": 41.017492,
+    "old_radius_rearth": 2.4406132,
+    "old_name": "TOI-790 b"
+   }
+  }
+ ],
+ "earlier_work": "not searched",
+ "statement": "I did not measure a mass. Statistical validation is not dynamical confirmation.",
+ "names": [
+  "TOI-790",
+  "TIC 308994098",
+  "Gaia DR3 5277235112690260864",
+  "Gaia DR4 5277235112690260864",
+  "2MASS J08133552-6405280",
+  "WISE J081335.47-640527.4",
+  "TYC 8932-01862-1",
+  "TYC 8932-1862-1",
+  "APASS 29970678",
+  "Gaia DR2 5277235112690260864",
+  "UCAC4 130-013658"
+ ],
+ "programs": {
+  "made_by": [
+   "921c78a036a4"
+  ],
+  "folder": "33e14eeeccda"
+ },
+ "changes": []
+}

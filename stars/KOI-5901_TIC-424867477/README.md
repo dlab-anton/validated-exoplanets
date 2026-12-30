@@ -1,0 +1,53 @@
+# KOI-5901.01: a statistically validated planet, 1.5 Earth radii, 61.6142 days (TIC 424867477)
+
+I first published KOI-5901.01 on 2026-12-18 ([10.5281/zenodo.25386104](https://doi.org/10.5281/zenodo.25386104), December 2026). Here I measure it again with one program; it is not a new discovery. KOI-5901.01 is a statistically validated planet around KOI-5901 (KIC 11456256, TIC 424867477), 661 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), Kepler and Gaia.
+
+| Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
+|---|---|---|---|---|---|---|
+| KOI-5901.01 | 61.61420 | 1.52 | 1.1 % | 0.62 % | 0.31 % | validated |
+
+- KOI-5901.01: first published on 2026-12-18, [10.5281/zenodo.25386104](https://doi.org/10.5281/zenodo.25386104); measured again with the current program. Period 61.61197 days then, 61.61420 days now; radius 1.72 Earth radii then, 1.52 Earth radii now.
+
+![Folded light and single transits of KOI-5901.01, period 61.61420 days](KOI-5901.01_transit.svg)
+
+## Who found it
+
+- KOI-5901.01 was first listed by Kepler project.
+
+Earlier work was searched on 2026-12-18, before the first publication on 2026-12-18 ([10.5281/zenodo.25386104](https://doi.org/10.5281/zenodo.25386104)).
+
+## Why it passes as a planet
+
+- Public TESS and Kepler light curves show 21 repeating dips of KOI-5901.01 every 61.61420 days.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in Kepler light, 2 of 1343 recovered periods were wrong.
+- Telescope pixel images show that the dip comes from this star, not from a nearby star.
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.31 percent. All 22 validation rules pass ([RULES.md](RULES.md)).
+
+## What is not established
+
+- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- This work has not been reviewed by referees for a journal.
+- I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
+- An unseen companion star could still change the planet radius or refute the validation.
+
+## Use of AI
+
+Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+
+## Check it
+
+- Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-5901_TIC-424867477.json](KOI-5901_TIC-424867477.json).
+- Public light-curve file list: [KOI-5901_TIC-424867477_light-curve-files.csv](KOI-5901_TIC-424867477_light-curve-files.csv).
+- Folded light and transit tables: [KOI-5901.01_folded-light.csv](KOI-5901.01_folded-light.csv), [KOI-5901.01_transits.csv](KOI-5901.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Star identifiers: KOI-5901, KIC 11456256, TIC 424867477, Gaia DR3 and DR4 2129804948434695296, 2MASS J19294352+4922068.
+- Alternate spellings: KOI5901, KIC-11456256, KIC11456256, TIC-424867477, TIC424867477.
+
+Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../../programs/`). Public data from TESS, Kepler and Gaia (European Space Agency Gaia Data Processing and Analysis Consortium); candidate lists from ExoFOP and NASA.
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.

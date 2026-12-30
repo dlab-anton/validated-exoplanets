@@ -1,0 +1,90 @@
+# Rules and full measurements: KOI-5901
+
+Back to summary: [README.md](README.md). I did not measure a mass. Statistical validation is not dynamical confirmation.
+
+## Full measurements
+
+| | KOI-5901.01 |
+|---|---|
+| Period (days) | 61.6142 ± 0.0020 |
+| Middle of a transit (BJD, TDB) | 2454966.837 +0.024 −0.019 |
+| Length of the transit (hours) | 14.50 +0.86 −0.71 |
+| Depth (parts per million) | 67.3 ± 8.9 |
+| Radius (Earth radii) | 1.52 +0.18 −0.14 |
+| Size of the orbit (AU) | 0.3366 ± 0.0085 |
+| Equilibrium temperature, no reflection (K) | 696 ± 12 |
+| Transits measured | 21 |
+| Public TRICERATOPS alone (FPP) | FPP 1.1 %, NFPP below 0.0001 %; without 9 pixel-excluded neighbours FPP 1.1 %, NFPP below 0.0001 % |
+| With Gaia published limits (FPP) | 0.62 % |
+| With all additions (FPP) | 0.31 % |
+| Part of known neighbours in it (NFPP) | below 0.0001 % |
+| The rules say | validated |
+
+## The star
+
+KOI-5901: 1.768 ± 0.083 solar radii, 1.34 ± 0.11 solar masses, 6297 ± 133 K, 661.4 ± 4.3 parsecs away, TESS magnitude 11.89, right ascension 292.43139, declination 49.36856 degrees (epoch 2000).
+
+Names of this star: KOI-5901, KIC 11456256, TIC 424867477, Gaia DR3 and DR4 2129804948434695296, 2MASS J19294352+4922068, WISE J192943.53+492206.9, APASS 54445553, Gaia DR2 2129804948434695296, UCAC4 697-066659. Also written: KOI5901, KIC-11456256, KIC11456256, TIC-424867477, TIC424867477.
+
+Names of the planet: KOI-5901.01, KIC 11456256.01, TIC 424867477.01.
+
+## One piece switched off at a time
+
+Each line is a new judgement by the same rules. For evidence, the rules that ask for it are dropped and the odds are worked out without it. For an assumption, the odds are those with the assumption. `verdict.json` in the record holds all of it for programs.
+
+**Signal 01: validated**
+
+| Without, or with | Chance of another cause | Verdict then |
+|---|---|---|
+| without what others wrote | 0.31 % | the same |
+| without any one of the 22 rules | | the same |
+
+## All rules
+
+Fixed rules decide, and no AI model takes part. A test that was not done does not count as passed.
+
+**KOI-5901.01: validated**
+
+| Rule | Result | Why | Limit from |
+|---|---|---|---|
+| at least three transits were seen, or two that are alike | holds | 24 transits of which at least half was watched, 21 of them well enough to be measured alone | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.7 |
+| the signal is at least 7 times the noise | holds | 7.9 times, with the measured noise; 20.8 times with the formal error, as the limit is meant | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.7 |
+| there is a dip wherever one should be | holds | in all 3 parts | shown, does not decide |
+| the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
+| odd and even transits are equally deep | holds | 0.8 sigma apart | Rowe et al. 2014, section 5.5 |
+| no second eclipse | holds | noise alone gives the strongest dip outside the transits in 9.6 per cent of searches, from 29 orbits (22 orbits at its phase) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.4.1.2 |
+| no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 0, from the place that the Kepler project measured (DR25). No other star has the light for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 0, from the place that the Kepler project measured (DR25). No other star has the light for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the length of the transit fits this star | holds | it asks for a star of 0.0021 to 0.21 g/cm3, and this one has 0.34. An orbit that is no circle can explain that | shown, does not decide |
+| the chance of another cause is below 0.015 | holds | 0.0031 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| no other period: settled, and the chance is below 0.01 | holds | 0.00076 that the period is another one. The equation alone says 4.9e-08. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), section 7 |
+| that is sure, also at the upper end of its range | holds | upper end 0.0037 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the data are fast enough for the method | holds | one measurement every 1766 s. With Kepler and K2, planets were validated at this pace | Rowe et al. 2014, section 2 |
+| it is smaller than 8 Earth radii | holds | 1.52 Earth radii, with its error up to 1.7 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
+| the star shows no sign of a companion | holds | RUWE 1.01, and nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| no observation contradicts it | holds | none does | a duty of whoever publishes |
+| nobody has shown that it is a false alarm | holds | no source said so in the search before first publication on 2026-12-18 (10.5281/zenodo.25386104) | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | no conflicting refereed odds in the search before first publication on 2026-12-18 (10.5281/zenodo.25386104) | a duty of whoever publishes |
+| the search for earlier work was complete | holds | earlier work was searched across 18 sources before the first publication on 2026-12-18 (10.5281/zenodo.25386104) | a duty of whoever publishes |
+| every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 8 times in a row. It is left alone for 13 more minutes | a duty of whoever publishes |
+
+## How the programs were tested
+
+- Period of KOI-5901.01: covered by exam 3 (Kepler) (29 December 2026). Planets were planted into the real light of 2,600 stars, and nobody knew the truth before the programs were frozen. Of 1343 periods that passed, 2 were wrong (at most 0.54 % at 95 % confidence).
+- Place of the light: of 120 planets with a measured mass and 120 signals that observers traced to a neighbour, the programs got 107 and 108 right and 0 and 0 wrong, and left the rest open (this is after a numerical fault was mended; before that, one planet was called wrong).
+- Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them.
+- The odds: where the two lines in the first table differ, the first counts Gaia companion limits, leaves out pixel-excluded neighbours, and does not favour bright stars in the likelihood. The second is public TRICERATOPS with the same light and star.
+
+## Files in this folder
+
+- [KOI-5901_TIC-424867477.json](KOI-5901_TIC-424867477.json): machine-readable summary
+- [KOI-5901.01_folded-light.csv](KOI-5901.01_folded-light.csv), [KOI-5901.01_transits.csv](KOI-5901.01_transits.csv): folded light curve and individual transits
+- [KOI-5901_TIC-424867477_light-curve-files.csv](KOI-5901_TIC-424867477_light-curve-files.csv): public input files with address, size, and SHA-256
+- [record/](record/): measurements, trials, fit samples, and prior-work search
+- Program equations and published sources: [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json)
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
