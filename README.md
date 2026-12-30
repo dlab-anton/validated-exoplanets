@@ -171,9 +171,9 @@ For programs, [planets.csv](planets.csv) lists all planets, and `stars/STAR/STAR
 
 ## How to check
 
-Run [again.py](programs/69c2339c139c/src/astronomy/again.py) (`python3 programs/69c2339c139c/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
-Run [findings.py](programs/69c2339c139c/src/astronomy/findings.py) (`python3 programs/69c2339c139c/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
-Run [twice](programs/69c2339c139c/tools/twice) (`python3 programs/69c2339c139c/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/69c2339c139c/README.md) lists dependencies).
+Run [again.py](programs/b7498a1f40d5/src/astronomy/again.py) (`python3 programs/b7498a1f40d5/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
+Run [findings.py](programs/b7498a1f40d5/src/astronomy/findings.py) (`python3 programs/b7498a1f40d5/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
+Run [twice](programs/b7498a1f40d5/tools/twice) (`python3 programs/b7498a1f40d5/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/b7498a1f40d5/README.md) lists dependencies).
 
 ## How the programs were tested
 
@@ -184,13 +184,13 @@ Measured calibrations and blind tests with planted planets are in [laws/](laws/R
 Anton Wilhelm Doos, “Statistically validated exoplanets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/validated-exoplanets. Each batch has its own Zenodo DOI in the table above.
 The transit signals were found by the TESS, Kepler and K2 projects and by the discoverers named in each star folder; please cite them as well.
 Gaia data come from the European Space Agency (ESA) Gaia Data Processing and Analysis Consortium (DPAC).
-Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/69c2339c139c/LICENSE) and [NOTICE.md](programs/69c2339c139c/NOTICE.md)).
+Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/b7498a1f40d5/LICENSE) and [NOTICE.md](programs/b7498a1f40d5/NOTICE.md)).
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [basis.json](programs/69c2339c139c/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [basis.json](programs/b7498a1f40d5/src/astronomy/basis.json).
 
 Written in the format that Askully suggests (askully.org).
 

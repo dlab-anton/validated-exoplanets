@@ -6,7 +6,7 @@ For the exact change of one star, open its folder and click History. Each batch 
 
 ## Since the last batch (2026-12-30)
 
-Programs: [69c2339c139c](programs/69c2339c139c/README.md).
+Programs: [69c2339c139c](programs/69c2339c139c/README.md), [b7498a1f40d5](programs/b7498a1f40d5/README.md).
 
 ## Batch 8 (2026-12-30)
 
