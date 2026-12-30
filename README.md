@@ -168,7 +168,7 @@ For scale: on 30 December 2026, the [NASA Exoplanet Archive](https://exoplanetar
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-009](batches/batch-009/README.md) | 2026-12-30 | 126 | not yet |
+| [batch-009](batches/batch-009/README.md) | 2026-12-30 | 126 | [10.5281/zenodo.25791362](https://doi.org/10.5281/zenodo.25791362) |
 | [batch-008](batches/batch-008/README.md) | 2026-12-30 | 106 | [10.5281/zenodo.25786379](https://doi.org/10.5281/zenodo.25786379) |
 | [batch-007](batches/batch-007/README.md) | 2026-12-30 | 61 | [10.5281/zenodo.25779271](https://doi.org/10.5281/zenodo.25779271) |
 | [batch-006](batches/batch-006/README.md) | 2026-12-30 | 81 | [10.5281/zenodo.25777712](https://doi.org/10.5281/zenodo.25777712) |
@@ -215,4 +215,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 9.0.0, updated 2026-12-30: froze batch-009 (126 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 9.0.0, updated 2026-12-30: recorded DOI 10.5281/zenodo.25791362 for batch-009. Earlier versions remain in [log.jsonl](log.jsonl).

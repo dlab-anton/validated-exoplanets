@@ -6,7 +6,7 @@ For the exact change of one star, open its folder and click History. Each batch 
 
 ## Batch 9 (2026-12-30)
 
-[126 planets](batches/batch-009/README.md) around 109 stars added.
+[126 planets](batches/batch-009/README.md) around 109 stars added. DOI [10.5281/zenodo.25791362](https://doi.org/10.5281/zenodo.25791362).
 
 **More planets of listed stars**
 
