@@ -69,7 +69,7 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-005](batches/batch-005/README.md) | 2026-12-30 | 29 | not yet |
+| [batch-005](batches/batch-005/README.md) | 2026-12-30 | 29 | [10.5281/zenodo.25776163](https://doi.org/10.5281/zenodo.25776163) |
 | [batch-004](batches/batch-004/README.md) | 2026-12-30 | 49 | [10.5281/zenodo.25774574](https://doi.org/10.5281/zenodo.25774574) |
 | [batch-003](batches/batch-003/README.md) | 2026-12-29 | 16 | [10.5281/zenodo.25771232](https://doi.org/10.5281/zenodo.25771232) |
 | [batch-002](batches/batch-002/README.md) | 2026-12-29 | 106 | [10.5281/zenodo.25760107](https://doi.org/10.5281/zenodo.25760107) |
@@ -77,12 +77,12 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 ## What happened
 
+- 2026-12-30, batch-005: published, doi 10.5281/zenodo.25776163
 - 2026-12-30, TOI-7753_TIC-38579332: replaced, why added earlier doubt notes and measurements for TOI-7753.01, TOI-7753.02
 - 2026-12-30, TOI-7739_TIC-47055436: replaced, why added earlier doubt notes and measurements for TOI-7739.01
 - 2026-12-30, TOI-7710_TIC-261746870: replaced, why added earlier doubt notes and measurements for TOI-7710.01
 - 2026-12-30, TOI-7698_TIC-241577487: replaced, why added earlier doubt notes and measurements for TOI-7698.01, TOI-7698.02, TOI-7698.03
 - 2026-12-30, TOI-761_TIC-165317334: replaced, why added earlier doubt notes and measurements for TOI-761.02
-- 2026-12-30, TOI-7570_TIC-172463434: replaced, why added earlier doubt notes and measurements for TOI-7570.01
 
 ## How to read it
 
@@ -117,4 +117,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5.0.0, updated 2026-12-30: froze batch-005 (29 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 5.0.0, updated 2026-12-30: recorded DOI 10.5281/zenodo.25776163 for batch-005. Earlier versions remain in [log.jsonl](log.jsonl).
