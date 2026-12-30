@@ -1,166 +1,152 @@
 # Statistically validated exoplanets from the public light of TESS, Kepler and K2
 
-Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 598 statistically validated planets around 532 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
+Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 712 statistically validated planets around 630 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
 
 ![Catalogue overview: all validated planets](overview.svg)
-
-For scale: on 30 December 2026, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 598 planets here are not among them; their number equals 9.2 % of that total.
 
 ## At a glance
 
 | Item | Value |
 |---|---|
-| Validated planets | 598 around 532 stars |
+| Validated planets | 712 around 630 stars |
 | Periods | 0.53032 to 355.85498 days |
 | Radii | 0.70 to 7.57 Earth radii |
 | Interactive table | [planets.html](planets.html) (searchable by planet and star name) |
 | Machine table | `planets.csv` |
 
-## Batch 9 (10 lowest false-positive probability)
+## Batch 10 (10 lowest false-positive probability)
 
 | Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
 |---|---|---|---|---|---|
-| [TOI-7952.01](stars/TOI-7952_TIC-128703021/README.md) | TIC 128703021 | 23.88435 | 4.27 | 0.013 % | validated |
-| [TOI-6911.01](stars/TOI-6911_TIC-428812049/README.md) | TIC 428812049 | 16.25192 | 3.99 | 0.022 % | validated |
-| [KOI-4647.01](stars/KOI-4647_TIC-159300861/README.md) | TIC 159300861 | 37.90536 | 2.52 | 0.05 % | validated |
-| [TOI-2493.01](stars/TOI-2493_TIC-123664207/README.md) | TIC 123664207 | 79.03020 | 2.64 | 0.073 % | validated |
-| [TIC 350770275.91](stars/TIC-350770275/README.md) | TIC 350770275 | 4.13479 | 2.91 | 0.092 % | validated |
-| [TIC 279637084.91](stars/TIC-279637084/README.md) | TIC 279637084 | 16.19310 | 3.01 | 0.093 % | validated |
-| [TIC 234442708.01](stars/TIC-234442708/README.md) | TIC 234442708 | 41.75663 | 5.34 | 0.093 % | validated |
-| [TIC 234442708.91](stars/TIC-234442708/README.md) | TIC 234442708 | 26.36868 | 2.72 | 0.098 % | validated |
-| [TIC 470367291.91](stars/TIC-470367291/README.md) | TIC 470367291 | 13.01644 | 3.21 | 0.1 % | validated |
-| [TOI-1735.01](stars/TOI-1735_TIC-365673804/README.md) | TIC 365673804 | 10.38576 | 2.64 | 0.1 % | validated |
+| [EPIC 249731291.02](stars/EPIC-249731291_TIC-70178670/README.md) | TIC 70178670 | 23.32591 | 5.81 | 0.028 % | validated |
+| [EPIC 249731291.01](stars/EPIC-249731291_TIC-70178670/README.md) | TIC 70178670 | 10.20494 | 6.34 | 0.053 % | validated |
+| [TOI-1892.92](stars/TOI-1892_TIC-63698669/README.md) | TIC 63698669 | 29.35018 | 3.16 | 0.11 % | validated |
+| [TIC 38680704.92](stars/TIC-38680704/README.md) | TIC 38680704 | 15.35357 | 2.62 | 0.15 % | validated |
+| [TOI-7060.91](stars/TOI-7060_TIC-469810663/README.md) | TIC 469810663 | 12.69090 | 2.85 | 0.15 % | validated |
+| [TIC 402358350.91](stars/TIC-402358350/README.md) | TIC 402358350 | 11.77002 | 2.62 | 0.2 % | validated |
+| [TIC 389125236.91](stars/TIC-389125236/README.md) | TIC 389125236 | 13.74928 | 3.07 | 0.22 % | validated |
+| [TIC 38680704.91](stars/TIC-38680704/README.md) | TIC 38680704 | 26.17047 | 3.08 | 0.28 % | validated |
+| [EPIC 249476992.91](stars/EPIC-249476992_TIC-428875585/README.md) | TIC 428875585 | 12.32939 | 2.88 | 0.31 % | validated |
+| [TIC 19624139.91](stars/TIC-19624139/README.md) | TIC 19624139 | 11.27595 | 3.22 | 0.32 % | validated |
 
-<details><summary>All 126 planets in Batch 9 (all planet and star names)</summary>
+<details><summary>All 114 planets in Batch 10 (all planet and star names)</summary>
 
 | Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
 |---|---|---|---|---|---|
-| [EPIC 206414361.01](stars/EPIC-206414361_TIC-38154097/README.md) | TIC 38154097 | 3.47677 | 1.37 | 0.98 % | validated |
-| [EPIC 210495066.01](stars/EPIC-210495066_TIC-242993941/README.md) | TIC 242993941 | 3.74218 | 1.33 | 0.97 % | validated |
-| [EPIC 211638401.01](stars/EPIC-211638401_TIC-330690093/README.md) | TIC 330690093 | 0.53032 | 1.52 | 0.64 % | validated |
-| [EPIC 211679060.01](stars/EPIC-211679060_TIC-437043882/README.md) | TIC 437043882 | 12.59957 | 2.70 | 0.99 % | validated |
-| [EPIC 212821706.01](stars/EPIC-212821706_TIC-130712824/README.md) | TIC 130712824 | 13.89019 | 1.49 | 1.4 % | validated |
-| [EPIC 228758948.01](stars/EPIC-228758948_TIC-288605104/README.md) | TIC 288605104 | 12.20153 | 3.83 | 0.23 % | validated |
-| [EPIC 228834632.01](stars/EPIC-228834632_TIC-175371660/README.md) | TIC 175371660 | 11.73233 | 2.54 | 0.76 % | validated |
-| [EPIC 228872473.01](stars/EPIC-228872473_TIC-51640851/README.md) | TIC 51640851 | 10.58487 | 2.77 | 0.84 % | validated |
-| [EPIC 228872473.91](stars/EPIC-228872473_TIC-51640851/README.md) | TIC 51640851 | 4.39642 | 2.56 | 1 % | validated |
-| [EPIC 246042088.01](stars/EPIC-246042088_TIC-49591302/README.md) | TIC 49591302 | 8.04554 | 3.06 | 0.45 % | validated |
-| [EPIC 246061904.01](stars/EPIC-246061904_TIC-404225518/README.md) | TIC 404225518 | 7.08410 | 3.85 | 0.22 % | validated |
-| [EPIC 246061904.91](stars/EPIC-246061904_TIC-404225518/README.md) | TIC 404225518 | 3.39477 | 1.95 | 0.61 % | validated |
-| [EPIC 246088339.01](stars/EPIC-246088339_TIC-423612780/README.md) | TIC 423612780 | 2.98867 | 3.55 | 0.28 % | validated |
-| [EPIC 246120353.01](stars/EPIC-246120353_TIC-49784497/README.md) | TIC 49784497 | 21.43491 | 2.53 | 0.33 % | validated |
-| [EPIC 248018863.01](stars/EPIC-248018863_TIC-268023701/README.md) | TIC 268023701 | 18.00179 | 3.88 | 0.2 % | validated |
-| [EPIC 248740571.01](stars/EPIC-248740571_TIC-392848730/README.md) | TIC 392848730 | 9.03226 | 2.31 | 0.66 % | validated |
-| [EPIC 248782482.01](stars/EPIC-248782482_TIC-349987359/README.md) | TIC 349987359 | 16.23389 | 1.32 | 0.54 % | validated |
-| [EPIC 249599275.01](stars/EPIC-249599275_TIC-287538776/README.md) | TIC 287538776 | 11.29261 | 2.29 | 0.76 % | validated |
-| [EPIC 251584580.01](stars/EPIC-251584580_TIC-203216124/README.md) | TIC 203216124 | 10.97264 | 2.54 | 0.71 % | validated |
-| [KOI-1362.01](stars/KOI-1362_TIC-123316150/README.md) | TIC 123316150 | 20.51354 | 2.97 | 0.95 % | validated |
-| [KOI-4647.01](stars/KOI-4647_TIC-159300861/README.md) | TIC 159300861 | 37.90536 | 2.52 | 0.05 % | validated |
-| [KOI-5932.01](stars/KOI-5932_TIC-279918978/README.md) | TIC 279918978 | 355.85498 | 7.57 | 0.64 % | validated |
-| [KOI-7236.01](stars/KOI-7236_TIC-270958153/README.md) | TIC 270958153 | 14.46211 | 1.77 | 0.17 % | validated |
-| [KOI-7764.01](stars/KOI-7764_TIC-137408113/README.md) | TIC 137408113 | 227.80202 | 2.38 | 0.29 % | validated |
-| [KOI-7905.01](stars/KOI-7905_TIC-272491864/README.md) | TIC 272491864 | 7.47529 | 0.92 | 0.16 % | validated |
-| [TIC 120444365.91](stars/TIC-120444365/README.md) | TIC 120444365 | 5.14817 | 2.09 | 0.52 % | validated |
-| [TIC 120444365.92](stars/TIC-120444365/README.md) | TIC 120444365 | 22.11229 | 2.54 | 0.35 % | validated |
-| [TIC 120965828.91](stars/TIC-120965828/README.md) | TIC 120965828 | 13.67005 | 4.19 | 0.24 % | validated |
-| [TIC 126790589.91](stars/TIC-126790589/README.md) | TIC 126790589 | 27.67637 | 2.64 | 0.33 % | validated |
-| [TIC 140215502.91](stars/TIC-140215502/README.md) | TIC 140215502 | 20.84328 | 2.50 | 0.28 % | validated |
-| [TIC 141207542.91](stars/TIC-141207542/README.md) | TIC 141207542 | 10.95586 | 3.57 | 0.23 % | validated |
-| [TIC 141522719.91](stars/TIC-141522719/README.md) | TIC 141522719 | 5.17277 | 2.25 | 0.87 % | validated |
-| [TIC 141522719.92](stars/TIC-141522719/README.md) | TIC 141522719 | 15.05176 | 2.62 | 0.28 % | validated |
-| [TIC 142145170.92](stars/TIC-142145170/README.md) | TIC 142145170 | 66.47998 | 2.60 | 0.35 % | validated |
-| [TIC 143091154.91](stars/TIC-143091154/README.md) | TIC 143091154 | 4.89956 | 2.94 | 0.36 % | validated |
-| [TIC 144070926.71](stars/TIC-144070926/README.md) | TIC 144070926 | 1.13326 | 1.24 | 0.4 % | validated |
-| [TIC 147302.91](stars/TIC-147302/README.md) | TIC 147302 | 8.53449 | 3.99 | 0.51 % | validated |
-| [TIC 152439533.91](stars/TIC-152439533/README.md) | TIC 152439533 | 7.60579 | 2.99 | 0.26 % | validated |
-| [TIC 155654838.91](stars/TIC-155654838/README.md) | TIC 155654838 | 25.65769 | 2.41 | 0.3 % | validated |
-| [TIC 159629419.91](stars/TIC-159629419/README.md) | TIC 159629419 | 3.13016 | 1.18 | 1.3 % | validated |
-| [TIC 159898229.91](stars/TIC-159898229/README.md) | TIC 159898229 | 2.78454 | 3.28 | 0.33 % | validated |
-| [TIC 160071269.91](stars/TIC-160071269/README.md) | TIC 160071269 | 15.21672 | 2.84 | 0.24 % | validated |
-| [TIC 168310533.91](stars/TIC-168310533/README.md) | TIC 168310533 | 5.69113 | 2.46 | 0.3 % | validated |
-| [TIC 181791509.91](stars/TIC-181791509/README.md) | TIC 181791509 | 3.33606 | 3.17 | 0.16 % | validated |
-| [TIC 184607166.91](stars/TIC-184607166/README.md) | TIC 184607166 | 11.42654 | 3.34 | 0.38 % | validated |
-| [TIC 186485981.91](stars/TIC-186485981/README.md) | TIC 186485981 | 4.11241 | 2.68 | 0.34 % | validated |
-| [TIC 193718989.91](stars/TIC-193718989/README.md) | TIC 193718989 | 24.53289 | 2.54 | 0.36 % | validated |
-| [TIC 219696170.91](stars/TIC-219696170/README.md) | TIC 219696170 | 7.16170 | 2.48 | 0.25 % | validated |
-| [TIC 220015296.91](stars/TIC-220015296/README.md) | TIC 220015296 | 13.60994 | 2.62 | 0.31 % | validated |
-| [TIC 220015296.92](stars/TIC-220015296/README.md) | TIC 220015296 | 8.47662 | 2.32 | 0.72 % | validated |
-| [TIC 231909373.91](stars/TIC-231909373/README.md) | TIC 231909373 | 4.62708 | 2.45 | 0.43 % | validated |
-| [TIC 231909373.92](stars/TIC-231909373/README.md) | TIC 231909373 | 14.44743 | 2.95 | 0.22 % | validated |
-| [TIC 231909373.93](stars/TIC-231909373/README.md) | TIC 231909373 | 9.57807 | 2.24 | 1 % | validated |
-| [TIC 232963309.91](stars/TIC-232963309/README.md) | TIC 232963309 | 7.31804 | 2.79 | 0.33 % | validated |
-| [TIC 234442708.01](stars/TIC-234442708/README.md) | TIC 234442708 | 41.75663 | 5.34 | 0.093 % | validated |
-| [TIC 234442708.91](stars/TIC-234442708/README.md) | TIC 234442708 | 26.36868 | 2.72 | 0.098 % | validated |
-| [TIC 237254473.91](stars/TIC-237254473/README.md) | TIC 237254473 | 23.43148 | 3.42 | 0.42 % | validated |
-| [TIC 255640417.91](stars/TIC-255640417/README.md) | TIC 255640417 | 6.88370 | 2.63 | 0.39 % | validated |
-| [TIC 260505562.91](stars/TIC-260505562/README.md) | TIC 260505562 | 21.41437 | 2.50 | 0.35 % | validated |
-| [TIC 262843927.91](stars/TIC-262843927/README.md) | TIC 262843927 | 14.51689 | 1.90 | 0.54 % | validated |
-| [TIC 262843927.92](stars/TIC-262843927/README.md) | TIC 262843927 | 24.10890 | 1.96 | 0.35 % | validated |
-| [TIC 262843927.93](stars/TIC-262843927/README.md) | TIC 262843927 | 30.23437 | 1.90 | 0.39 % | validated |
-| [TIC 279637084.91](stars/TIC-279637084/README.md) | TIC 279637084 | 16.19310 | 3.01 | 0.093 % | validated |
-| [TIC 289833489.01](stars/TIC-289833489/README.md) | TIC 289833489 | 4.32606 | 2.74 | 0.48 % | validated |
-| [TIC 290028359.91](stars/TIC-290028359/README.md) | TIC 290028359 | 5.44720 | 3.91 | 0.17 % | validated |
-| [TIC 30834954.91](stars/TIC-30834954/README.md) | TIC 30834954 | 11.77355 | 2.25 | 0.22 % | validated |
-| [TIC 312149811.91](stars/TIC-312149811/README.md) | TIC 312149811 | 14.13457 | 2.30 | 0.56 % | validated |
-| [TIC 312149811.92](stars/TIC-312149811/README.md) | TIC 312149811 | 23.61799 | 2.94 | 0.14 % | validated |
-| [TIC 31693627.91](stars/TIC-31693627/README.md) | TIC 31693627 | 9.98665 | 3.26 | 0.14 % | validated |
-| [TIC 320503836.91](stars/TIC-320503836/README.md) | TIC 320503836 | 8.00633 | 2.89 | 0.41 % | validated |
-| [TIC 320503836.92](stars/TIC-320503836/README.md) | TIC 320503836 | 15.68577 | 2.97 | 0.4 % | validated |
-| [TIC 322307413.91](stars/TIC-322307413/README.md) | TIC 322307413 | 13.62284 | 2.39 | 0.41 % | validated |
-| [TIC 322307413.92](stars/TIC-322307413/README.md) | TIC 322307413 | 3.22574 | 1.65 | 0.98 % | validated |
-| [TIC 323689090.91](stars/TIC-323689090/README.md) | TIC 323689090 | 13.14233 | 2.54 | 0.33 % | validated |
-| [TIC 327937530.91](stars/TIC-327937530/README.md) | TIC 327937530 | 36.02270 | 3.16 | 0.19 % | validated |
-| [TIC 350770275.91](stars/TIC-350770275/README.md) | TIC 350770275 | 4.13479 | 2.91 | 0.092 % | validated |
-| [TIC 354519949.91](stars/TIC-354519949/README.md) | TIC 354519949 | 18.86609 | 2.36 | 0.27 % | validated |
-| [TIC 355425870.01](stars/TIC-355425870/README.md) | TIC 355425870 | 6.00706 | 3.93 | 0.12 % | validated |
-| [TIC 363011774.91](stars/TIC-363011774/README.md) | TIC 363011774 | 7.00077 | 2.35 | 0.38 % | validated |
-| [TIC 382328577.91](stars/TIC-382328577/README.md) | TIC 382328577 | 12.42428 | 2.71 | 0.18 % | validated |
-| [TIC 411123239.91](stars/TIC-411123239/README.md) | TIC 411123239 | 11.87358 | 2.32 | 0.34 % | validated |
-| [TIC 419667529.91](stars/TIC-419667529/README.md) | TIC 419667529 | 9.47704 | 2.57 | 0.36 % | validated |
-| [TIC 428636457.91](stars/TIC-428636457/README.md) | TIC 428636457 | 3.13850 | 3.59 | 0.9 % | validated |
-| [TIC 436546497.91](stars/TIC-436546497/README.md) | TIC 436546497 | 13.89750 | 3.31 | 0.31 % | validated |
-| [TIC 44005127.91](stars/TIC-44005127/README.md) | TIC 44005127 | 18.38336 | 2.39 | 0.35 % | validated |
-| [TIC 44669885.91](stars/TIC-44669885/README.md) | TIC 44669885 | 22.99411 | 3.52 | 0.21 % | validated |
-| [TIC 469489006.91](stars/TIC-469489006/README.md) | TIC 469489006 | 10.49021 | 2.64 | 0.39 % | validated |
-| [TIC 470367291.91](stars/TIC-470367291/README.md) | TIC 470367291 | 13.01644 | 3.21 | 0.1 % | validated |
-| [TIC 50099421.92](stars/TIC-50099421/README.md) | TIC 50099421 | 12.26194 | 1.97 | 0.51 % | validated |
-| [TIC 53208818.91](stars/TIC-53208818/README.md) | TIC 53208818 | 2.84276 | 3.03 | 0.16 % | validated |
-| [TIC 54752743.91](stars/TIC-54752743/README.md) | TIC 54752743 | 13.30058 | 2.46 | 0.23 % | validated |
-| [TIC 70557792.91](stars/TIC-70557792/README.md) | TIC 70557792 | 7.04883 | 2.75 | 0.26 % | validated |
-| [TIC 71503196.91](stars/TIC-71503196/README.md) | TIC 71503196 | 1.56990 | 2.98 | 0.65 % | validated |
-| [TIC 72572087.91](stars/TIC-72572087/README.md) | TIC 72572087 | 12.28741 | 2.52 | 0.32 % | validated |
-| [TIC 7780510.91](stars/TIC-7780510/README.md) | TIC 7780510 | 15.32132 | 3.66 | 0.34 % | validated |
-| [TIC 85142299.01](stars/TIC-85142299/README.md) | TIC 85142299 | 4.64179 | 4.65 | 0.54 % | validated |
-| [TIC 86267265.91](stars/TIC-86267265/README.md) | TIC 86267265 | 7.27078 | 3.00 | 0.2 % | validated |
-| [TIC 86267265.92](stars/TIC-86267265/README.md) | TIC 86267265 | 4.02504 | 1.97 | 0.86 % | validated |
-| [TIC 9159124.91](stars/TIC-9159124/README.md) | TIC 9159124 | 6.37623 | 2.76 | 0.23 % | validated |
-| [TIC 92350382.91](stars/TIC-92350382/README.md) | TIC 92350382 | 7.36666 | 1.42 | 0.35 % | validated |
-| [TIC 92350382.92](stars/TIC-92350382/README.md) | TIC 92350382 | 2.90370 | 1.19 | 0.34 % | validated |
-| [TIC 99900468.91](stars/TIC-99900468/README.md) | TIC 99900468 | 17.80059 | 2.90 | 0.14 % | validated |
-| [TOI-1686.01](stars/TOI-1686_TIC-102672709/README.md) | TIC 102672709 | 6.70535 | 3.52 | 0.26 % | validated |
-| [TOI-1735.01](stars/TOI-1735_TIC-365673804/README.md) | TIC 365673804 | 10.38576 | 2.64 | 0.1 % | validated |
-| [TOI-1805.01](stars/TOI-1805_TIC-165763244/README.md) | TIC 165763244 | 24.05106 | 3.02 | 0.35 % | validated |
-| [TOI-2493.01](stars/TOI-2493_TIC-123664207/README.md) | TIC 123664207 | 79.03020 | 2.64 | 0.073 % | validated |
-| [TOI-3105.01](stars/TOI-3105_TIC-124454726/README.md) | TIC 124454726 | 5.33315 | 5.37 | 0.9 % | validated |
-| [TOI-4407.01](stars/TOI-4407_TIC-207238953/README.md) | TIC 207238953 | 7.13664 | 3.08 | 0.33 % | validated |
-| [TOI-4565.01](stars/TOI-4565_TIC-381897917/README.md) | TIC 381897917 | 19.78593 | 2.33 | 0.6 % | validated |
-| [TOI-458.01](stars/TOI-458_TIC-64071894/README.md) | TIC 64071894 | 17.52892 | 2.98 | 0.41 % | validated |
-| [TOI-5256.01](stars/TOI-5256_TIC-356146869/README.md) | TIC 356146869 | 21.19709 | 7.46 | 0.6 % | validated |
-| [TOI-5493.02](stars/TOI-5493_TIC-468979441/README.md) | TIC 468979441 | 9.40454 | 2.40 | 0.47 % | validated |
-| [TOI-5551.01](stars/TOI-5551_TIC-387974148/README.md) | TIC 387974148 | 2.40576 | 1.99 | 0.77 % | validated |
-| [TOI-6454.01](stars/TOI-6454_TIC-146413471/README.md) | TIC 146413471 | 22.50170 | 5.61 | 0.84 % | validated |
-| [TOI-6600.01](stars/TOI-6600_TIC-325647810/README.md) | TIC 325647810 | 3.80304 | 4.34 | 0.23 % | validated |
-| [TOI-6640.02](stars/TOI-6640_TIC-167654347/README.md) | TIC 167654347 | 28.34384 | 3.66 | 0.49 % | validated |
-| [TOI-6825.01](stars/TOI-6825_TIC-197598125/README.md) | TIC 197598125 | 16.45469 | 4.80 | 0.28 % | validated |
-| [TOI-6911.01](stars/TOI-6911_TIC-428812049/README.md) | TIC 428812049 | 16.25192 | 3.99 | 0.022 % | validated |
-| [TOI-7060.01](stars/TOI-7060_TIC-469810663/README.md) | TIC 469810663 | 5.84976 | 2.74 | 0.23 % | validated |
-| [TOI-7078.01](stars/TOI-7078_TIC-233266582/README.md) | TIC 233266582 | 6.39623 | 5.20 | 0.7 % | validated |
-| [TOI-7699.01](stars/TOI-7699_TIC-358289302/README.md) | TIC 358289302 | 27.47213 | 7.40 | 0.23 % | validated |
-| [TOI-7825.01](stars/TOI-7825_TIC-193096383/README.md) | TIC 193096383 | 4.85764 | 5.74 | 0.73 % | validated |
-| [TOI-7924.01](stars/TOI-7924_TIC-263350617/README.md) | TIC 263350617 | 12.53372 | 4.84 | 0.59 % | validated |
-| [TOI-7952.01](stars/TOI-7952_TIC-128703021/README.md) | TIC 128703021 | 23.88435 | 4.27 | 0.013 % | validated |
-| [TOI-7957.01](stars/TOI-7957_TIC-464547401/README.md) | TIC 464547401 | 13.24440 | 1.79 | 0.92 % | validated |
-| [TOI-875.01](stars/TOI-875_TIC-14165625/README.md) | TIC 14165625 | 11.01510 | 2.46 | 0.16 % | validated |
+| [EPIC 201639576.01](stars/EPIC-201639576_TIC-301468055/README.md) | TIC 301468055 | 7.65574 | 2.29 | 0.84 % | validated |
+| [EPIC 220260084.01](stars/EPIC-220260084_TIC-399673448/README.md) | TIC 399673448 | 16.96392 | 2.41 | 0.38 % | validated |
+| [EPIC 220400100.01](stars/EPIC-220400100_TIC-328066864/README.md) | TIC 328066864 | 10.79446 | 2.38 | 0.51 % | validated |
+| [EPIC 220616148.01](stars/EPIC-220616148_TIC-401493706/README.md) | TIC 401493706 | 6.73515 | 2.78 | 0.54 % | validated |
+| [EPIC 220616148.02](stars/EPIC-220616148_TIC-401493706/README.md) | TIC 401493706 | 15.14874 | 2.75 | 0.59 % | validated |
+| [EPIC 245928102.01](stars/EPIC-245928102_TIC-49687294/README.md) | TIC 49687294 | 11.10883 | 2.23 | 0.59 % | validated |
+| [EPIC 246290342.01](stars/EPIC-246290342_TIC-136820022/README.md) | TIC 136820022 | 16.60766 | 2.64 | 0.47 % | validated |
+| [EPIC 246366798.01](stars/EPIC-246366798_TIC-301174595/README.md) | TIC 301174595 | 7.53960 | 2.47 | 0.6 % | validated |
+| [EPIC 248740016.01](stars/EPIC-248740016_TIC-392850705/README.md) | TIC 392850705 | 14.39351 | 2.39 | 0.44 % | validated |
+| [EPIC 248865761.01](stars/EPIC-248865761_TIC-358805916/README.md) | TIC 358805916 | 13.07053 | 2.34 | 0.84 % | validated |
+| [EPIC 249401939.01](stars/EPIC-249401939_TIC-73848795/README.md) | TIC 73848795 | 18.78546 | 2.73 | 0.52 % | validated |
+| [EPIC 249476992.01](stars/EPIC-249476992_TIC-428875585/README.md) | TIC 428875585 | 7.94376 | 1.77 | 1.2 % | validated |
+| [EPIC 249476992.91](stars/EPIC-249476992_TIC-428875585/README.md) | TIC 428875585 | 12.32939 | 2.88 | 0.31 % | validated |
+| [EPIC 249731291.01](stars/EPIC-249731291_TIC-70178670/README.md) | TIC 70178670 | 10.20494 | 6.34 | 0.053 % | validated |
+| [EPIC 249731291.02](stars/EPIC-249731291_TIC-70178670/README.md) | TIC 70178670 | 23.32591 | 5.81 | 0.028 % | validated |
+| [EPIC 250045116.01](stars/EPIC-250045116_TIC-294647915/README.md) | TIC 294647915 | 35.96033 | 2.39 | 0.77 % | validated |
+| [TIC 10113012.91](stars/TIC-10113012/README.md) | TIC 10113012 | 8.24671 | 2.08 | 0.59 % | validated |
+| [TIC 102841287.91](stars/TIC-102841287/README.md) | TIC 102841287 | 9.87461 | 2.52 | 0.42 % | validated |
+| [TIC 111228399.91](stars/TIC-111228399/README.md) | TIC 111228399 | 9.55303 | 2.30 | 0.5 % | validated |
+| [TIC 12377308.91](stars/TIC-12377308/README.md) | TIC 12377308 | 9.13669 | 2.16 | 0.45 % | validated |
+| [TIC 12826341.91](stars/TIC-12826341/README.md) | TIC 12826341 | 13.46979 | 2.58 | 0.73 % | validated |
+| [TIC 138438791.91](stars/TIC-138438791/README.md) | TIC 138438791 | 16.64561 | 3.42 | 0.68 % | validated |
+| [TIC 138469147.91](stars/TIC-138469147/README.md) | TIC 138469147 | 7.95914 | 2.17 | 0.62 % | validated |
+| [TIC 140361575.91](stars/TIC-140361575/README.md) | TIC 140361575 | 29.38405 | 2.26 | 0.97 % | validated |
+| [TIC 141914380.91](stars/TIC-141914380/README.md) | TIC 141914380 | 3.90196 | 2.53 | 0.42 % | validated |
+| [TIC 142492500.91](stars/TIC-142492500/README.md) | TIC 142492500 | 6.38525 | 1.56 | 0.81 % | validated |
+| [TIC 142792237.91](stars/TIC-142792237/README.md) | TIC 142792237 | 2.38754 | 1.56 | 0.89 % | validated |
+| [TIC 150081485.91](stars/TIC-150081485/README.md) | TIC 150081485 | 2.84514 | 2.04 | 0.63 % | validated |
+| [TIC 154511675.91](stars/TIC-154511675/README.md) | TIC 154511675 | 29.46059 | 2.25 | 0.54 % | validated |
+| [TIC 168240119.91](stars/TIC-168240119/README.md) | TIC 168240119 | 7.65842 | 2.15 | 0.59 % | validated |
+| [TIC 175491718.91](stars/TIC-175491718/README.md) | TIC 175491718 | 10.78152 | 3.23 | 0.65 % | validated |
+| [TIC 193085550.91](stars/TIC-193085550/README.md) | TIC 193085550 | 2.50909 | 2.10 | 0.74 % | validated |
+| [TIC 19624139.91](stars/TIC-19624139/README.md) | TIC 19624139 | 11.27595 | 3.22 | 0.32 % | validated |
+| [TIC 197829418.91](stars/TIC-197829418/README.md) | TIC 197829418 | 8.83240 | 3.36 | 0.45 % | validated |
+| [TIC 206484753.91](stars/TIC-206484753/README.md) | TIC 206484753 | 12.84115 | 5.16 | 0.95 % | validated |
+| [TIC 206666344.91](stars/TIC-206666344/README.md) | TIC 206666344 | 10.51019 | 2.97 | 0.66 % | validated |
+| [TIC 207170834.91](stars/TIC-207170834/README.md) | TIC 207170834 | 5.18281 | 3.69 | 0.75 % | validated |
+| [TIC 214301302.91](stars/TIC-214301302/README.md) | TIC 214301302 | 3.93195 | 5.01 | 0.59 % | validated |
+| [TIC 219465243.92](stars/TIC-219465243/README.md) | TIC 219465243 | 11.63999 | 1.93 | 0.54 % | validated |
+| [TIC 219694586.91](stars/TIC-219694586/README.md) | TIC 219694586 | 5.45628 | 2.03 | 1 % | validated |
+| [TIC 219694586.92](stars/TIC-219694586/README.md) | TIC 219694586 | 12.44070 | 2.11 | 0.9 % | validated |
+| [TIC 219738805.91](stars/TIC-219738805/README.md) | TIC 219738805 | 29.69540 | 2.29 | 0.49 % | validated |
+| [TIC 220522926.91](stars/TIC-220522926/README.md) | TIC 220522926 | 24.49306 | 3.70 | 0.67 % | validated |
+| [TIC 22748345.91](stars/TIC-22748345/README.md) | TIC 22748345 | 4.04542 | 3.38 | 0.61 % | validated |
+| [TIC 229540116.71](stars/TIC-229540116/README.md) | TIC 229540116 | 13.91609 | 1.51 | 0.88 % | validated |
+| [TIC 234341528.91](stars/TIC-234341528/README.md) | TIC 234341528 | 7.96463 | 1.84 | 0.84 % | validated |
+| [TIC 237101825.91](stars/TIC-237101825/README.md) | TIC 237101825 | 28.82352 | 2.28 | 0.53 % | validated |
+| [TIC 244256786.91](stars/TIC-244256786/README.md) | TIC 244256786 | 16.79710 | 2.47 | 0.59 % | validated |
+| [TIC 256004328.91](stars/TIC-256004328/README.md) | TIC 256004328 | 2.77497 | 1.44 | 0.51 % | validated |
+| [TIC 256667540.91](stars/TIC-256667540/README.md) | TIC 256667540 | 5.57252 | 2.19 | 0.75 % | validated |
+| [TIC 258632466.91](stars/TIC-258632466/README.md) | TIC 258632466 | 19.20682 | 1.54 | 1.1 % | validated |
+| [TIC 258632466.92](stars/TIC-258632466/README.md) | TIC 258632466 | 8.54080 | 1.31 | 1 % | validated |
+| [TIC 258827696.91](stars/TIC-258827696/README.md) | TIC 258827696 | 25.16923 | 1.66 | 0.82 % | validated |
+| [TIC 269593126.91](stars/TIC-269593126/README.md) | TIC 269593126 | 2.95565 | 2.30 | 0.53 % | validated |
+| [TIC 26986661.91](stars/TIC-26986661/README.md) | TIC 26986661 | 3.99623 | 2.00 | 0.6 % | validated |
+| [TIC 270165455.91](stars/TIC-270165455/README.md) | TIC 270165455 | 7.44587 | 3.39 | 0.95 % | validated |
+| [TIC 270312820.91](stars/TIC-270312820/README.md) | TIC 270312820 | 6.54575 | 2.67 | 0.46 % | validated |
+| [TIC 270355278.91](stars/TIC-270355278/README.md) | TIC 270355278 | 10.84087 | 1.90 | 0.55 % | validated |
+| [TIC 273395731.91](stars/TIC-273395731/README.md) | TIC 273395731 | 9.13894 | 2.27 | 0.99 % | validated |
+| [TIC 273395731.92](stars/TIC-273395731/README.md) | TIC 273395731 | 2.91783 | 1.57 | 0.95 % | validated |
+| [TIC 273395731.93](stars/TIC-273395731/README.md) | TIC 273395731 | 4.61723 | 1.51 | 1.2 % | validated |
+| [TIC 278708716.91](stars/TIC-278708716/README.md) | TIC 278708716 | 17.21426 | 4.27 | 0.4 % | validated |
+| [TIC 279539750.91](stars/TIC-279539750/README.md) | TIC 279539750 | 10.86968 | 3.48 | 0.47 % | validated |
+| [TIC 279539750.92](stars/TIC-279539750/README.md) | TIC 279539750 | 2.89883 | 2.33 | 0.66 % | validated |
+| [TIC 298092113.91](stars/TIC-298092113/README.md) | TIC 298092113 | 1.85505 | 2.39 | 0.43 % | validated |
+| [TIC 298092113.92](stars/TIC-298092113/README.md) | TIC 298092113 | 5.35235 | 2.33 | 0.54 % | validated |
+| [TIC 299901612.91](stars/TIC-299901612/README.md) | TIC 299901612 | 4.81293 | 1.60 | 1.4 % | validated |
+| [TIC 308924032.91](stars/TIC-308924032/README.md) | TIC 308924032 | 9.96702 | 2.69 | 0.45 % | validated |
+| [TIC 321916405.91](stars/TIC-321916405/README.md) | TIC 321916405 | 3.11656 | 2.26 | 0.58 % | validated |
+| [TIC 328900930.91](stars/TIC-328900930/README.md) | TIC 328900930 | 5.38795 | 2.31 | 0.54 % | validated |
+| [TIC 329343970.91](stars/TIC-329343970/README.md) | TIC 329343970 | 4.42869 | 2.95 | 0.43 % | validated |
+| [TIC 332502575.91](stars/TIC-332502575/README.md) | TIC 332502575 | 26.77412 | 2.54 | 0.81 % | validated |
+| [TIC 334575487.92](stars/TIC-334575487/README.md) | TIC 334575487 | 14.22919 | 2.49 | 0.64 % | validated |
+| [TIC 343578949.91](stars/TIC-343578949/README.md) | TIC 343578949 | 16.86645 | 2.54 | 0.45 % | validated |
+| [TIC 34398683.01](stars/TIC-34398683/README.md) | TIC 34398683 | 1.80844 | 2.17 | 0.74 % | validated |
+| [TIC 350475802.91](stars/TIC-350475802/README.md) | TIC 350475802 | 2.37137 | 2.18 | 0.63 % | validated |
+| [TIC 350475802.92](stars/TIC-350475802/README.md) | TIC 350475802 | 4.44520 | 2.31 | 0.68 % | validated |
+| [TIC 350475802.93](stars/TIC-350475802/README.md) | TIC 350475802 | 1.39172 | 1.92 | 1.2 % | validated |
+| [TIC 350861890.91](stars/TIC-350861890/README.md) | TIC 350861890 | 16.56985 | 2.34 | 0.37 % | validated |
+| [TIC 350861890.92](stars/TIC-350861890/README.md) | TIC 350861890 | 9.09525 | 1.33 | 1.3 % | validated |
+| [TIC 355868968.91](stars/TIC-355868968/README.md) | TIC 355868968 | 12.74048 | 2.59 | 0.69 % | validated |
+| [TIC 357056333.91](stars/TIC-357056333/README.md) | TIC 357056333 | 2.18844 | 1.49 | 0.85 % | validated |
+| [TIC 358401803.91](stars/TIC-358401803/README.md) | TIC 358401803 | 16.93803 | 2.47 | 0.59 % | validated |
+| [TIC 366760231.71](stars/TIC-366760231/README.md) | TIC 366760231 | 1.14343 | 0.98 | 0.94 % | validated |
+| [TIC 38680704.91](stars/TIC-38680704/README.md) | TIC 38680704 | 26.17047 | 3.08 | 0.28 % | validated |
+| [TIC 38680704.92](stars/TIC-38680704/README.md) | TIC 38680704 | 15.35357 | 2.62 | 0.15 % | validated |
+| [TIC 387221242.91](stars/TIC-387221242/README.md) | TIC 387221242 | 1.46405 | 1.18 | 0.85 % | validated |
+| [TIC 387221242.92](stars/TIC-387221242/README.md) | TIC 387221242 | 3.09906 | 1.32 | 0.68 % | validated |
+| [TIC 389003857.91](stars/TIC-389003857/README.md) | TIC 389003857 | 5.04853 | 3.66 | 0.91 % | validated |
+| [TIC 389125236.91](stars/TIC-389125236/README.md) | TIC 389125236 | 13.74928 | 3.07 | 0.22 % | validated |
+| [TIC 393489810.91](stars/TIC-393489810/README.md) | TIC 393489810 | 5.93047 | 2.46 | 0.6 % | validated |
+| [TIC 402095683.91](stars/TIC-402095683/README.md) | TIC 402095683 | 14.62824 | 2.49 | 0.42 % | validated |
+| [TIC 402358350.91](stars/TIC-402358350/README.md) | TIC 402358350 | 11.77002 | 2.62 | 0.2 % | validated |
+| [TIC 41530717.91](stars/TIC-41530717/README.md) | TIC 41530717 | 11.58155 | 2.10 | 0.83 % | validated |
+| [TIC 417583925.91](stars/TIC-417583925/README.md) | TIC 417583925 | 28.05784 | 2.58 | 0.5 % | validated |
+| [TIC 41860468.91](stars/TIC-41860468/README.md) | TIC 41860468 | 12.81391 | 3.23 | 0.72 % | validated |
+| [TIC 423784746.71](stars/TIC-423784746/README.md) | TIC 423784746 | 11.02412 | 2.10 | 0.62 % | validated |
+| [TIC 425508380.91](stars/TIC-425508380/README.md) | TIC 425508380 | 4.14433 | 2.17 | 0.54 % | validated |
+| [TIC 428893104.91](stars/TIC-428893104/README.md) | TIC 428893104 | 19.50329 | 2.37 | 0.65 % | validated |
+| [TIC 435924571.91](stars/TIC-435924571/README.md) | TIC 435924571 | 11.42289 | 2.57 | 0.45 % | validated |
+| [TIC 44453747.71](stars/TIC-44453747/README.md) | TIC 44453747 | 1.10664 | 1.26 | 0.8 % | validated |
+| [TIC 461522518.91](stars/TIC-461522518/README.md) | TIC 461522518 | 14.50972 | 2.37 | 0.45 % | validated |
+| [TIC 469942354.91](stars/TIC-469942354/README.md) | TIC 469942354 | 3.59347 | 2.30 | 0.49 % | validated |
+| [TIC 47325716.91](stars/TIC-47325716/README.md) | TIC 47325716 | 8.59738 | 4.07 | 0.64 % | validated |
+| [TIC 47734555.91](stars/TIC-47734555/README.md) | TIC 47734555 | 12.10156 | 1.76 | 1.2 % | validated |
+| [TIC 76253770.91](stars/TIC-76253770/README.md) | TIC 76253770 | 5.04701 | 3.36 | 0.67 % | validated |
+| [TIC 88720270.91](stars/TIC-88720270/README.md) | TIC 88720270 | 6.86265 | 3.74 | 0.59 % | validated |
+| [TIC 9176290.91](stars/TIC-9176290/README.md) | TIC 9176290 | 12.91218 | 2.07 | 0.59 % | validated |
+| [TIC 9754741.91](stars/TIC-9754741/README.md) | TIC 9754741 | 6.01909 | 2.53 | 0.48 % | validated |
+| [TOI-1892.92](stars/TOI-1892_TIC-63698669/README.md) | TIC 63698669 | 29.35018 | 3.16 | 0.11 % | validated |
+| [TOI-2514.91](stars/TOI-2514_TIC-317134140/README.md) | TIC 317134140 | 0.57186 | 1.35 | 0.9 % | validated |
+| [TOI-6644.01](stars/TOI-6644_TIC-149450435/README.md) | TIC 149450435 | 42.73094 | 4.39 | 0.69 % | validated |
+| [TOI-6944.01](stars/TOI-6944_TIC-421005422/README.md) | TIC 421005422 | 12.30274 | 2.66 | 0.47 % | validated |
+| [TOI-7060.91](stars/TOI-7060_TIC-469810663/README.md) | TIC 469810663 | 12.69090 | 2.85 | 0.15 % | validated |
 
 </details>
 
@@ -168,6 +154,7 @@ For scale: on 30 December 2026, the [NASA Exoplanet Archive](https://exoplanetar
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
+| [batch-010](batches/batch-010/README.md) | 2026-12-30 | 114 | not yet |
 | [batch-009](batches/batch-009/README.md) | 2026-12-30 | 126 | [10.5281/zenodo.25791362](https://doi.org/10.5281/zenodo.25791362) |
 | [batch-008](batches/batch-008/README.md) | 2026-12-30 | 106 | [10.5281/zenodo.25786379](https://doi.org/10.5281/zenodo.25786379) |
 | [batch-007](batches/batch-007/README.md) | 2026-12-30 | 61 | [10.5281/zenodo.25779271](https://doi.org/10.5281/zenodo.25779271) |
@@ -186,9 +173,9 @@ No planet has been withdrawn, and no verdict has changed after publication. [CHA
 
 Each star has a folder under `stars/` with a short summary (`README.md`), a transit plot, and the full rules table (`RULES.md`).
 
-Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 152 of the 598 planets pass both limits. Another 50 pass once pixel images exclude neighbouring stars. The other 396 also need Gaia's limits on unseen companions. 82 of these 598 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
+Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 167 of the 712 planets pass both limits. Another 51 pass once pixel images exclude neighbouring stars. The other 494 also need Gaia's limits on unseen companions. 100 of these 712 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
 I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP). Signals still under review are omitted, and omission does not mean a signal is false.
-For programs, [planets.csv](planets.csv) lists all planets, and `stars/STAR/STAR.json` holds each star's full record.
+For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lists all planets, and `stars/STAR/STAR.json` holds each star's full record.
 
 ## How to check
 
@@ -215,4 +202,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 9.0.0, updated 2026-12-30: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 10.0.0, updated 2026-12-30: froze batch-010 (114 validated). Earlier versions remain in [log.jsonl](log.jsonl).

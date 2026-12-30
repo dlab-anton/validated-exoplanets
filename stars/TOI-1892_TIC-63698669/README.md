@@ -1,0 +1,57 @@
+# TOI-1892.92: a statistically validated planet, 3.2 Earth radii, 29.3502 days (TIC 63698669)
+
+TOI-1892.92 is a statistically validated planet around TOI-1892 (TIC 63698669), 97 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
+
+| Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
+|---|---|---|---|---|---|---|
+| TOI-1892.92 | 29.35018 | 3.16 | 0.87 % | 0.18 % | 0.11 % | validated |
+
+![Folded light and single transits of TOI-1892.92, period 29.35018 days](TOI-1892.92_transit.svg)
+
+## Who found it
+
+- TOI-1892.92 was not in any public candidate list I searched.
+
+A search of 50 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
+
+## Why it passes as a planet
+
+- Public TESS light curves show 2 repeating dips of TOI-1892.92 every 29.35018 days.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
+- Telescope pixel images show that the dip comes from this star, not from a nearby star.
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.11 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+
+## What is not established
+
+- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- This work has not been reviewed by referees for a journal.
+- I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
+- An unseen companion star could still change the planet radius or refute the validation.
+
+## What others doubted, and what I found
+
+- TOI-1892.92, [Eisner et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.501.4669E): their report noted 3 extra events from stellar variability, initially blocking candidate promotion.
+- TOI-1892.92, [theosteige/astra-exoplanets](https://github.com/theosteige/astra-exoplanets): two windows went uninspected, and every seen event fits a period three times longer.
+- What I measure for TOI-1892.92: false-positive probability 0.11 percent, nearby false-positive probability 0 percent, on-target probability 0.9998, signal-to-noise 15.4 sigma (`fpp_92.json`). All rules hold, also those for the period.
+
+## Use of AI
+
+Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+
+## Check it
+
+- Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1892_TIC-63698669.json](TOI-1892_TIC-63698669.json).
+- Public light-curve file list: [TOI-1892_TIC-63698669_light-curve-files.csv](TOI-1892_TIC-63698669_light-curve-files.csv).
+- Folded light and transit tables: [TOI-1892.92_folded-light.csv](TOI-1892.92_folded-light.csv), [TOI-1892.92_transits.csv](TOI-1892.92_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Star identifiers: TOI-1892, TIC 63698669, Gaia DR3 and DR4 2315199685663097984, 2MASS J00203958-3359038, WISE J002039.65-335904.0.
+- Alternate spellings: TOI1892, TIC-63698669, TIC63698669.
+
+Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../../programs/`). Public data from TESS and Gaia (European Space Agency Gaia Data Processing and Analysis Consortium); candidate lists from ExoFOP and NASA.
+
+Written in the format that Askully suggests (askully.org).
+
+Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.

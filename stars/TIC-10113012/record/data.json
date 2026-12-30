@@ -1,0 +1,192 @@
+{
+ "what_this_is": "Light curves and pixel files of the star: where each came from, its size and checksum. The files are not copied to GitHub.",
+ "parts": {
+  "data": {
+   "state": "OK",
+   "at": "2026-12-30T03:21:21Z",
+   "seconds": 4.9,
+   "holds": [
+    "chosen_for",
+    "files",
+    "full_images",
+    "left_out",
+    "not_found"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "data",
+   "what": "files",
+   "state": "OK",
+   "why": "4 of 4 files, 101 MB, each read from end to end"
+  },
+  {
+   "part": "data",
+   "what": "sectors of TESS",
+   "state": "OK",
+   "why": "SPOC light curve of 120 s: 22, 48; SPOC pixels of 120 s: 22, 48"
+  },
+  {
+   "part": "data",
+   "what": "list of the files",
+   "state": "DIFFERS",
+   "why": "MAST was asked for the observations of 40 stars at once, and not for the lists of files. So the names of the files follow from those of the observations, without the short cadence of Kepler, and their sizes are those that the store gives"
+  }
+ ],
+ "files": [
+  {
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2020049080258-s0022-0000000010113012-0174-s_lc.fits",
+   "at": "2026-12-30T03:19:06Z",
+   "status": 200,
+   "tries": 1,
+   "bytes": 1987200,
+   "seconds": 1.5,
+   "sha256": "cab4e86da4e5a8a5c4d0d984f7ecec46a96d6cc4eb5b6452e45bbf4437b1e5ca",
+   "name": "tess2020049080258-s0022-0000000010113012-0174-s_lc.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 22,
+   "cadence_s": 120,
+   "what": "light curve",
+   "uri": "mast:TESS/product/tess2020049080258-s0022-0000000010113012-0174-s_lc.fits",
+   "size": null,
+   "parts": 3,
+   "rows": 19579
+  },
+  {
+   "name": "tess2020049080258-s0022-0000000010113012-0174-s_tp.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 22,
+   "cadence_s": 120,
+   "what": "pixels",
+   "uri": "mast:TESS/product/tess2020049080258-s0022-0000000010113012-0174-s_tp.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2020049080258-s0022-0000000010113012-0174-s_tp.fits",
+   "at": "2026-12-30T03:21:17Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 47969280,
+   "seconds": 3.1,
+   "sha256": "f8610796bb05f9e8783436bff5999f09e9596ab68f44f203955d2c25ad7396fc",
+   "parts": 4,
+   "rows": 19579
+  },
+  {
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2022027120115-s0048-0000000010113012-0219-s_lc.fits",
+   "at": "2026-12-30T03:19:06Z",
+   "status": 200,
+   "tries": 1,
+   "bytes": 2050560,
+   "seconds": 1.6,
+   "sha256": "39b8f795ccbf943d8c3ccf1a9f5efa842f3c3ee1144d2ca2ef302c547d21bce1",
+   "name": "tess2022027120115-s0048-0000000010113012-0219-s_lc.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 48,
+   "cadence_s": 120,
+   "what": "light curve",
+   "uri": "mast:TESS/product/tess2022027120115-s0048-0000000010113012-0219-s_lc.fits",
+   "size": null,
+   "parts": 3,
+   "rows": 20202
+  },
+  {
+   "name": "tess2022027120115-s0048-0000000010113012-0219-s_tp.fits",
+   "mission": "TESS",
+   "maker": "SPOC",
+   "no": 48,
+   "cadence_s": 120,
+   "what": "pixels",
+   "uri": "mast:TESS/product/tess2022027120115-s0048-0000000010113012-0219-s_tp.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2022027120115-s0048-0000000010113012-0219-s_tp.fits",
+   "at": "2026-12-30T03:21:17Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 49492800,
+   "seconds": 3.6,
+   "sha256": "a0c1d5357787ee584d74b76e0c61d4e0bb4b90b39d7642ca8e7693e41dc68ed7",
+   "parts": 4,
+   "rows": 20202
+  }
+ ],
+ "left_out": [
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000010113012-s0022_tess_v1_lc.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 22,
+   "what": "light curve",
+   "uri": "mast:HLSP/tess-spoc/s0022/target/0000/0000/1011/3012/hlsp_tess-spoc_tess_phot_0000000010113012-s0022_tess_v1_lc.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000010113012-s0022_tess_v1_tp.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 22,
+   "what": "pixels",
+   "uri": "mast:HLSP/tess-spoc/s0022/target/0000/0000/1011/3012/hlsp_tess-spoc_tess_phot_0000000010113012-s0022_tess_v1_tp.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000010113012-s0048_tess_v1_lc.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 48,
+   "what": "light curve",
+   "uri": "mast:HLSP/tess-spoc/s0048/target/0000/0000/1011/3012/hlsp_tess-spoc_tess_phot_0000000010113012-s0048_tess_v1_lc.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  },
+  {
+   "name": "hlsp_tess-spoc_tess_phot_0000000010113012-s0048_tess_v1_tp.fits",
+   "mission": "TESS",
+   "maker": "TESS-SPOC",
+   "no": 48,
+   "what": "pixels",
+   "uri": "mast:HLSP/tess-spoc/s0048/target/0000/0000/1011/3012/hlsp_tess-spoc_tess_phot_0000000010113012-s0048_tess_v1_tp.fits",
+   "why": "the mission has its own light curve of two minutes for this sector"
+  }
+ ],
+ "not_found": [],
+ "full_images": [],
+ "chosen_for": [
+  {
+   "name": "TIC 10113012.91",
+   "period": 8.246716,
+   "period_err": null,
+   "epoch": 2458904.00738,
+   "epoch_err": null,
+   "hours": 3.06
+  }
+ ],
+ "requests": [
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "at": "2026-12-30T02:49:07Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 2.1,
+   "bytes": 8431,
+   "sha256": "399ae5aa9d955cd7499a8209db0e1de2eaaa37763c21166cd01d397e8de2b919",
+   "together_with": 39,
+   "file": "answers/observations_d757991c"
+  },
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=174.12413&dec=40.20559",
+   "at": "2026-12-30T03:21:16Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 0.7,
+   "bytes": 155,
+   "sha256": "39bbad1028285fbed91e18942a73ab7bacaadb560558c1655daa97c660ac1cf9",
+   "file": "answers/sectors_1163d2c8"
+  }
+ ]
+}

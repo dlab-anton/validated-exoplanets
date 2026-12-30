@@ -1,0 +1,125 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-28T07:13:24Z",
+   "seconds": 4.0,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-28T07:13:22Z",
+   "seconds": 2.2,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 0 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 9176290.01",
+   "state": "NOT DONE",
+   "why": "no list gives its period"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 9176290.01",
+   "names": [
+    "TIC 9176290.01"
+   ],
+   "period": null,
+   "epoch": 2458443.2704,
+   "duration_hours": 2.13,
+   "depth_ppm": 3671.38,
+   "values": {
+    "epoch": {
+     "value": 2458443.2704,
+     "err_plus": 0.0139,
+     "err_minus": 0.0139,
+     "unit": "BJD",
+     "source": "ExoFOP (steuer)"
+    },
+    "duration": {
+     "value": 2.13,
+     "err_plus": 0.85,
+     "err_minus": 0.85,
+     "unit": "h",
+     "source": "ExoFOP (steuer)"
+    },
+    "depth": {
+     "value": 3671.38,
+     "err_plus": 33.51,
+     "err_minus": 33.51,
+     "unit": "ppm",
+     "source": "ExoFOP (steuer)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 9176290.01",
+     "by": "ExoFOP (steuer)",
+     "source": "exofop",
+     "says": "PC",
+     "epoch": {
+      "value": 2458443.2704,
+      "err_plus": 0.0139,
+      "err_minus": 0.0139,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 2.13,
+      "err_plus": 0.85,
+      "err_minus": 0.85,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 3671.38,
+      "err_plus": 33.51,
+      "err_minus": 33.51,
+      "unit": "ppm"
+     }
+    }
+   ]
+  },
+  {
+   "number": "91",
+   "name": "TIC 9176290.91",
+   "names": [
+    "TIC 9176290.91"
+   ],
+   "period": 12.91264555021686,
+   "epoch": 2458448.341187949,
+   "duration_hours": 2.6,
+   "depth_ppm": 842.2,
+   "length_from": "the search",
+   "listed_by": "this project",
+   "found_by": "tools/explain, told nothing"
+  }
+ ]
+}
