@@ -128,14 +128,9 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 | [batch-002](batches/batch-002/README.md) | 2026-12-29 | 106 | [10.5281/zenodo.25760107](https://doi.org/10.5281/zenodo.25760107) |
 | [batch-001](batches/batch-001/README.md) | 2026-12-29 | 24 | [10.5281/zenodo.25750348](https://doi.org/10.5281/zenodo.25750348) |
 
-## What happened
+## Changes
 
-- 2026-12-30, batch-006: published, doi 10.5281/zenodo.25777712
-- 2026-12-30, TOI-5582_TIC-392064198, TOI-5504_TIC-95079513, TOI-4318_TIC-311130133: replaced, why says that one test, which is shown and does not decide, is not met
-- 2026-12-30, batch-005: published, doi 10.5281/zenodo.25776163
-- 2026-12-30, TOI-7753_TIC-38579332: replaced, why added earlier doubt notes and measurements for TOI-7753.01, TOI-7753.02
-- 2026-12-30, TOI-7739_TIC-47055436: replaced, why added earlier doubt notes and measurements for TOI-7739.01
-- 2026-12-30, TOI-7710_TIC-261746870: replaced, why added earlier doubt notes and measurements for TOI-7710.01
+No planet has been withdrawn, and no verdict has changed after publication. [CHANGELOG.md](CHANGELOG.md) lists every addition and correction by batch, and each batch is a [release](https://github.com/dlab-anton/validated-exoplanets/releases).
 
 ## How to read it
 
