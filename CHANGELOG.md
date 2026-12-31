@@ -37,7 +37,7 @@ Earlier public pages and records for 34 stars said no refereed paper gave odds, 
 
 </details>
 
-Programs: [9e1af00c678a](programs/9e1af00c678a/README.md).
+Programs: [9e1af00c678a](programs/9e1af00c678a/README.md), [703a616ee960](programs/703a616ee960/README.md).
 
 ## Batch 10 (2026-12-30)
 
