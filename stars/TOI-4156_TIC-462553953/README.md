@@ -6,6 +6,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published TOI-4156.91 on 2026-12-10 ([10.5281/zenodo.25034353](https://doi.org/10.5281/zenodo.25034353), December 2026). Here I measure it again with one program; it is not a new discovery. TOI-4156.91 is a statistically validated planet around TOI-4156 (TIC 462553953), 214 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -18,7 +20,7 @@ I first published TOI-4156.91 on 2026-12-10 ([10.5281/zenodo.25034353](https://d
 
 ## Who found it
 
-- TOI-4156.91 was first listed by the TESS mission's own signal search.
+- TOI-4156.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24.
 
 Other planets of this star are already known: TOI-4156 b, 4.46 days (Lafarga et al. 2026); TOI-4156 c, 12.82 days (Lafarga et al. 2026).
 
@@ -60,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it.
 
+> Updated on 2026-12-31: removed a remark that the scores of Lafarga et al. (2026) do not support.
+
 TOI-6944.01 is a statistically validated planet around TOI-6944 (TIC 421005422), 122 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -40,7 +42,6 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 - TOI-6944.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
 - TOI-6944.01, [Collier and Derfer (2026)](https://auto-fpp.com/): their table flags a problem with the quality of the data.
 - TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.98 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
-- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
 - What I measure for TOI-6944.01: false-positive probability 0.47 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 13.5 sigma (`fpp_01.json`). All rules hold, also those for the source of the light and the odds.
 
 ## Use of AI
@@ -63,4 +64,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: removed a remark that the scores of Lafarga et al. (2026) do not support. Earlier versions remain in the repository log.

@@ -18,7 +18,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | With Gaia published limits (FPP) | 1 % |
 | With all additions (FPP) | 0.5 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
-| The rules say | validated |
+| The rules say | validated, withdrawn |
 
 ## The star
 
@@ -85,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-410150922.91_folded-light.csv](TIC-410150922.91_folded-light.csv), [TIC-410150922.91_transits.csv](TIC-410150922.91_transits.csv): folded light curve and individual transits
 - [TIC-410150922_light-curve-files.csv](TIC-410150922_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: withdrew TIC 410150922.91. Earlier versions remain in the repository log.

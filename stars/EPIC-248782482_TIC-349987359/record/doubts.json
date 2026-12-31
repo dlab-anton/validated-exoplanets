@@ -71,28 +71,6 @@
    "signal": "01",
    "planet": "EPIC 248782482.01",
    "who": {
-    "work": "El-Badry et al. (2021)",
-    "version": "",
-    "date": "",
-    "url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "a second star moves with this one and shares its TESS pixel",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.005432,
-    "sigma": 8.2,
-    "text": "false-positive probability 0.54 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 8.2 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "EPIC 248782482.01",
-   "who": {
     "work": "Lu et al. (2019)",
     "version": "",
     "date": "",
@@ -176,6 +154,36 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "01",
+   "planet": "EPIC 248782482.01",
+   "who": {
+    "work": "El-Badry et al. (2021)",
+    "version": "",
+    "date": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "another star 26 arcseconds away moves with this one",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_01.json",
+    "number": 0.005432,
+    "sigma": 8.2,
+    "text": "false-positive probability 0.54 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 8.2 sigma"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "El-Badry et al. (2021)",
+   "meaning": "a second star moves with this one and shares its TESS pixel",
+   "the_source_says": "the other star is 26.053 arcseconds away; a TESS pixel is 21 arcseconds wide"
   }
  ]
 }

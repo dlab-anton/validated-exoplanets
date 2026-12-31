@@ -8,6 +8,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TOI-5493 (EPIC 211265282, TIC 468979441), 221 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia. I first published TOI-5493.91 in December 2026 (DOI below) and measure it again here with one program; nothing here is a new discovery.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -24,7 +26,7 @@ TOI-5493 (EPIC 211265282, TIC 468979441), 221 parsecs away, has 2 statistically 
 ## Who found it
 
 - TOI-5493.02 was first listed by TESS project on 2022-04-20.
-- TOI-5493.91 was first listed by the TESS mission's own signal search.
+- TOI-5493.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24.
 
 Another planet of this star is already known: TOI-5493 b, 14.56 days (Collier et al. 2026).
 
@@ -77,4 +79,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 6, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

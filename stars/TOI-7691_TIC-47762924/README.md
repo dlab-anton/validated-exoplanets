@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published these 2 planets around TOI-7691 (KIC 12678015, TIC 47762924), 125 parsecs away one by one in December 2026 (DOIs below). Here I measure them again with one program; nothing here is a new discovery. TOI-7691 (KIC 12678015, TIC 47762924), 125 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -19,7 +21,7 @@ I first published these 2 planets around TOI-7691 (KIC 12678015, TIC 47762924), 
 ## Who found it
 
 - TOI-7691.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user montalto on 2022-10-20.
-- TOI-7691.91 was first listed by the TESS mission's own signal search.
+- TOI-7691.91 was not in any public candidate list I searched.
 
 Earlier work was searched on 2026-12-09, before the first publication on 2026-12-10 ([10.5281/zenodo.25039406](https://doi.org/10.5281/zenodo.25039406)).
 
@@ -65,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: corrected what other works say about the signal.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 TOI-1686.01 is a statistically validated planet around TOI-1686 (TIC 102672709), 205 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -68,4 +70,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

@@ -1,10 +1,12 @@
-# TIC 410150922.91: a statistically validated planet, 2.4 Earth radii, 17.9346 days
+# WITHDRAWN: TIC 410150922.91: validation withdrawn, 2.4 Earth radii, 17.9346 days
 
-TIC 410150922.91 is a statistically validated planet around TIC 410150922, 172 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
+> **TIC 410150922.91 was withdrawn on 2026-12-31.** A more precise search now finds a dip outside the transits. Noise alone gives one that strong in only 0.121 percent of searches (29 of 24 thousand). My limit is 0.27 percent. The earlier search, still shown in RULES.md, gave 3.6 percent. Nothing shows that TIC 410150922.91 is a pair of stars. It stays a candidate. Four planets go back to candidate status today: 747 validated planets become 743. The earlier record stays below and nothing was deleted.
+
+I have withdrawn the earlier statistical validation for TIC 410150922, 172 parsecs away, from the Transiting Exoplanet Survey Satellite (TESS); this page keeps the record.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| TIC 410150922.91 | 17.93462 | 2.41 | 2.9 % | 1 % | 0.5 % | validated |
+| TIC 410150922.91 | 17.93462 | 2.41 | 2.9 % | 1 % | 0.5 % | withdrawn |
 
 ![Folded light and single transits of TIC 410150922.91, period 17.93462 days](TIC-410150922.91_transit.svg)
 
@@ -14,20 +16,19 @@ TIC 410150922.91 is a statistically validated planet around TIC 410150922, 172 p
 
 A search of 42 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
-## Why it passes as a planet
+## Why it was previously validated
 
 - Public TESS light curves show 11 repeating dips of TIC 410150922.91 every 17.93462 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.5 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.5 percent. All 24 validation rules passed before withdrawal ([RULES.md](RULES.md)).
 
 ## What is not established
 
-- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- I did not measure a mass. The earlier validation rested on statistics, not dynamical confirmation.
 - This work has not been reviewed by referees for a journal.
 - I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
 - An unseen companion star could still change the planet radius or refute the validation.
-- With public TRICERATOPS alone it would not pass (2.9 %); Gaia's limits on unseen companions bring it down.
 - One external automated catalogue flagged a signal here as doubtful without settling it.
 
 ## What others doubted, and what I found
@@ -42,15 +43,15 @@ A search of 42 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-410150922.json](TIC-410150922.json).
 - Public light-curve file list: [TIC-410150922_light-curve-files.csv](TIC-410150922_light-curve-files.csv).
 - Folded light and transit tables: [TIC-410150922.91_folded-light.csv](TIC-410150922.91_folded-light.csv), [TIC-410150922.91_transits.csv](TIC-410150922.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 410150922, Gaia DR3 and DR4 6384274546824804352, 2MASS J22401203-7012216, WISE J224012.05-701221.8, WISE J224012.06-701221.9.
 - Alternate spellings: TIC-410150922, TIC410150922.
 
@@ -58,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: withdrew TIC 410150922.91. Earlier versions remain in the repository log.

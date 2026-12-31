@@ -8,6 +8,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published HIP 8152 d (TIC 164767175.91) on 2026-12-07 ([10.5281/zenodo.24923376](https://doi.org/10.5281/zenodo.24923376), December 2026). Here I measure it again with one program; it is not a new discovery. TIC 164767175.91 is a statistically validated planet around TIC 164767175, 102 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -20,7 +22,7 @@ I first published HIP 8152 d (TIC 164767175.91) on 2026-12-07 ([10.5281/zenodo.2
 
 ## Who found it
 
-- TIC 164767175.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-08, and as a planet candidate by Raj on 2026-11-22 in Zenodo record 24422473.
+- TIC 164767175.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24, and again by Raj on 2026-11-22 in Zenodo record 24422473.
 
 Other planets of this star are already known: HIP 8152 b, 10.75 days (Akana Murphy et al. 2023); HIP 8152 c, 19.61 days (Akana Murphy et al. 2023).
 
@@ -61,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 6, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

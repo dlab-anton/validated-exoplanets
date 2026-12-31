@@ -6,6 +6,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published these 2 planets around TOI-678 (TIC 294395926), 207 parsecs away one by one in December 2026 (DOIs below). Here I measure them again with one program; nothing here is a new discovery. TOI-678 (TIC 294395926), 207 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -23,7 +25,7 @@ I first published these 2 planets around TOI-678 (TIC 294395926), 207 parsecs aw
 ## Who found it
 
 - TOI-678.01 was first listed by TESS project on 2019-05-06.
-- TOI-678.91 was first listed by the TESS mission's own signal search, and again by eumemic/exoplanets on GitHub on 2026-10-08, and by Fraser on 2026-10-08 in Zenodo record 23249265.
+- TOI-678.91 was first listed by the TESS mission's own signal search, then the Bayesian Exoplanets catalogue on 2026-05-20, and again by Fraser on 2026-10-08 in Zenodo record 23249265.
 
 Earlier work was searched on 2026-12-12, before the first publication on 2026-12-12 ([10.5281/zenodo.25125197](https://doi.org/10.5281/zenodo.25125197)).
 
@@ -70,4 +72,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: removed a remark that the scores of Lafarga et al. (2026) do not support.
+
 TOI-2514 (TIC 317134140), 172 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -43,9 +45,9 @@ A search of 49 public lists and archives on 2026-12-29 found no earlier validati
 
 - TOI-2514.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): odd and even transits seemed unequally deep.
 - TOI-2514.01, [The note of the TESS project on ExoFOP](https://exofop.ipac.caltech.edu/tess/): the signal is weak.
-- TOI-2514.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
 - TOI-2514.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
-- What I measure for TOI-2514.01: false-positive probability 0.45 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 10.5 sigma (`fpp_01.json`). All rules hold, also those for odd and even transits, the source of the light, the strength of the signal and the odds.
+- TOI-2514.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.90 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
+- What I measure for TOI-2514.01: false-positive probability 0.45 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 10.5 sigma (`fpp_01.json`). All rules hold, also those for odd and even transits, the strength of the signal and the odds.
 - TOI-2514.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): odd and even transits seemed unequally deep.
 - TOI-2514.91, [Brown (2026)](https://zenodo.org/records/23297362): the signal stays below the limit of their search, and some dips fall where the telescope was disturbed.
 - TOI-2514.91, [Molina (2026)](https://zenodo.org/records/25058713): their pre-registered sector 109 test gave only a partial result, not a confirmation.
@@ -71,4 +73,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: removed a remark that the scores of Lafarga et al. (2026) do not support. Earlier versions remain in the repository log.

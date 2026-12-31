@@ -27,28 +27,6 @@
    "signal": "01",
    "planet": "TOI-4626.01",
    "who": {
-    "work": "Lafarga et al. (2026)",
-    "version": "",
-    "date": "",
-    "url": "https://zenodo.org/records/19661443"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "their score leaves a chance for two stars that eclipse each other",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.003032,
-    "sigma": 30.77,
-    "text": "false-positive probability 0.3 percent, nearby false-positive probability 7.4e-05 percent, on-target probability 1.0000, signal-to-noise 30.8 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "TOI-4626.01",
-   "who": {
     "work": "Machine-learned rankings of open TESS candidates",
     "version": "",
     "date": "",
@@ -66,6 +44,36 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "01",
+   "planet": "TOI-4626.01",
+   "who": {
+    "work": "Lafarga et al. (2026)",
+    "version": "",
+    "date": "",
+    "url": "https://zenodo.org/records/19661443"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "their row is at another period, 8.74 days, with a score of 0.98 (1 means a planet, 0 a false positive they did not simulate)",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_01.json",
+    "number": 0.003032,
+    "sigma": 30.77,
+    "text": "false-positive probability 0.3 percent, nearby false-positive probability 7.4e-05 percent, on-target probability 1.0000, signal-to-noise 30.8 sigma"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "Lafarga et al. (2026)",
+   "meaning": "their score leaves a chance for two stars that eclipse each other",
+   "the_source_says": "their row, at another period, has only prob_NSFP_mean 0.9787184"
   }
  ]
 }

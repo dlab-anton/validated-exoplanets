@@ -64,7 +64,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 1765 s. With Kepler and K2, planets were validated at this pace | [delSer et al. 2022](https://doi.org/10.1093/mnras/stac3087), sections 2 and 4 |
 | it is smaller than 8 Earth radii | holds | 2.43 Earth radii, with its error up to 2.6 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE 1.06, and nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE 1.06. El-Badry et al. (2021) list another star, 226 arcseconds away, that seems to move with this one; their measure of a chance pair is 1.6, and a likely pair has less than 0.1. Gaia sees it as a star of its own, so it is not the unseen companion that this rule asks about. There is nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
@@ -85,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-201456770.01_folded-light.csv](EPIC-201456770.01_folded-light.csv), [EPIC-201456770.01_transits.csv](EPIC-201456770.01_transits.csv): folded light curve and individual transits
 - [EPIC-201456770_TIC-147684088_light-curve-files.csv](EPIC-201456770_TIC-147684088_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

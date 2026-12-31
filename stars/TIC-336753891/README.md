@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected what other works say about the signal.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 TIC 336753891.91 is a statistically validated planet around TIC 336753891, 372 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -34,7 +36,7 @@ A search of 49 public lists and archives on 2026-12-30 found no earlier validati
 ## What others doubted, and what I found
 
 - TIC 336753891.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
-- TIC 336753891.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
+- TIC 336753891.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): another star 47 arcseconds away moves with this one.
 - What I measure for TIC 336753891.91: false-positive probability 0.4 percent, nearby false-positive probability 0 percent, on-target probability 0.9964, signal-to-noise 9.1 sigma (`fpp_91.json`). All rules hold, also those for the source of the light.
 
 ## Use of AI
@@ -57,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

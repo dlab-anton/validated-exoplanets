@@ -6,6 +6,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published Gliese 12.02 (TIC 52005579.91) on 2026-12-10 ([10.5281/zenodo.25051339](https://doi.org/10.5281/zenodo.25051339), December 2026). Here I measure it again with one program; it is not a new discovery. TIC 52005579.91 is a statistically validated planet around TIC 52005579, 12 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -18,7 +20,7 @@ I first published Gliese 12.02 (TIC 52005579.91) on 2026-12-10 ([10.5281/zenodo.
 
 ## Who found it
 
-- TIC 52005579.91 was first listed by the TESS mission's own signal search.
+- TIC 52005579.91 was not in any public candidate list I searched.
 
 Another planet of this star is already known: Gliese 12 b, 12.76 days (Kuzuhara et al. 2024).
 
@@ -60,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

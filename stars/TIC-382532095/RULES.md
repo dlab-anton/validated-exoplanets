@@ -37,7 +37,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.54 % | the same |
-| without any one of the 22 rules | | the same |
+| without any one of the 23 rules | | the same |
 
 ## All rules
 
@@ -53,6 +53,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.1 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 45.4 per cent of searches, from 13 orbits (9 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 +0.22, permutation p 0.071 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 0.9973, all other stars together 0.0027, from 2 sectors. The likeliest other one is 4931900676731941504, 19.5 arcsec away, with 0.0027; it would need an eclipse of 5.22 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 0.9973, all other stars together 0.0027, from 2 sectors. The likeliest other one is 4931900676731941504, 19.5 arcsec away, with 0.0027; it would need an eclipse of 5.22 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.034 to 2.9 g/cm3, and this one has 1.8 | shown, does not decide |
@@ -62,7 +63,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 5.5e-06 with the neighbours' light counted right (the larger of the two; 5.7e-08 as TRICERATOPS prints it) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 600 s | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), section 4.2 |
 | it is smaller than 8 Earth radii | holds | 2.07 Earth radii, with its error up to 2.2 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE 0.99, and nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE 0.99. El-Badry et al. (2021) list another star, 19 arcseconds away, that moves with this one. Gaia sees it as a star of its own, so it is not the unseen companion that this rule asks about. There is nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
@@ -83,8 +84,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-382532095.91_folded-light.csv](TIC-382532095.91_folded-light.csv), [TIC-382532095.91_transits.csv](TIC-382532095.91_transits.csv): folded light curve and individual transits
 - [TIC-382532095_light-curve-files.csv](TIC-382532095_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

@@ -181,28 +181,6 @@
    "signal": "01",
    "planet": "TOI-7078.01",
    "who": {
-    "work": "El-Badry et al. (2021)",
-    "version": "",
-    "date": "",
-    "url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "a second star moves with this one and shares its TESS pixel",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.006952,
-    "sigma": 18.19,
-    "text": "false-positive probability 0.7 percent, nearby false-positive probability 8.9e-10 percent, on-target probability 0.9925, signal-to-noise 18.2 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "TOI-7078.01",
-   "who": {
     "work": "Edwards (2026)",
     "version": "",
     "date": "",
@@ -242,6 +220,36 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "01",
+   "planet": "TOI-7078.01",
+   "who": {
+    "work": "El-Badry et al. (2021)",
+    "version": "",
+    "date": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "another star 149 arcseconds away seems to move with this one, but by their measure it may be chance (0.67, likely pairs stay below 0.1)",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_01.json",
+    "number": 0.006952,
+    "sigma": 18.19,
+    "text": "false-positive probability 0.7 percent, nearby false-positive probability 8.9e-10 percent, on-target probability 0.9925, signal-to-noise 18.2 sigma"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "El-Badry et al. (2021)",
+   "meaning": "a second star moves with this one and shares its TESS pixel",
+   "the_source_says": "the other star is 149.112 arcseconds away; a TESS pixel is 21 arcseconds wide"
   }
  ]
 }

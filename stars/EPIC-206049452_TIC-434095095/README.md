@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 EPIC 206049452.91 is a statistically validated planet around EPIC 206049452 (TIC 434095095), 161 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -37,6 +39,7 @@ A search of 52 public lists and archives on 2026-12-29 found no earlier validati
 ## What others doubted, and what I found
 
 - EPIC 206049452.91, [Dressing et al. (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJ...836..167D): the infrared spectrum looks like that of a giant star.
+- EPIC 206049452.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
 - What I measure for EPIC 206049452.91: false-positive probability 1.3 percent, nearby false-positive probability 0.00015 percent, on-target probability 0.9983, signal-to-noise 7.0 sigma (`fpp_91.json`). All rules hold, also those for the source of the light.
 
 ## Use of AI
@@ -59,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

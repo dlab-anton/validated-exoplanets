@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: corrected what other works say about the signal.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 TIC 126790589.91 is a statistically validated planet around TIC 126790589, 118 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -40,15 +42,15 @@ A search of 46 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their sector comparison gave a 3.08 mismatch, with no signal in newer data.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the odds of a false alarm came out above the limit.
-- TIC 126790589.91, [transit-trials](https://github.com/derek/transit-trials), [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in sector 62 an unlabelled table showed an unusual 102.3 and 97.7 pair.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in the light taken every two minutes the signal is weak.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in several sectors, their unlabelled light-centre table leaves offset units unclear.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their automated summary names a neighbouring star 26.73 arcseconds away.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): an unlabelled table shows an apparent false-positive chance up to 4.08 per cent.
 - TIC 126790589.91, [macrogrants/skydex](https://github.com/macrogrants/skydex): a star catalogue lists a wide companion about 36.8 arcseconds away.
-- TIC 126790589.91, [transit-trials](https://github.com/derek/transit-trials): a table lists a wide companion 36.8 arcseconds away, with an unclear flag.
 - TIC 126790589.91, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 36.8 arcseconds away.
+- TIC 126790589.91, [transit-trials](https://github.com/derek/transit-trials), [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): another star 37 arcseconds away moves with this one.
+- TIC 126790589.91, [transit-trials](https://github.com/derek/transit-trials): a table lists a wide companion 36.8 arcseconds away, with an unclear flag.
 - What I measure for TIC 126790589.91: false-positive probability 0.33 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 11.3 sigma (`fpp_91.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
 
 ## Use of AI
@@ -71,4 +73,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

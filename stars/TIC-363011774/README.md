@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 TIC 363011774.91 is a statistically validated planet around TIC 363011774, 105 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -38,7 +40,7 @@ A search of 43 public lists and archives on 2026-12-30 found no earlier validati
 
 - TIC 363011774.91, [TESS and Kepler Exoplanet Candidates Catalog](https://zenodo.org/records/25752370), [bapoliss/exoplanet-candidates](https://github.com/bapoliss/exoplanet-candidates): a very faint star 2.5 arcseconds away was not ruled out.
 - TIC 363011774.91, [TESS and Kepler Exoplanet Candidates Catalog](https://zenodo.org/records/25752370), [bapoliss/exoplanet-candidates](https://github.com/bapoliss/exoplanet-candidates): their test gives a false-positive chance of 2.5 per cent.
-- TIC 363011774.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
+- TIC 363011774.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): another star 52 arcseconds away moves with this one.
 - What I measure for TIC 363011774.91: false-positive probability 0.38 percent, nearby false-positive probability 0 percent, on-target probability 0.9996, signal-to-noise 13.5 sigma (`fpp_91.json`). All rules hold, also those for the source of the light.
 
 ## Use of AI
@@ -61,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

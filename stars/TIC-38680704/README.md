@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected what other works say about the signal.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 TIC 38680704, 342 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -40,13 +42,13 @@ A search of 43 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 38680704.92, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): at one of the times a dip should be, none is seen.
 - TIC 38680704.92, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
 - TIC 38680704.92, [Planodia transit search](https://zenodo.org/records/23680647): their search found a weak dip at a shorter period, with a signal-to-noise ratio of 5.88.
-- TIC 38680704.92, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
+- TIC 38680704.92, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): another star 53 arcseconds away moves with this one.
 - What I measure for TIC 38680704.92: false-positive probability 0.15 percent, nearby false-positive probability 0.00012 percent, on-target probability 0.9973, signal-to-noise 14.9 sigma (`fpp_92.json`). All rules hold, also those for the source of the light, the strength of the signal and the period.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in the light taken every two minutes the signal is weak.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): at one of the times a dip should be, none is seen.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the odds of a false alarm came out above the limit.
-- TIC 38680704.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
+- TIC 38680704.91, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): another star 53 arcseconds away moves with this one.
 - What I measure for TIC 38680704.91: false-positive probability 0.28 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 16.0 sigma (`fpp_91.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
 
 ## Use of AI
@@ -69,4 +71,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

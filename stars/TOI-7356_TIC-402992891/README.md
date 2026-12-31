@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published these 2 planets around TOI-7356 (TIC 402992891), 166 parsecs away one by one in December 2026 (DOIs below). Here I measure them again with one program; nothing here is a new discovery. TOI-7356 (TIC 402992891), 166 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -19,7 +21,7 @@ I first published these 2 planets around TOI-7356 (TIC 402992891), 166 parsecs a
 ## Who found it
 
 - TOI-7356.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user eisner on 2022-11-22.
-- TOI-7356.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-08.
+- TOI-7356.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24, and again by eumemic/exoplanets on GitHub on 2026-10-08.
 
 Earlier work was searched on 2026-12-16 before 2026-12-16 ([10.5281/zenodo.25304883](https://doi.org/10.5281/zenodo.25304883)) and 2026-12-20 before 2026-12-21 ([10.5281/zenodo.25490617](https://doi.org/10.5281/zenodo.25490617)).
 
@@ -59,4 +61,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

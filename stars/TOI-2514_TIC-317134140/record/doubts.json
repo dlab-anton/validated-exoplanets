@@ -49,28 +49,6 @@
    "signal": "01",
    "planet": "TOI-2514.01",
    "who": {
-    "work": "Lafarga et al. (2026)",
-    "version": "",
-    "date": "",
-    "url": "https://zenodo.org/records/19661443"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "their score leaves a chance for two stars that eclipse each other",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.004472,
-    "sigma": 10.45,
-    "text": "false-positive probability 0.45 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 10.5 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "TOI-2514.01",
-   "who": {
     "work": "The Bayesian Exoplanets catalogue",
     "version": "",
     "date": "",
@@ -154,6 +132,36 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "01",
+   "planet": "TOI-2514.01",
+   "who": {
+    "work": "Lafarga et al. (2026)",
+    "version": "",
+    "date": "",
+    "url": "https://zenodo.org/records/19661443"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "they give it a score of 0.90 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_01.json",
+    "number": 0.004472,
+    "sigma": 10.45,
+    "text": "false-positive probability 0.45 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 10.5 sigma"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "Lafarga et al. (2026)",
+   "meaning": "their score leaves a chance for two stars that eclipse each other",
+   "the_source_says": "their row has prob_NSFP_mean 0.9034096 and no column on eclipsing stars that leaves such a chance"
   }
  ]
 }

@@ -127,4 +127,4 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

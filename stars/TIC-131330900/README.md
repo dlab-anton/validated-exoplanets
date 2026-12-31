@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: wrote down that the star is listed in a wide pair.
+
 TIC 131330900.01 is a statistically validated planet around TIC 131330900, 228 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -33,6 +35,8 @@ A search of 47 public lists and archives on 2026-12-28 found no earlier validati
 
 ## What others doubted, and what I found
 
+- TIC 131330900.01, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
+- What I measure for TIC 131330900.01: false-positive probability 0.25 percent, nearby false-positive probability 0 percent, on-target probability 0.9993, signal-to-noise 17.6 sigma (`fpp_01.json`). All rules hold, also those for the source of the light.
 - For TIC 131330900.01, [skydex:tic-219329329-transit-candidate](https://github.com/macrogrants/skydex/blob/d02e3552e337/findings/code/tic-219329329-transit-candidate/vetted_s102.csv#L37) (2026-12-23) noted: in sector 102 the dip lay 21.4 arcsec from the star, and a neighbour was closer to it. I measure on-target probability 0.9993, nearby false-positive probability 0 (`planet_01.json; fpp_01.json; blind_r2_pixels.json`). This answers it.
 
 ## Use of AI
@@ -55,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.

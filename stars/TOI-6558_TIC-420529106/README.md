@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: checked candidate listings, known planets and dip descriptions.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TOI-6558 (TIC 420529106), 70 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia. I first published TOI-6558.91 in December 2026 (DOI below) and measure it again here with one program; nothing here is a new discovery.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -20,7 +22,7 @@ TOI-6558 (TIC 420529106), 70 parsecs away, has 2 statistically validated planets
 ## Who found it
 
 - TOI-6558.01 was first listed by TESS project on 2023-07-20.
-- TOI-6558.91 was first listed by eumemic/exoplanets on GitHub and Gilmore on 2026-10-08.
+- TOI-6558.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24, and again by eumemic/exoplanets on GitHub on 2026-10-08, and by Gilmore on 2026-11-09 in Zenodo record 24076497.
 
 A search of 45 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28. Earlier work was searched on 2026-12-06, before the first publication on 2026-12-06 ([10.5281/zenodo.24891547](https://doi.org/10.5281/zenodo.24891547)).
 
@@ -65,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

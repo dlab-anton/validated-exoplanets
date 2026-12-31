@@ -6,6 +6,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TOI-5034 (TIC 306990399), 216 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia. I first published TOI-5034.91 in December 2026 (DOI below) and measure it again here with one program; nothing here is a new discovery.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -22,7 +24,7 @@ TOI-5034 (TIC 306990399), 216 parsecs away, has 2 statistically validated planet
 ## Who found it
 
 - TOI-5034.01 was first listed by TESS project on 2022-01-06.
-- TOI-5034.91 was first listed by the TESS mission's own signal search, Planet Hunters TESS, and eumemic/exoplanets on GitHub on 2026-10-08.
+- TOI-5034.91 was first listed by the TESS mission's own signal search, Planet Hunters TESS, the Bayesian Exoplanets catalogue on 2026-05-20, and eumemic/exoplanets on GitHub on 2026-10-08.
 
 A search of 42 public lists and archives on 2026-12-29 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, DataCite, Semantic Scholar and Gemini did not answer on 2026-12-29. Earlier work was searched on 2026-12-06, before the first publication on 2026-12-06 ([10.5281/zenodo.24891547](https://doi.org/10.5281/zenodo.24891547)).
 
@@ -69,4 +71,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
