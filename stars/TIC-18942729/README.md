@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-30: added known planets from NASA Exoplanet Archive.
 
+> Updated on 2026-12-31: added known planets from NASA Exoplanet Archive.
+
 TIC 18942729.02 is a statistically validated planet around TIC 18942729, 115 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -38,15 +40,15 @@ A search of 49 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-18942729.json](TIC-18942729.json).
 - Public light-curve file list: [TIC-18942729_light-curve-files.csv](TIC-18942729_light-curve-files.csv).
 - Folded light and transit tables: [TIC-18942729.02_folded-light.csv](TIC-18942729.02_folded-light.csv), [TIC-18942729.02_transits.csv](TIC-18942729.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
 - Star identifiers: TIC 18942729, Gaia DR3 and DR4 667224857358269696, 2MASS J07565149+1640396, WISE J075651.58+164038.4, APASS 43527502.
 - Alternate spellings: TIC-18942729, TIC18942729.
 
@@ -54,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.

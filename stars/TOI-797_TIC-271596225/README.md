@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: named refereed odds from published vetting tables.
 
+> Updated on 2026-12-31: added known planets from NASA Exoplanet Archive.
+
 I first published these 2 planets around TOI-797 (TIC 271596225), 56 parsecs away one by one in December 2026 (DOIs below). Here I measure them again with one program; nothing here is a new discovery. TOI-797 (TIC 271596225), 56 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | With the factor for several planets | Status |
@@ -54,15 +56,15 @@ Earlier work was searched on 2026-12-21, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-797_TIC-271596225.json](TOI-797_TIC-271596225.json).
 - Public light-curve file list: [TOI-797_TIC-271596225_light-curve-files.csv](TOI-797_TIC-271596225_light-curve-files.csv).
 - Folded light and transit tables: [TOI-797.02_folded-light.csv](TOI-797.02_folded-light.csv), [TOI-797.02_transits.csv](TOI-797.02_transits.csv), [TOI-797.03_folded-light.csv](TOI-797.03_folded-light.csv), [TOI-797.03_transits.csv](TOI-797.03_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
 - Star identifiers: TOI-797, TIC 271596225, Gaia DR3 and DR4 5262540590756812032, 2MASS J07141480-7436089, WISE J071415.02-743610.4.
 - Alternate spellings: TOI797, TIC-271596225, TIC271596225.
 
@@ -70,4 +72,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.

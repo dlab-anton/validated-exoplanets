@@ -4,7 +4,9 @@ Newest first. Withdrawn planets and changed verdicts stand on top of each batch.
 
 For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/validated-exoplanets/releases). The full record with checksums is [log.jsonl](log.jsonl).
 
-## Since the last batch (2026-12-31)
+## Batch 11 (2026-12-31)
+
+[26 planets](batches/batch-011/README.md) around 23 stars added.
 
 **Withdrawn**
 
@@ -34,6 +36,12 @@ Earlier public pages and records for 34 stars said no refereed paper gave odds, 
 <details><summary>A misread code in a paper corrected (1 star)</summary>
 
 [KOI-4647](stars/KOI-4647_TIC-159300861/README.md)
+
+</details>
+
+<details><summary>Known planets of the star noted (13 stars)</summary>
+
+[TIC 142589416](stars/TIC-142589416/README.md), [TIC 164767175](stars/TIC-164767175/README.md), [TIC 18942729](stars/TIC-18942729/README.md), [TIC 220432308](stars/TIC-220432308/README.md), [TIC 237254473](stars/TIC-237254473/README.md), [TIC 356227008](stars/TIC-356227008/README.md), [TIC 52005579](stars/TIC-52005579/README.md), [TOI-1467](stars/TOI-1467_TIC-240968774/README.md), [TOI-2081](stars/TOI-2081_TIC-321669174/README.md), [TOI-4156](stars/TOI-4156_TIC-462553953/README.md), [TOI-4567](stars/TOI-4567_TIC-307849973/README.md), [TOI-5493](stars/TOI-5493_TIC-468979441/README.md), [TOI-797](stars/TOI-797_TIC-271596225/README.md)
 
 </details>
 
