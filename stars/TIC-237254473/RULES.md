@@ -89,4 +89,4 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

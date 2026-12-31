@@ -126,4 +126,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 11.0.0, updated 2026-12-31: recorded DOI 10.5281/zenodo.25821100 for batch-011. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 11.0.0, updated 2026-12-31: replaced TOI-1892_TIC-63698669. Earlier versions remain in [log.jsonl](log.jsonl).

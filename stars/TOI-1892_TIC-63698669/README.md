@@ -1,5 +1,7 @@
 # TOI-1892.92: a statistically validated planet, 3.2 Earth radii, 29.3502 days (TIC 63698669)
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TOI-1892.92 is a statistically validated planet around TOI-1892 (TIC 63698669), 97 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -10,7 +12,7 @@ TOI-1892.92 is a statistically validated planet around TOI-1892 (TIC 63698669), 
 
 ## Who found it
 
-- TOI-1892.92 was not in any public candidate list I searched.
+- TOI-1892.92 was first listed by eumemic/exoplanets on GitHub on 2026-10-08, and as a planet candidate by Tarr and co-authors on 2026-12-17.
 
 A search of 50 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -38,15 +40,15 @@ A search of 50 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1892_TIC-63698669.json](TOI-1892_TIC-63698669.json).
 - Public light-curve file list: [TOI-1892_TIC-63698669_light-curve-files.csv](TOI-1892_TIC-63698669_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1892.92_folded-light.csv](TOI-1892.92_folded-light.csv), [TOI-1892.92_transits.csv](TOI-1892.92_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
 - Star identifiers: TOI-1892, TIC 63698669, Gaia DR3 and DR4 2315199685663097984, 2MASS J00203958-3359038, WISE J002039.65-335904.0.
 - Alternate spellings: TOI1892, TIC-63698669, TIC63698669.
 
@@ -54,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

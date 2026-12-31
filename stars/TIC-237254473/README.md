@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: added known planets from NASA Exoplanet Archive.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TIC 237254473.91 is a statistically validated planet around TIC 237254473, 399 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -12,7 +14,7 @@ TIC 237254473.91 is a statistically validated planet around TIC 237254473, 399 p
 
 ## Who found it
 
-- TIC 237254473.91 was not in any public candidate list I searched.
+- TIC 237254473.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09.
 
 Another planet of this star is already known: TIC 237254473 b, 10.12 days (Hotnisky et al. 2026).
 
@@ -63,4 +65,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

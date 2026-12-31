@@ -139,8 +139,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-350861890.92_folded-light.csv](TIC-350861890.92_folded-light.csv), [TIC-350861890.92_transits.csv](TIC-350861890.92_transits.csv): folded light curve and individual transits
 - [TIC-350861890_light-curve-files.csv](TIC-350861890_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
