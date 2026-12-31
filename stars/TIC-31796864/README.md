@@ -1,5 +1,7 @@
 # TIC 31796864.01: a statistically validated planet, 1.4 Earth radii, 0.8188 days
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TIC 31796864.01 is a statistically validated planet around TIC 31796864, 146 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -10,16 +12,16 @@ TIC 31796864.01 is a statistically validated planet around TIC 31796864, 146 par
 
 ## Who found it
 
-- TIC 31796864.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
+- TIC 31796864.01 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413, and again by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
 
 A search of 41 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 5 earlier works for this signal, notably [Lafarga et al. 2026 (zenodo:19661442)](https://zenodo.org/records/19661443), [github:derek/transit-trials](https://github.com/derek/transit-trials/tree/82065dddd2d5), and found no prior validation.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 475 repeating dips of TIC 31796864.01 every 0.81882 days.
-- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets (exam 3 (TESS)), 0 of 941 recovered periods were wrong.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -38,15 +40,15 @@ A search of 41 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ec5abc8efd5e/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-31796864.json](TIC-31796864.json).
 - Public light-curve file list: [TIC-31796864_light-curve-files.csv](TIC-31796864_light-curve-files.csv).
 - Folded light and transit tables: [TIC-31796864.01_folded-light.csv](TIC-31796864.01_folded-light.csv), [TIC-31796864.01_transits.csv](TIC-31796864.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ec5abc8efd5e/src/astronomy/again.py) (`python3 ../../programs/ec5abc8efd5e/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ec5abc8efd5e/src/astronomy/twice.py --odds .` (or [twice](../../programs/ec5abc8efd5e/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 31796864, Gaia DR3 and DR4 4670558376400452608, 2MASS J03224092-6805113, WISE J032240.82-680512.3, APASS 33086491.
 - Alternate spellings: TIC-31796864, TIC31796864.
 
@@ -54,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 1 planet. Earlier versions remain in the repository log and under their Zenodo DOIs.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

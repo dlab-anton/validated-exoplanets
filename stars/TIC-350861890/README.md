@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TIC 350861890, 197 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -17,7 +19,7 @@ TIC 350861890, 197 parsecs away, has 2 statistically validated planets, tested w
 
 ## Who found it
 
-- TIC 350861890.91 was first listed by Gilmore in Zenodo record 23827668 on 2026-10-31.
+- TIC 350861890.91 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413, and again by Gilmore in Zenodo record 23827668 on 2026-10-31.
 - TIC 350861890.92 was first listed by AClaybrook/tess-planet-candidates on GitHub on 2026-12-13.
 
 A search of 42 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
@@ -68,4 +70,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

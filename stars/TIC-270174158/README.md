@@ -1,5 +1,7 @@
 # TIC 270174158.01: a statistically validated planet, 2.0 Earth radii, 8.7284 days
 
+> Updated on 2026-12-31: added what my own search for a second eclipse found.
+
 TIC 270174158.01 is a statistically validated planet around TIC 270174158, 145 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -33,6 +35,7 @@ A search of 40 public lists and archives on 2026-12-28 found no earlier validati
 
 - TIC 270174158.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 3.1 per cent that the light is lost on a nearby star.
 - What I measure for TIC 270174158.01: false-positive probability 0.61 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 13.1 sigma (`fpp_01.json`). All rules hold, also those for the source of the light.
+- For TIC 270174158.01, my own search for a second eclipse noted: its best dip lies halfway between the transits, at half the transit's length. I measure 4.2 sigma for this dip. Noise alone gives one that strong in 1.1 percent of searches; the rule asks for at least 0.27 percent, so it holds (`planet_01.json`). This answers it.
 
 ## Use of AI
 
@@ -54,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: added what my own search for a second eclipse found. Earlier versions remain in the repository log.

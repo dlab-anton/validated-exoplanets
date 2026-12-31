@@ -37,7 +37,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 1.1 % | the same |
-| without any one of the 23 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -54,6 +54,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | odd and even transits are equally deep | holds | 2.0 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | the times of odd and even transits fit one period | holds | the even ones come 1.5 minutes earlier than halfway between the odd ones, 0.8 sigma | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 11.5 per cent of searches, from 499 orbits (467 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.21, permutation p 0.85 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 3.7e-09, from 13 sectors. The likeliest other one is 4670558303385386880, 55.3 arcsec away, with 3.7e-09; it would need an eclipse of 50.1 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 3.7e-09, from 13 sectors. The likeliest other one is 4670558303385386880, 55.3 arcsec away, with 3.7e-09; it would need an eclipse of 50.1 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.25 to 4.9 g/cm3, and this one has 3.7 | shown, does not decide |
@@ -84,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-31796864.01_folded-light.csv](TIC-31796864.01_folded-light.csv), [TIC-31796864.01_transits.csv](TIC-31796864.01_transits.csv): folded light curve and individual transits
 - [TIC-31796864_light-curve-files.csv](TIC-31796864_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/ec5abc8efd5e/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 1 planet. Earlier versions remain in the repository log and under their Zenodo DOIs.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

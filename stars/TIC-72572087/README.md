@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TIC 72572087.91 is a statistically validated planet around TIC 72572087, 91 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -12,7 +14,7 @@ TIC 72572087.91 is a statistically validated planet around TIC 72572087, 91 pars
 
 ## Who found it
 
-- TIC 72572087.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-08.
+- TIC 72572087.91 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413.
 
 A search of 52 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -36,15 +38,15 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-72572087.json](TIC-72572087.json).
 - Public light-curve file list: [TIC-72572087_light-curve-files.csv](TIC-72572087_light-curve-files.csv).
 - Folded light and transit tables: [TIC-72572087.91_folded-light.csv](TIC-72572087.91_folded-light.csv), [TIC-72572087.91_transits.csv](TIC-72572087.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 72572087, Gaia DR3 and DR4 6177110377010522112, 2MASS J13522607-2833045, WISE J135226.07-283304.0, APASS 14423904.
 - Alternate spellings: TIC-72572087, TIC72572087.
 
@@ -52,4 +54,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

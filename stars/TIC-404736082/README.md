@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 I first published these 2 planets around TIC 404736082, 157 parsecs away one by one in December 2026 (DOIs below). Here I measure them again with one program; nothing here is a new discovery. TIC 404736082, 157 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -18,7 +20,7 @@ I first published these 2 planets around TIC 404736082, 157 parsecs away one by 
 
 ## Who found it
 
-- TIC 404736082.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
+- TIC 404736082.01 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413, and again by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
 - TIC 404736082.91 was first listed by Lafarga and co-authors and Salinas and co-authors, as unlinked dips on 2026-03-25.
 
 Earlier work was searched on 2026-12-10, before the first publication on 2026-12-11 ([10.5281/zenodo.25075178](https://doi.org/10.5281/zenodo.25075178)).
@@ -58,4 +60,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
