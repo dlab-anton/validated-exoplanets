@@ -45,7 +45,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with half the background stars | 0.35 % | the same |
 | with twice the background stars | 0.37 % | the same |
 | with larger errors and twice the background stars together | 0.4 % | the same |
-| without any one of the 23 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -62,6 +62,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | odd and even transits are equally deep | holds | 0.1 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | the times of odd and even transits fit one period | holds | the even ones come 1.7 minutes later than halfway between the odd ones, 0.6 sigma | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 41.5 per cent of searches, from 76 orbits (63 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.07, permutation p 0.57 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 2.1e-14, from 3 sectors. The likeliest other one is 5739980597171784832, 227.6 arcsec away, with 2.1e-14; it would need an eclipse of 2.52 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 2.1e-14, from 3 sectors. The likeliest other one is 5739980597171784832, 227.6 arcsec away, with 2.1e-14; it would need an eclipse of 2.52 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.13 to 4.9 g/cm3, and this one has 3.4 | shown, does not decide |
@@ -92,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-7739.01_folded-light.csv](TOI-7739.01_folded-light.csv), [TOI-7739.01_transits.csv](TOI-7739.01_transits.csv): folded light curve and individual transits
 - [TOI-7739_TIC-47055436_light-curve-files.csv](TOI-7739_TIC-47055436_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-7739.01. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

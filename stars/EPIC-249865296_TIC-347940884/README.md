@@ -1,5 +1,7 @@
 # EPIC 249865296.01: a statistically validated planet, 5.9 Earth radii, 28.8887 days (TIC 347940884)
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 EPIC 249865296.01 is a statistically validated planet around EPIC 249865296 (TIC 347940884), 555 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -10,7 +12,7 @@ EPIC 249865296.01 is a statistically validated planet around EPIC 249865296 (TIC
 
 ## Who found it
 
-- EPIC 249865296.01 was first listed by Zink et al. 2021.
+- EPIC 249865296.01 was first listed by Dattilo et al. 2019.
 
 A search of 51 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -55,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

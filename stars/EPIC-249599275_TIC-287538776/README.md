@@ -1,5 +1,7 @@
 # EPIC 249599275.01: a statistically validated planet, 2.3 Earth radii, 11.2926 days (TIC 287538776)
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 EPIC 249599275.01 is a statistically validated planet around EPIC 249599275 (TIC 287538776), 411 parsecs away, tested with public data from K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -10,7 +12,7 @@ EPIC 249599275.01 is a statistically validated planet around EPIC 249599275 (TIC
 
 ## Who found it
 
-- EPIC 249599275.01 was first listed by Zink et al. 2021.
+- EPIC 249599275.01 was first listed by Dattilo et al. 2019.
 
 A search of 51 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 2026-12-30.
 
@@ -39,15 +41,15 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-249599275_TIC-287538776.json](EPIC-249599275_TIC-287538776.json).
 - Public light-curve file list: [EPIC-249599275_TIC-287538776_light-curve-files.csv](EPIC-249599275_TIC-287538776_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-249599275.01_folded-light.csv](EPIC-249599275.01_folded-light.csv), [EPIC-249599275.01_transits.csv](EPIC-249599275.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
 - Star identifiers: EPIC 249599275, TIC 287538776, Gaia DR3 and DR4 6241855772049650944, 2MASS J15450592-2030466, WISE J154505.92-203046.6.
 - Alternate spellings: EPIC-249599275, EPIC249599275, TIC-287538776, TIC287538776.
 
@@ -55,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

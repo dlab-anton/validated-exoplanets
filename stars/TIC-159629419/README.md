@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TIC 159629419.91 is a statistically validated planet around TIC 159629419, 138 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -12,7 +14,7 @@ TIC 159629419.91 is a statistically validated planet around TIC 159629419, 138 p
 
 ## Who found it
 
-- TIC 159629419.91 was first listed by the TESS mission's own signal search, and again by Lafarga and co-authors on 2026-03-25 in Zenodo record 19661443.
+- TIC 159629419.91 was first listed by the TESS mission's own signal search, and again by Martinho and Rimer on 2026-01-23 in Zenodo record 18355195.
 
 A search of 49 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -61,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

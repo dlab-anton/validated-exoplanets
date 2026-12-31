@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected which telescope recorded the dips.
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 EPIC 246061904 (TIC 404225518), 308 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -15,7 +17,7 @@ EPIC 246061904 (TIC 404225518), 308 parsecs away, has 2 statistically validated 
 
 ## Who found it
 
-- EPIC 246061904.01 was first listed by Zink et al. 2021.
+- EPIC 246061904.01 was first listed by Dattilo et al. 2019.
 - EPIC 246061904.91 was not in any public candidate list I searched.
 
 A search of 52 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
@@ -48,15 +50,15 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-246061904_TIC-404225518.json](EPIC-246061904_TIC-404225518.json).
 - Public light-curve file list: [EPIC-246061904_TIC-404225518_light-curve-files.csv](EPIC-246061904_TIC-404225518_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-246061904.01_folded-light.csv](EPIC-246061904.01_folded-light.csv), [EPIC-246061904.01_transits.csv](EPIC-246061904.01_transits.csv), [EPIC-246061904.91_folded-light.csv](EPIC-246061904.91_folded-light.csv), [EPIC-246061904.91_transits.csv](EPIC-246061904.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
 - Star identifiers: EPIC 246061904, TIC 404225518, Gaia DR3 and DR4 2607472175796097920, 2MASS J23041014-0758567, WISE J230410.17-075856.9.
 - Alternate spellings: EPIC-246061904, EPIC246061904, TIC-404225518, TIC404225518.
 
@@ -64,4 +66,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.

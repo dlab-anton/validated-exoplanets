@@ -1,5 +1,7 @@
 # TOI-7822.01: a statistically validated planet, 5.1 Earth radii, 4.4981 days (TIC 146320244)
 
+> Updated on 2026-12-31: corrected who listed the signal first.
+
 TOI-7822.01 is a statistically validated planet around TOI-7822 (TIC 146320244), 196 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -10,7 +12,7 @@ TOI-7822.01 is a statistically validated planet around TOI-7822 (TIC 146320244),
 
 ## Who found it
 
-- TOI-7822.01 was first listed by TESS project on 2026-06-04.
+- TOI-7822.01 was first listed by Lafarga and co-authors in Zenodo record 19661443 on 2026-03-25.
 
 A search of 46 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28.
 
@@ -19,7 +21,7 @@ A search of 46 public lists and archives on 2026-12-28 found no earlier validati
 - Public TESS light curves show 32 repeating dips of TOI-7822.01 every 4.49814 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.27 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.27 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -43,15 +45,15 @@ A search of 46 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/a1a6b6ba93c0/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-7822_TIC-146320244.json](TOI-7822_TIC-146320244.json).
 - Public light-curve file list: [TOI-7822_TIC-146320244_light-curve-files.csv](TOI-7822_TIC-146320244_light-curve-files.csv).
 - Folded light and transit tables: [TOI-7822.01_folded-light.csv](TOI-7822.01_folded-light.csv), [TOI-7822.01_transits.csv](TOI-7822.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/a1a6b6ba93c0/src/astronomy/again.py) (`python3 ../../programs/a1a6b6ba93c0/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/a1a6b6ba93c0/src/astronomy/twice.py --odds .` (or [twice](../../programs/a1a6b6ba93c0/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
 - Star identifiers: TOI-7822, TIC 146320244, Gaia DR3 and DR4 5368194862093264384, 2MASS J10335240-4241580, WISE J103352.34-424158.0.
 - Alternate spellings: TOI7822, TIC-146320244, TIC146320244.
 
@@ -59,4 +61,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
