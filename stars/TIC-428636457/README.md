@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it.
+
 TIC 428636457.91 is a statistically validated planet around TIC 428636457, 251 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -37,7 +39,7 @@ A search of 50 public lists and archives on 2026-12-30 found no earlier validati
 ## What others doubted, and what I found
 
 - TIC 428636457.91, [TESS and Kepler Exoplanet Candidates Catalog](https://zenodo.org/records/25752370), [bapoliss/exoplanet-candidates](https://github.com/bapoliss/exoplanet-candidates): an unvetted signal with a 1.6 per cent false-positive chance and no sharp image.
-- TIC 428636457.91, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their undefined 0.9973 score could be a false-positive chance or a passing non-systematic one.
+- TIC 428636457.91, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.997 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
 - What I measure for TIC 428636457.91: false-positive probability 0.9 percent, nearby false-positive probability 0 percent, on-target probability 0.8898, signal-to-noise 12.3 sigma (`fpp_91.json`). All rules hold, also those for the odds.
 
 ## Use of AI
@@ -60,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.

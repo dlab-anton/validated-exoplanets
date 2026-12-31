@@ -1,5 +1,7 @@
 # TIC 115348968.91: a statistically validated planet, 1.9 Earth radii, 3.2777 days
 
+> Updated on 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it.
+
 TIC 115348968.91 is a statistically validated planet around TIC 115348968, 141 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -33,10 +35,10 @@ A search of 49 public lists and archives on 2026-12-30 found no earlier validati
 
 ## What others doubted, and what I found
 
-- TIC 115348968.91, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 2.0 per cent that the light is lost on a nearby star.
 - TIC 115348968.91, [Benoit (2026)](https://zenodo.org/records/24664671): the Gaia radial-velocity statistics disagree, and no measurement reaches the planet.
 - TIC 115348968.91, [Claybrook (2026)](https://zenodo.org/records/25648885): the odds of a false alarm came out above the limit.
-- What I measure for TIC 115348968.91: false-positive probability 0.84 percent, nearby false-positive probability 0 percent, on-target probability 0.9998, signal-to-noise 8.6 sigma (`fpp_91.json`). All rules hold, also those for the source of the light, the odds and a heavy companion.
+- TIC 115348968.91, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.98 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
+- What I measure for TIC 115348968.91: false-positive probability 0.84 percent, nearby false-positive probability 0 percent, on-target probability 0.9998, signal-to-noise 8.6 sigma (`fpp_91.json`). All rules hold, also those for the odds and a heavy companion.
 
 ## Use of AI
 
@@ -58,4 +60,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.

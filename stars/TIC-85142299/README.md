@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected what other works say about the signal.
 
+> Updated on 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it.
+
 TIC 85142299.01 is a statistically validated planet around TIC 85142299, 410 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -33,7 +35,8 @@ A search of 47 public lists and archives on 2026-12-28 found no earlier validati
 
 ## What others doubted, and what I found
 
-- TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 1.2 per cent that the light is lost on a nearby star.
+- TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.99 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
+- TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 36 per cent that the light is lost on a nearby star.
 - TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
 - What I measure for TIC 85142299.01: false-positive probability 0.54 percent, nearby false-positive probability 0 percent, on-target probability 0.9130, signal-to-noise 12.6 sigma (`fpp_01.json`). All rules hold, also those for the source of the light and the odds.
 
@@ -57,4 +60,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.

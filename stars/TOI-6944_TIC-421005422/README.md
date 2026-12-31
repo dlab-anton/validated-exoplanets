@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected what other works say about the signal.
 
+> Updated on 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it.
+
 TOI-6944.01 is a statistically validated planet around TOI-6944 (TIC 421005422), 122 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -37,10 +39,9 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 - TOI-6944.01, [ad_astra](https://github.com/mariyaholic/ad_astra): an automated check came to no result or did not find the signal again.
 - TOI-6944.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
 - TOI-6944.01, [Collier and Derfer (2026)](https://auto-fpp.com/): their table flags a problem with the quality of the data.
-- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 2.4 per cent that the light is lost on a nearby star.
+- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.98 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
 - TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
-- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their search gave a 98 per cent chance of a false alarm from a nearby star.
-- What I measure for TOI-6944.01: false-positive probability 0.47 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 13.5 sigma (`fpp_01.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
+- What I measure for TOI-6944.01: false-positive probability 0.47 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 13.5 sigma (`fpp_01.json`). All rules hold, also those for the source of the light and the odds.
 
 ## Use of AI
 
@@ -62,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.

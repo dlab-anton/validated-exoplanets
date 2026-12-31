@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it.
+
 TIC 402358350.91 is a statistically validated planet around TIC 402358350, 117 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -40,8 +42,8 @@ A search of 50 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 402358350.91, [Claybrook (2026)](https://zenodo.org/records/25648885): the odds of a false alarm came out above the limit.
 - TIC 402358350.91, [Claybrook (2026)](https://zenodo.org/records/25648885), [Planet Candidates](https://zenodo.org/records/25737370), [AClaybrook/tess-planet-candidates](https://github.com/AClaybrook/tess-planet-candidates): their automated check gives a 1.535 per cent chance of a false alarm.
 - TIC 402358350.91, [Claybrook (2026)](https://zenodo.org/records/25560509): their automated check gives a 1.18 per cent chance of a false alarm.
-- TIC 402358350.91, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 0.09 per cent that the light is lost on a nearby star.
-- What I measure for TIC 402358350.91: false-positive probability 0.2 percent, nearby false-positive probability 1.3e-05 percent, on-target probability 0.9545, signal-to-noise 14.8 sigma (`fpp_91.json`). All rules hold, also those for the source of the light and the odds.
+- TIC 402358350.91, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they give it a score of 0.999 on a scale where 1 means a planet and 0 a false positive of the kind they did not simulate.
+- What I measure for TIC 402358350.91: false-positive probability 0.2 percent, nearby false-positive probability 1.3e-05 percent, on-target probability 0.9545, signal-to-noise 14.8 sigma (`fpp_91.json`). All rules hold, also those for the odds.
 
 ## Use of AI
 
@@ -63,4 +65,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.
