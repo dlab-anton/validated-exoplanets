@@ -1,0 +1,3 @@
+#!/bin/bash
+# What is this signal? Fixed rules decide, from the record alone
+exec python3 -IBS "$(dirname -- "$(realpath -- "$0")")/../src/astronomy/verdict.py" "$@"

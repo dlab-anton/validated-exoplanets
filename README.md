@@ -1,31 +1,71 @@
 # Statistically validated exoplanets from the public light of TESS, Kepler and K2
 
-Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 743 statistically validated planets around 659 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
+Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 768 statistically validated planets around 683 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
 
 ![Catalogue overview: all validated planets](overview.svg)
 
-For scale: on 31 December 2026, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 743 planets here are not among them; their number equals 11.5 % of that total.
+## At a glance
 
-## Batch 12
+| Item | Value |
+|---|---|
+| Validated planets | 768 around 683 stars |
+| Periods | 0.53032 to 355.85498 days |
+| Radii | 0.70 to 7.57 Earth radii |
+| Interactive table | [planets.html](planets.html) (searchable by planet and star name) |
+| Machine table | `planets.csv` |
+
+## Batch 13 (10 lowest false-positive probability)
 
 | Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
 |---|---|---|---|---|---|
-| [KOI-3495.01](stars/KOI-3495_TIC-271773671/README.md) | TIC 271773671 | 17.60637 | 1.58 | 0.87 % | validated |
-| [TIC 115348968.91](stars/TIC-115348968/README.md) | TIC 115348968 | 3.27771 | 1.93 | 0.84 % | validated |
-| [TIC 130708308.92](stars/TIC-130708308/README.md) | TIC 130708308 | 18.85175 | 2.88 | 0.88 % | validated |
-| [TIC 137499615.92](stars/TIC-137499615/README.md) | TIC 137499615 | 0.99191 | 1.54 | 0.67 % | validated |
-| [TIC 160584310.71](stars/TIC-160584310/README.md) | TIC 160584310 | 12.85199 | 1.45 | 0.86 % | validated |
-| [TIC 234502181.91](stars/TIC-234502181/README.md) | TIC 234502181 | 16.30210 | 2.21 | 1 % | validated |
-| [TIC 270174158.01](stars/TIC-270174158/README.md) | TIC 270174158 | 8.72836 | 2.02 | 0.61 % | validated |
-| [TIC 302281529.91](stars/TIC-302281529/README.md) | TIC 302281529 | 18.24470 | 3.48 | 0.45 % | validated |
-| [TIC 345396221.91](stars/TIC-345396221/README.md) | TIC 345396221 | 7.30421 | 3.67 | 0.61 % | validated |
-| [TIC 439360142.91](stars/TIC-439360142/README.md) | TIC 439360142 | 5.94614 | 2.59 | 0.69 % | validated |
-| [TIC 76423028.91](stars/TIC-76423028/README.md) | TIC 76423028 | 15.28591 | 3.68 | 0.37 % | validated |
+| [KOI-4834.01](stars/KOI-4834_TIC-63009976/README.md) | TIC 63009976 | 3.74110 | 1.32 | 0.018 % | validated |
+| [TIC 29778632.93](stars/TIC-29778632/README.md) | TIC 29778632 | 9.69944 | 2.72 | 0.097 % | validated |
+| [TIC 302377820.91](stars/TIC-302377820/README.md) | TIC 302377820 | 29.92428 | 3.86 | 0.13 % | validated |
+| [TIC 441565696.91](stars/TIC-441565696/README.md) | TIC 441565696 | 22.84060 | 3.90 | 0.15 % | validated |
+| [KOI-5149.01](stars/KOI-5149_TIC-138641842/README.md) | TIC 138641842 | 43.68193 | 3.39 | 0.16 % | validated |
+| [TIC 29778632.91](stars/TIC-29778632/README.md) | TIC 29778632 | 25.62943 | 4.36 | 0.18 % | validated |
+| [TIC 288953213.01](stars/TIC-288953213/README.md) | TIC 288953213 | 2.23251 | 2.82 | 0.21 % | validated |
+| [EPIC 246362870.01](stars/EPIC-246362870_TIC-38270198/README.md) | TIC 38270198 | 4.03833 | 2.73 | 0.41 % | validated |
+| [TIC 468226442.91](stars/TIC-468226442/README.md) | TIC 468226442 | 4.39449 | 4.31 | 0.52 % | validated |
+| [EPIC 246261316.01](stars/EPIC-246261316_TIC-398573061/README.md) | TIC 398573061 | 4.69584 | 2.55 | 0.53 % | validated |
+
+<details><summary>All 25 planets in Batch 13 (all planet and star names)</summary>
+
+| Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
+|---|---|---|---|---|---|
+| [EPIC 201541160.01](stars/EPIC-201541160_TIC-281731331/README.md) | TIC 281731331 | 15.69449 | 1.99 | 1 % | validated |
+| [EPIC 220556827.01](stars/EPIC-220556827_TIC-406410644/README.md) | TIC 406410644 | 6.53075 | 2.74 | 0.57 % | validated |
+| [EPIC 220663602.01](stars/EPIC-220663602_TIC-257815127/README.md) | TIC 257815127 | 6.40720 | 1.38 | 0.99 % | validated |
+| [EPIC 246178445.01](stars/EPIC-246178445_TIC-278965554/README.md) | TIC 278965554 | 6.39680 | 1.53 | 0.58 % | validated |
+| [EPIC 246261316.01](stars/EPIC-246261316_TIC-398573061/README.md) | TIC 398573061 | 4.69584 | 2.55 | 0.53 % | validated |
+| [EPIC 246356732.01](stars/EPIC-246356732_TIC-301138749/README.md) | TIC 301138749 | 13.91329 | 2.39 | 1 % | validated |
+| [EPIC 246362870.01](stars/EPIC-246362870_TIC-38270198/README.md) | TIC 38270198 | 4.03833 | 2.73 | 0.41 % | validated |
+| [EPIC 247063356.01](stars/EPIC-247063356_TIC-68576786/README.md) | TIC 68576786 | 9.70490 | 2.53 | 0.95 % | validated |
+| [EPIC 247396991.01](stars/EPIC-247396991_TIC-18482620/README.md) | TIC 18482620 | 14.61834 | 2.21 | 0.83 % | validated |
+| [KOI-4663.01](stars/KOI-4663_TIC-158555998/README.md) | TIC 158555998 | 5.65684 | 1.16 | 0.93 % | validated |
+| [KOI-4686.01](stars/KOI-4686_TIC-171506211/README.md) | TIC 171506211 | 11.83049 | 1.27 | 0.79 % | validated |
+| [KOI-4776.01](stars/KOI-4776_TIC-268824746/README.md) | TIC 268824746 | 7.58615 | 1.33 | 0.74 % | validated |
+| [KOI-4834.01](stars/KOI-4834_TIC-63009976/README.md) | TIC 63009976 | 3.74110 | 1.32 | 0.018 % | validated |
+| [KOI-4856.01](stars/KOI-4856_TIC-272495993/README.md) | TIC 272495993 | 147.38781 | 2.80 | 1 % | validated |
+| [KOI-5149.01](stars/KOI-5149_TIC-138641842/README.md) | TIC 138641842 | 43.68193 | 3.39 | 0.16 % | validated |
+| [TIC 263015303.91](stars/TIC-263015303/README.md) | TIC 263015303 | 4.67022 | 2.58 | 0.61 % | validated |
+| [TIC 288953213.01](stars/TIC-288953213/README.md) | TIC 288953213 | 2.23251 | 2.82 | 0.21 % | validated |
+| [TIC 29778632.91](stars/TIC-29778632/README.md) | TIC 29778632 | 25.62943 | 4.36 | 0.18 % | validated |
+| [TIC 29778632.93](stars/TIC-29778632/README.md) | TIC 29778632 | 9.69944 | 2.72 | 0.097 % | validated |
+| [TIC 302377820.91](stars/TIC-302377820/README.md) | TIC 302377820 | 29.92428 | 3.86 | 0.13 % | validated |
+| [TIC 334735936.91](stars/TIC-334735936/README.md) | TIC 334735936 | 7.87151 | 5.70 | 1.1 % | validated |
+| [TIC 441565696.91](stars/TIC-441565696/README.md) | TIC 441565696 | 22.84060 | 3.90 | 0.15 % | validated |
+| [TIC 468226442.91](stars/TIC-468226442/README.md) | TIC 468226442 | 4.39449 | 4.31 | 0.52 % | validated |
+| [TOI-5548.01](stars/TOI-5548_TIC-155012162/README.md) | TIC 155012162 | 18.97417 | 2.80 | 1.1 % | validated |
+| [TOI-6899.01](stars/TOI-6899_TIC-139879080/README.md) | TIC 139879080 | 2.86263 | 1.18 | 0.81 % | validated |
+
+</details>
 
 ## All batches
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
+| [batch-013](batches/batch-013/README.md) | 2026-12-31 | 25 | not yet |
 | [batch-012](batches/batch-012/README.md) | 2026-12-31 | 11 | [10.5281/zenodo.25833640](https://doi.org/10.5281/zenodo.25833640) |
 | [batch-011](batches/batch-011/README.md) | 2026-12-31 | 26 | [10.5281/zenodo.25821100](https://doi.org/10.5281/zenodo.25821100) |
 | [batch-010](batches/batch-010/README.md) | 2026-12-30 | 114 | [10.5281/zenodo.25796517](https://doi.org/10.5281/zenodo.25796517) |
@@ -60,7 +100,7 @@ Planets whose validation I withdrew stay listed and say WITHDRAWN in their first
 
 Each star has a folder under `stars/` with a short summary (`README.md`), a transit plot, and the full rules table (`RULES.md`).
 
-Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 179 of the 743 planets pass both limits. Another 56 pass once pixel images exclude neighbouring stars. The other 508 also need Gaia's limits on unseen companions. 103 of these 743 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
+Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 186 of the 768 planets pass both limits. Another 57 pass once pixel images exclude neighbouring stars. The other 525 also need Gaia's limits on unseen companions. 109 of these 768 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
 I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP). Signals still under review are omitted, and omission does not mean a signal is false.
 For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lists all planets, and `stars/STAR/STAR.json` holds each star's full record.
 
@@ -89,4 +129,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 12.0.0, updated 2026-12-31: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 13.0.0, updated 2026-12-31: froze batch-013 (25 validated). Earlier versions remain in [log.jsonl](log.jsonl).

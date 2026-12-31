@@ -1,0 +1,329 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-31T07:30:53Z",
+   "seconds": 4.1,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-31T07:30:52Z",
+   "seconds": 3.2,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 0 CTOIs, 1 sets of values of a planet, 3 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 1"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, EPIC 247063356.01",
+   "state": "NOT DONE",
+   "why": "no list gives its duration"
+  }
+ ],
+ "archive": {
+  "listings": [
+   {
+    "name": "EPIC 247063356.01",
+    "by": "NASA Exoplanet Archive, k2pandc: Zink et al. 2019",
+    "source": "k2pandc",
+    "says": "CANDIDATE",
+    "period": {
+     "value": 9.7051,
+     "err_plus": 0.0016,
+     "err_minus": 0.0015,
+     "unit": "d"
+    },
+    "epoch": {
+     "value": 2457825.67,
+     "err_plus": 0.0064,
+     "err_minus": 0.0066,
+     "unit": "BJD"
+    },
+    "duration": null,
+    "depth": {
+     "value": 388.09,
+     "err_plus": 78.8,
+     "err_minus": 74.86,
+     "unit": "ppm",
+     "how": "square of the ratio of the radii"
+    },
+    "first": 2,
+    "also": []
+   }
+  ],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": [
+    {
+     "pl_name": "EPIC 247063356.01",
+     "epic_hostname": "EPIC 247063356",
+     "epic_candname": "EPIC 247063356.01",
+     "hostname": "EPIC 247063356",
+     "tic_id": "TIC 68576786",
+     "gaia_dr2_id": "Gaia DR2 3406637732699580032",
+     "gaia_dr3_id": "Gaia DR3 3406637732699580032",
+     "gaia_dr4_id": "Gaia DR4 3406637732699580032",
+     "default_flag": "1",
+     "k2_campaigns": "13",
+     "k2_campaigns_num": "1",
+     "pl_refname": "<a refstr=ZINK_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019RNAAS...3...43Z/abstract target=ref>Zink et al. 2019</a>",
+     "sy_refname": "<a refstr=STASSUN_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019AJ....158..138S/abstract target=ref>TICv8</a>",
+     "disposition": "CANDIDATE",
+     "disp_refname": "Zink et al. 2019",
+     "disc_pubdate": "2019-02",
+     "disc_year": "2019",
+     "discoverymethod": "Transit",
+     "disc_locale": "Space",
+     "disc_facility": "K2",
+     "disc_instrument": "Kepler CCD Array",
+     "disc_telescope": "0.95 m Kepler Telescope",
+     "disc_refname": "<a refstr=ZINK_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019RNAAS...3...43Z/abstract target=ref>Zink et al. 2019</a>",
+     "ra": "73.6995075",
+     "rastr": "04h54m47.88s",
+     "dec": "18.3215571",
+     "decstr": "+18d19m17.61s",
+     "glon": "182.31060",
+     "glat": "-15.56464",
+     "elon": "74.49962",
+     "elat": "-4.24512",
+     "pl_orbper": "9.70510000000",
+     "pl_orbpererr1": "0.00160000000",
+     "pl_orbpererr2": "-0.00150000000",
+     "pl_orbperlim": "0",
+     "pl_orbperstr": "<div><span class=supersubNumber\">9.7051</span> <span class=\"superscript\">+0.0016</span><span class=\"subscript\">-0.0015</span> </div>\"",
+     "pl_tranmid": "2457825.67000000",
+     "pl_tranmiderr1": "0.00640000",
+     "pl_tranmiderr2": "-0.00660000",
+     "pl_tranmidlim": "0",
+     "pl_tranmidstr": "<div><span class=supersubNumber\">2457825.6700</span> <span class=\"superscript\">+0.0064</span><span class=\"subscript\">-0.0066</span> </div>\"",
+     "sy_kmagstr": "10.365&plusmn;0.018",
+     "sy_w1mag": "10.3000000",
+     "sy_w1magerr1": "0.0230000",
+     "sy_w1magerr2": "-0.0230000",
+     "sy_w1magstr": "10.300&plusmn;0.023",
+     "sy_w2mag": "10.3270000",
+     "sy_w2magerr1": "0.0220000",
+     "sy_w2magerr2": "-0.0220000",
+     "sy_w2magstr": "10.327&plusmn;0.022",
+     "sy_w3mag": "10.3480000",
+     "sy_w3magerr1": "0.0860000",
+     "sy_w3magerr2": "-0.0860000",
+     "sy_w3magstr": "10.348&plusmn;0.086",
+     "sy_w4mag": "8.3620010",
+     "sy_w4magstr": "8.362001",
+     "sy_gaiamag": "12.1096000",
+     "sy_gaiamagerr1": "0.0002710",
+     "sy_gaiamagerr2": "-0.0002710",
+     "sy_gaiamagstr": "12.109600&plusmn;0.000271",
+     "sy_tmag": "11.5722000",
+     "sy_tmagerr1": "0.0061000",
+     "sy_tmagerr2": "-0.0061000",
+     "sy_tmagstr": "11.5722&plusmn;0.0061",
+     "pl_controv_flag": "0",
+     "pl_tsystemref": "BJD",
+     "sy_kepmag": "12.093",
+     "sy_kepmagstr": "12.093",
+     "x": "0.26644678012350792",
+     "y": "0.91114785423208988",
+     "z": "0.31434964782877245",
+     "htm20": "1596429228",
+     "pl_ratror": "0.01970000",
+     "pl_ratrorerr1": "0.00200000",
+     "pl_ratrorerr2": "-0.00190000",
+     "pl_ratrorlim": "0",
+     "pl_ratrorstr": "<div><span class=supersubNumber\">0.0197</span> <span class=\"superscript\">+0.0020</span><span class=\"subscript\">-0.0019</span> </div>\"",
+     "pl_ratdor": "18.000000",
+     "rowupdate": "2019-09-19",
+     "pl_pubdate": "2019-02",
+     "st_refname": "<a refstr=ZINK_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019RNAAS...3...43Z/abstract target=ref>Zink et al. 2019</a>",
+     "releasedate": "2019-09-19",
+     "dkin_flag": "0",
+     "pl_ratdorerr1": "2.100000",
+     "pl_ratdorerr2": "-2.100000",
+     "pl_ratdorlim": "0",
+     "pl_ratdorstr": "18.0&plusmn;2.1",
+     "pl_imppar": "0.777000",
+     "pl_impparerr1": "0.064000",
+     "pl_impparerr2": "-0.090000",
+     "pl_impparlim": "0",
+     "pl_impparstr": "<div><span class=supersubNumber\">0.777</span> <span class=\"superscript\">+0.064</span><span class=\"subscript\">-0.090</span> </div>\"",
+     "st_teff": "5090.00",
+     "st_tefflim": "0",
+     "st_teffstr": "5090",
+     "st_rad": "1.240000",
+     "st_raderr1": "0.140000",
+     "st_raderr2": "-0.110000",
+     "st_radlim": "0",
+     "st_radstr": "<div><span class=supersubNumber\">1.24</span> <span class=\"superscript\">+0.14</span><span class=\"subscript\">-0.11</span> </div>\"",
+     "ttv_flag": "0",
+     "ptv_flag": "0",
+     "tran_flag": "1",
+     "rv_flag": "0",
+     "ast_flag": "0",
+     "obm_flag": "0",
+     "micro_flag": "0",
+     "etv_flag": "0",
+     "ima_flag": "0",
+     "pul_flag": "0",
+     "soltype": "Published Candidate",
+     "sy_snum": "1",
+     "sy_pnum": "0",
+     "sy_mnum": "0",
+     "cb_flag": "0",
+     "st_nphot": "0",
+     "st_nrvc": "0",
+     "st_nspec": "0",
+     "pl_nespec": "0",
+     "pl_ntranspec": "0",
+     "pl_ndispec": "0",
+     "pl_nnotes": "0",
+     "sy_pm": "5.7202222",
+     "sy_pmerr1": "0.0836810",
+     "sy_pmerr2": "-0.0836810",
+     "sy_pmstr": "5.7202222&plusmn;0.0836810",
+     "sy_pmra": "-5.3560500",
+     "sy_pmraerr1": "0.0876367",
+     "sy_pmraerr2": "-0.0876367",
+     "sy_pmrastr": "-5.3560500&plusmn;0.0876367",
+     "sy_pmdec": "-2.0084000",
+     "sy_pmdecerr1": "0.0467218",
+     "sy_pmdecerr2": "-0.0467218",
+     "sy_pmdecstr": "-2.0084000&plusmn;0.0467218",
+     "sy_plx": "3.5178700",
+     "sy_plxerr1": "0.0457416",
+     "sy_plxerr2": "-0.0457416",
+     "sy_plxstr": "3.5178700&plusmn;0.0457416",
+     "sy_dist": "282.01100000",
+     "sy_disterr1": "3.71300000",
+     "sy_disterr2": "-3.61900000",
+     "sy_diststr": "<div><span class=supersubNumber\">282.011</span><span class=\"superscript\">+3.713</span><span class=\"subscript\">-3.619</span></div>\"",
+     "sy_bmag": "12.8790000",
+     "sy_bmagerr1": "0.5200000",
+     "sy_bmagerr2": "-0.5200000",
+     "sy_bmagstr": "12.879&plusmn;0.520",
+     "sy_vmag": "12.1820000",
+     "sy_vmagerr1": "0.0360000",
+     "sy_vmagerr2": "-0.0360000",
+     "sy_vmagstr": "12.182&plusmn;0.036",
+     "sy_jmag": "10.7650000",
+     "sy_jmagerr1": "0.0200000",
+     "sy_jmagerr2": "-0.0200000",
+     "sy_jmagstr": "10.765&plusmn;0.020",
+     "sy_hmag": "10.4770000",
+     "sy_hmagerr1": "0.0240000",
+     "sy_hmagerr2": "-0.0240000",
+     "sy_hmagstr": "10.477&plusmn;0.024",
+     "sy_kmag": "10.3650000",
+     "sy_kmagerr1": "0.0180000",
+     "sy_kmagerr2": "-0.0180000"
+    }
+   ]
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "EPIC 247063356.01",
+   "names": [
+    "EPIC 247063356.01"
+   ],
+   "period": 9.7051,
+   "epoch": 2457825.67,
+   "duration_hours": 2.6,
+   "depth_ppm": 388.09,
+   "values": {
+    "period": {
+     "value": 9.7051,
+     "err_plus": 0.0016,
+     "err_minus": 0.0015,
+     "unit": "d",
+     "source": "NASA Exoplanet Archive, k2pandc: Zink et al. 2019"
+    },
+    "epoch": {
+     "value": 2457825.67,
+     "err_plus": 0.0064,
+     "err_minus": 0.0066,
+     "unit": "BJD",
+     "source": "NASA Exoplanet Archive, k2pandc: Zink et al. 2019"
+    },
+    "depth": {
+     "value": 388.09,
+     "err_plus": 78.8,
+     "err_minus": 74.86,
+     "unit": "ppm",
+     "how": "square of the ratio of the radii",
+     "source": "NASA Exoplanet Archive, k2pandc: Zink et al. 2019"
+    }
+   },
+   "listings": [
+    {
+     "name": "EPIC 247063356.01",
+     "by": "NASA Exoplanet Archive, k2pandc: Zink et al. 2019",
+     "source": "k2pandc",
+     "says": "CANDIDATE",
+     "period": {
+      "value": 9.7051,
+      "err_plus": 0.0016,
+      "err_minus": 0.0015,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2457825.67,
+      "err_plus": 0.0064,
+      "err_minus": 0.0066,
+      "unit": "BJD"
+     },
+     "depth": {
+      "value": 388.09,
+      "err_plus": 78.8,
+      "err_minus": 74.86,
+      "unit": "ppm",
+      "how": "square of the ratio of the radii"
+     }
+    },
+    {
+     "name": "EPIC 247063356.01",
+     "by": "ExoFOP (zink)",
+     "source": "exofop",
+     "period": {
+      "value": 9.7051,
+      "err_plus": 0.00155,
+      "err_minus": 0.00155,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2457825.67,
+      "err_plus": 0.0065,
+      "err_minus": 0.0065,
+      "unit": "BJD"
+     }
+    }
+   ],
+   "from_the_light": {
+    "what": [
+     "duration_hours"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  }
+ ]
+}
