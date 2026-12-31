@@ -1,0 +1,3 @@
+#!/bin/bash
+# Collects everything the later steps need for one star: names, catalogues, signals, light curves and pixel files.
+exec python3 -IBS "$(dirname -- "$(realpath -- "$0")")/../src/astronomy/fetch.py" "$@"

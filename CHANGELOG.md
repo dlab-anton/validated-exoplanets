@@ -19,6 +19,8 @@ For the exact change of one star, open its folder and click History. Each batch 
 
 </details>
 
+Programs: [e180a0cab4ba](programs/e180a0cab4ba/README.md).
+
 ## Batch 12 (2026-12-31)
 
 [11 planets](batches/batch-012/README.md) around 11 stars added. DOI [10.5281/zenodo.25833640](https://doi.org/10.5281/zenodo.25833640).
