@@ -1,10 +1,14 @@
-# KOI-5336.01: a statistically validated planet, 2.8 Earth radii, 265.6969 days (TIC 158316820)
+# WITHDRAWN: KOI-5336.01: validation withdrawn, 2.8 Earth radii, 265.6969 days (TIC 158316820)
 
-I first published KOI-5336.01 on 2026-12-21 ([10.5281/zenodo.25510059](https://doi.org/10.5281/zenodo.25510059), December 2026). Here I measure it again with one program; it is not a new discovery. KOI-5336.01 is a statistically validated planet around KOI-5336 (KIC 6934045, TIC 158316820), 1121 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), Kepler and Gaia.
+> **KOI-5336.01 was withdrawn on 2026-12-31.** My own check found that my rules lacked a test for instrumental noise in Kepler light (Burke et al. 2019). My earlier tests used planted planets, so they could not show how often noise imitates one. Here that chance is 18.7 percent (0.187), above my 1 percent limit. KOI-5336.01 returns to candidate status, though it may well be a real planet. Two Kepler planets fail this test, and no other public planet changes: 712 validated planets become 710. The earlier record stays below and nothing was deleted.
+
+> Updated on 2026-12-31: named refereed odds from published vetting tables.
+
+I have withdrawn the earlier statistical validation for KOI-5336 (KIC 6934045, TIC 158316820), 1121 parsecs away, from the Transiting Exoplanet Survey Satellite (TESS) and Kepler; this page keeps the record.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| KOI-5336.01 | 265.69688 | 2.83 | 0.43 % | 0.24 % | 0.23 % | validated |
+| KOI-5336.01 | 265.69688 | 2.83 | 0.43 % | 0.24 % | 0.23 % | withdrawn |
 
 - KOI-5336.01: first published on 2026-12-21, [10.5281/zenodo.25510059](https://doi.org/10.5281/zenodo.25510059); measured again with the current program. Period 265.70138 days then, 265.69688 days now; radius 2.88 Earth radii then, 2.83 Earth radii now.
 
@@ -16,33 +20,38 @@ I first published KOI-5336.01 on 2026-12-21 ([10.5281/zenodo.25510059](https://d
 
 Earlier work was searched on 2026-12-21, before the first publication on 2026-12-21 ([10.5281/zenodo.25510059](https://doi.org/10.5281/zenodo.25510059)).
 
-## Why it passes as a planet
+## Why it was previously validated
 
-- Public TESS and Kepler light curves show 5 repeating dips of KOI-5336.01 every 265.69688 days.
+- Kepler recorded 5 usable dips 265.6969 days apart. TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in Kepler light, 2 of 1343 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.23 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.23 percent. Full rule results are in [RULES.md](RULES.md).
 
 ## What is not established
 
-- I did not measure a mass. Statistical validation is not dynamical confirmation.
+- I did not measure a mass. The earlier validation rested on statistics, not dynamical confirmation.
 - This work has not been reviewed by referees for a journal.
 - I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
 - An unseen companion star could still change the planet radius or refute the validation.
+- Burke et al. (2019) built their Kepler noise sample on quiet G- and K-type dwarf stars (3900 to 6000 kelvin, log g above 3.8). This star is hotter (6298 kelvin), so that sample does not cover it directly.
+
+## What others doubted, and what I found
+
+- Valizadegan et al. (July 2023, Kepler quarters 1 to 17) gave KOI-5336.01 an ExoMiner score of 0.00666 (below the 0.5 limit), using the same Kepler light. A classifier score is not a false-positive probability, and Kepler final vetting lists it as a candidate (score 0.502). My Kepler instrumental-noise test gives 18.7 percent (above the 1 percent limit). My test on false positives with such scores is still open.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-5336_TIC-158316820.json](KOI-5336_TIC-158316820.json).
 - Public light-curve file list: [KOI-5336_TIC-158316820_light-curve-files.csv](KOI-5336_TIC-158316820_light-curve-files.csv).
 - Folded light and transit tables: [KOI-5336.01_folded-light.csv](KOI-5336.01_folded-light.csv), [KOI-5336.01_transits.csv](KOI-5336.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: KOI-5336, KIC 6934045, TIC 158316820, Gaia DR3 and DR4 2105474061782186112, 2MASS J19071141+4225152.
 - Alternate spellings: KOI5336, KIC-6934045, KIC6934045, TIC-158316820, TIC158316820.
 
@@ -50,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

@@ -1,16 +1,16 @@
 # Statistically validated exoplanets from the public light of TESS, Kepler and K2
 
-Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 712 statistically validated planets around 630 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
+Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 710 statistically validated planets around 628 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
 
 ![Catalogue overview: all validated planets](overview.svg)
 
-For scale: on 30 December 2026, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 712 planets here are not among them; their number equals 11.0 % of that total.
+For scale: on 30 December 2026, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 710 planets here are not among them; their number equals 10.9 % of that total.
 
 ## At a glance
 
 | Item | Value |
 |---|---|
-| Validated planets | 712 around 630 stars |
+| Validated planets | 710 around 628 stars |
 | Periods | 0.53032 to 355.85498 days |
 | Radii | 0.70 to 7.57 Earth radii |
 | Interactive table | [planets.html](planets.html) (searchable by planet and star name) |
@@ -167,15 +167,24 @@ For scale: on 30 December 2026, the [NASA Exoplanet Archive](https://exoplanetar
 | [batch-002](batches/batch-002/README.md) | 2026-12-29 | 106 | [10.5281/zenodo.25760107](https://doi.org/10.5281/zenodo.25760107) |
 | [batch-001](batches/batch-001/README.md) | 2026-12-29 | 24 | [10.5281/zenodo.25750348](https://doi.org/10.5281/zenodo.25750348) |
 
+## Withdrawn
+
+Planets whose validation I withdrew stay listed and say WITHDRAWN in their first line. Each page gives the reason. Some may still be planets.
+
+| Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
+|---|---|---|---|---|---|
+| [KOI-5336.01](stars/KOI-5336_TIC-158316820/README.md) | TIC 158316820 | 265.69688 | 2.83 | 0.23 % | withdrawn |
+| [KOI-7764.01](stars/KOI-7764_TIC-137408113/README.md) | TIC 137408113 | 227.80202 | 2.38 | 0.29 % | withdrawn |
+
 ## Changes
 
-No planet has been withdrawn, and no verdict has changed after publication. [CHANGELOG.md](CHANGELOG.md) lists every addition and correction by batch, and each batch is a [release](https://github.com/dlab-anton/validated-exoplanets/releases).
+2 stars have a withdrawn planet, and no verdict has changed after publication. [CHANGELOG.md](CHANGELOG.md) lists every addition and correction by batch, and each batch is a [release](https://github.com/dlab-anton/validated-exoplanets/releases).
 
 ## How to read it
 
 Each star has a folder under `stars/` with a short summary (`README.md`), a transit plot, and the full rules table (`RULES.md`).
 
-Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 167 of the 712 planets pass both limits. Another 51 pass once pixel images exclude neighbouring stars. The other 494 also need Gaia's limits on unseen companions. 100 of these 712 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
+Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 165 of the 710 planets pass both limits. Another 51 pass once pixel images exclude neighbouring stars. The other 494 also need Gaia's limits on unseen companions. 100 of these 710 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
 I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP). Signals still under review are omitted, and omission does not mean a signal is false.
 For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lists all planets, and `stars/STAR/STAR.json` holds each star's full record.
 
@@ -204,4 +213,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 10.0.0, updated 2026-12-31: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 10.0.0, updated 2026-12-31: replaced KOI-4647_TIC-159300861. Earlier versions remain in [log.jsonl](log.jsonl).

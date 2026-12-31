@@ -70,7 +70,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no refereed paper gives odds for this signal | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.385976 (limit 0.5). classifier score is not an FPP; I also use 9 newer TESS sectors (79 to 111 transits, signal-to-noise ratio 8.5 to 11.7), pixel images excluding 16 neighbours, Gaia companion limits, the multi-planet factor of 54 (author) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | every source that could hold a word on this planet answered. SIMBAD, OpenAlex, Semantic Scholar, GitHub, SOPHIE, ELODIE and Gemini did not answer on 28 December 2026. | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout | a duty of whoever publishes |
 
@@ -87,8 +87,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-2081.02_folded-light.csv](TOI-2081.02_folded-light.csv), [TOI-2081.02_transits.csv](TOI-2081.02_transits.csv): folded light curve and individual transits
 - [TOI-2081_TIC-321669174_light-curve-files.csv](TOI-2081_TIC-321669174_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-30: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

@@ -287,14 +287,34 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the dip is not instrumental noise",
+     "state": "HOLDS",
+     "why": "in Kepler DR25 the period is 7.48 days (at most 12 days, score 0.92), outside the Kepler instrumental false-alarm region of Burke et al. (2019)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "sections 3 and 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level against systematic false alarms of the Kepler light, measured from the DR25 inverted and scrambled kernel density ratio in transit count and MES (P > 12 d, fewer than 100 transits, MES < 15)",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
      },
      "not_chosen": []
     },
@@ -523,7 +543,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no refereed paper gives odds for this signal",
+     "why": "others reckoned: Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.0398847 (limit 0.5). same Kepler light (169 transits); classifier score is not an FPP; Kepler final vetting candidate (score 0.924); noise test outside the noise region (period 7.48 days, at most 12 days); my test on false positives with such scores is still open (author)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -834,6 +854,17 @@
     },
     {
      "off": "no other period: settled, and the chance is below 0.01",
+     "kind": "rule",
+     "fpp": 0.00162646,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the dip is not instrumental noise",
      "kind": "rule",
      "fpp": 0.00162646,
      "range": null,

@@ -1,0 +1,159 @@
+{
+ "what_this_is": "Published false-positive probabilities or classifier scores from refereed vetting tables for signals of this star, with breakdown parts, source lines, and additions measured from this record.",
+ "entries": [
+  {
+   "signal": "01",
+   "table": "J/AJ/166/28/table11",
+   "paper": "Valizadegan et al. 2023",
+   "cite": "Valizadegan et al. (2023)",
+   "method": "neural",
+   "date": "2023-07",
+   "date_human": "July 2023",
+   "light": "Kepler quarters 1 to 17",
+   "mission": "Kepler",
+   "min_sector": 1,
+   "max_sector": 17,
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/166/28/table11",
+   "doi": "10.3847/1538-3881/acd344",
+   "place": "J/AJ/166/28/table11.tsv:747",
+   "source_line": "     744\t 6124137\t1\tK07764.01\t227.824996900\t  2.933000088\t   8.777000427\t 1.007230759\t 1.000000000\t0.458339712\t 0.257251211",
+   "period_d": 227.8249969,
+   "paper_snr": 8.777000427,
+   "values": {
+    "Score2": [
+     0.257251211,
+     false
+    ]
+   },
+   "limits": {
+    "Score2": 0.5
+   },
+   "above": true,
+   "above_fpp": true,
+   "above_nfpp": false,
+   "text": "Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.257251",
+   "row": {
+    "KOI": "K07764.01",
+    "MES": "8.777000427"
+   },
+   "additions": {
+    "sectors_all": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "sectors_in_paper": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "sectors_newer": [],
+    "sectors_earlier": [],
+    "n_sectors_newer": 0,
+    "n_sectors_added": 0,
+    "transits_then": 6,
+    "transits_now": 6,
+    "snr_measured": 8.2,
+    "snr_formal": 8.1784,
+    "radius_ratio": 0.01134145965,
+    "impact_parameter": 0.3049731177,
+    "ingress_share": 0.012350230629183851,
+    "star_radius": {
+     "value": 1.9183,
+     "err_minus": 0.0912369,
+     "err_plus": 0.0975034,
+     "unit": "solar radii",
+     "source": "Stefan-Boltzmann"
+    },
+    "transit_length_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "why": "it asks for a star of 0.0016 to 0.43 g/cm3, and this one has 0.26"
+    },
+    "odd_even_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "sigma": 1.4,
+     "why": "1.4 sigma apart"
+    },
+    "second_eclipse_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "p_pct": 83.8,
+     "why": "noise alone gives the strongest dip outside the transits in 83.8 per cent of searches, from 10 orbits (6 orbits at its phase)"
+    },
+    "pixels_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "on_target": true,
+     "neighbours_ok": true,
+     "why": "ON TARGET: the target 0.9997, all other stars together 0.0003, from the place that the Kepler project measured (DR25). The likeliest other one is 2101648895191148672, 67.3 arcsec away, with 0.00025; it would need an eclipse of 139 per cent"
+    },
+    "public_fpp": 0.00484418,
+    "gaia_fpp": 0.00362717,
+    "full_fpp": 0.00287823,
+    "with_factor_fpp": null,
+    "factor": null,
+    "orbits_only": false,
+    "has_gaia_limits": true,
+    "gaia_drops_below": false,
+    "neighbours_excluded": 49,
+    "neighbours_open": 1,
+    "source_target": 0.9997002945,
+    "without_pixels_fpp": null,
+    "without_pixels_nfpp": null,
+    "without_pixels_changes": null,
+    "sharp_images": 0,
+    "kepler_dr25": {
+     "kepoi_name": "K07764.01",
+     "disposition": "CANDIDATE",
+     "pdisposition": "CANDIDATE",
+     "score": 0.991,
+     "mes": 13.1,
+     "ntran": 6.0,
+     "period": 227.83457,
+     "source": "Kepler DR25 KOI table (koi25.csv)"
+    },
+    "kepler_noise": {
+     "ok": false,
+     "prob": 0.06848566677498735,
+     "prob_p95": 0.5262945293540234,
+     "domain": "in_box",
+     "period_d": 227.8020238,
+     "dr25_mes": 8.777192,
+     "dr25_ntran": 6,
+     "limit": 0.01,
+     "why": "chance of Kepler instrumental noise is 0.0685 (limit 0.01; 95th percentile 0.526 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (6 transits, MES 8.78, score 0.99)"
+    }
+   }
+  }
+ ]
+}

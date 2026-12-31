@@ -37,7 +37,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.05 % | the same |
-| without any one of the 24 rules | | the same |
+| without any one of the 25 rules | | the same |
 
 ## All rules
 
@@ -60,6 +60,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the length of the transit fits this star | holds | it asks for a star of 0.0015 to 0.34 g/cm3, and this one has 0.11 | shown, does not decide |
 | the chance of another cause is below 0.015 | holds | 0.0005 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no other period: settled, and the chance is below 0.01 | holds | 0.00059 that the period is another one. The equation alone says 8.9e-13. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), section 7 |
+| the dip is not instrumental noise | holds | chance of Kepler instrumental noise is below 1e-6 (limit 0.01; 95th percentile 0.0579 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (35 transits, MES 9.03, score 0.99) | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), sections 3 and 7 |
 | that is sure, also at the upper end of its range | holds | upper end 0.00058 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 1766 s. With Kepler and K2, planets were validated at this pace | Rowe et al. 2014, section 2 |
@@ -68,7 +69,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no refereed paper gives odds for this signal | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.239682 (limit 0.5); Morton et al. 2016 (J/ApJ/822/86/table6) FPP 0.2 (limit 0.015). same Kepler light (31 transits); classifier score is not an FPP; Kepler final vetting candidate (score 0.986); noise test below 0.0001 percent (limit 1 percent); my test on false positives with such scores is still open (author); same 31 transits; long part 0.12 answered by Gaia star radius 2.54 ± 0.12 vs their 0.80 ± 0.04 solar radii and transit-length rule holds; secondary BEB 0.069 answered by on-target pixels (share 0.9997, 28 neighbours excluded) and odd-even depths (1.3 sigma); my FPP 0.05 percent still differs (author) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | every source that could hold a word on this planet answered. SIMBAD, Semantic Scholar and Gemini did not answer on 30 December 2026. | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 36 times in a row. It is left alone for 1 more minutes | a duty of whoever publishes |
 
@@ -77,6 +78,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - Period of KOI-4647.01: covered by exam 3 (Kepler) (29 December 2026). Planets were planted into the real light of 2,600 stars, and nobody knew the truth before the programs were frozen. Of 1343 periods that passed, 2 were wrong (at most 0.54 % at 95 % confidence).
 - Place of the light: of 120 planets with a measured mass and 120 signals that observers traced to a neighbour, the programs got 107 and 108 right and 0 and 0 wrong, and left the rest open (this is after a numerical fault was mended; before that, one planet was called wrong).
 - Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them.
+- Instrumental noise (Kepler): chance of a Kepler systematic false alarm from the Burke et al. (2019) DR25 kernel density ratio of 51 inverted and scrambled false alarms against 346 planet candidates in transit count and MES (limit 0.01 for period above 12 days, fewer than 100 transits, MES below 15).
 - The odds: where the two lines in the first table differ, the first counts Gaia companion limits, leaves out pixel-excluded neighbours, and does not favour bright stars in the likelihood. The second is public TRICERATOPS with the same light and star.
 
 ## Files in this folder
@@ -85,8 +87,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-4647.01_folded-light.csv](KOI-4647.01_folded-light.csv), [KOI-4647.01_transits.csv](KOI-4647.01_transits.csv): folded light curve and individual transits
 - [KOI-4647_TIC-159300861_light-curve-files.csv](KOI-4647_TIC-159300861_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: misread code in Petigura et al. (2022) corrected: their search for the lines of a second star saw none. Earlier versions remain in the repository log.

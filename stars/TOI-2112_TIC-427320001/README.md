@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-30: explained waves beside the dip for TOI-2112.01.
 
+> Updated on 2026-12-31: named refereed odds from published vetting tables.
+
 TOI-2112 (TIC 427320001), 86 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -38,19 +40,23 @@ A search of 45 public lists and archives on 2026-12-28 found no earlier validati
 - An unseen companion star could still change the planet radius or refute the validation.
 - One external automated catalogue flagged a signal here as doubtful without settling it.
 
+## What others doubted, and what I found
+
+- Valizadegan et al. (2025, TESS sectors 14 to 60) gave TOI-2112.01 an ExoMiner score of 0.0331 (below the 0.5 limit). A classifier score is not a false-positive probability. I also use 4 newer TESS sectors (10 to 14 transits, signal-to-noise ratio 14.0 to 17.8), pixel images excluding 49 neighbours, and Gaia companion limits.
+
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2112_TIC-427320001.json](TOI-2112_TIC-427320001.json).
 - Public light-curve file list: [TOI-2112_TIC-427320001_light-curve-files.csv](TOI-2112_TIC-427320001_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2112.01_folded-light.csv](TOI-2112.01_folded-light.csv), [TOI-2112.01_transits.csv](TOI-2112.01_transits.csv), [TOI-2112.03_folded-light.csv](TOI-2112.03_folded-light.csv), [TOI-2112.03_transits.csv](TOI-2112.03_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: TOI-2112, HD 216925, HIP 113195, TIC 427320001, Gaia DR3 and DR4 2225859933504206080.
 - Alternate spellings: TOI2112, HD-216925, HD216925, HIP-113195, HIP113195, TIC-427320001.
 
@@ -58,4 +64,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-30: explained waves beside the dip for TOI-2112.01. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

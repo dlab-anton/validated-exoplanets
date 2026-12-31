@@ -1,5 +1,7 @@
 # TOI-2016: 2 statistically validated planets, .01 (6.8161 days), .02 (2.4590 days) (TIC 219508169)
 
+> Updated on 2026-12-31: named refereed odds from published vetting tables.
+
 I first published these 2 planets around TOI-2016 (TIC 219508169), 115 parsecs away one by one in December 2026 (DOIs below). Here I measure them again with one program; nothing here is a new discovery. TOI-2016 (TIC 219508169), 115 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -26,7 +28,7 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 - Public TESS light curves show 18 dips of TOI-2016.01 (6.81611 days) and 49 dips of TOI-2016.02 (2.45903 days).
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent and 0.17 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent and 0.17 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -37,6 +39,7 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 
 ## What others doubted, and what I found
 
+- Giacalone et al. (January 2021, TESS sectors 1 to 26) gave TOI-2016.02 a false-positive probability of 0.04 (limit 0.015) and a nearby one of 0.00413 (limit 0.001). I use 4 newer TESS sectors (18 to 49 transits, signal-to-noise ratio 14.3 to 20.0), pixel images excluding 8 neighbours, and Gaia companion limits.
 - TOI-2016.02, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
 - What I measure for TOI-2016.02: false-positive probability 0.17 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 20.0 sigma (`fpp_02.json`). All rules hold, also those for the odds.
 
@@ -44,15 +47,15 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2016_TIC-219508169.json](TOI-2016_TIC-219508169.json).
 - Public light-curve file list: [TOI-2016_TIC-219508169_light-curve-files.csv](TOI-2016_TIC-219508169_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2016.01_folded-light.csv](TOI-2016.01_folded-light.csv), [TOI-2016.01_transits.csv](TOI-2016.01_transits.csv), [TOI-2016.02_folded-light.csv](TOI-2016.02_folded-light.csv), [TOI-2016.02_transits.csv](TOI-2016.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: TOI-2016, TIC 219508169, Gaia DR3 and DR4 1381401262105578624, 2MASS J16271141+4241149, WISE J162711.36+424115.6.
 - Alternate spellings: TOI2016, TIC-219508169, TIC219508169.
 
@@ -60,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

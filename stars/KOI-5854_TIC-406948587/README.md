@@ -1,5 +1,9 @@
 # KOI-5854.01: a statistically validated planet, 3.5 Earth radii, 240.5711 days (TIC 406948587)
 
+> Updated on 2026-12-31: corrected which telescope recorded the dips.
+
+> Updated on 2026-12-31: named refereed odds from published vetting tables.
+
 KOI-5854.01 is a statistically validated planet around KOI-5854 (KIC 11026582, TIC 406948587), 1028 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), Kepler and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -16,10 +20,10 @@ A search of 51 public lists and archives on 2026-12-29 found no earlier validati
 
 ## Why it passes as a planet
 
-- Public TESS and Kepler light curves show 5 repeating dips of KOI-5854.01 every 240.57108 days.
+- Kepler recorded 5 usable dips for KOI-5854.01 (period 240.57108 days). TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in Kepler light, 2 of 1343 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.47 percent. All 22 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.47 percent. All 25 validation rules pass ([RULES.md](RULES.md)).
 - Without the pixel-image check, KOI-5854.01 still has a false-positive probability of 0.33 percent and passes validation.
 
 ## What is not established
@@ -31,22 +35,22 @@ A search of 51 public lists and archives on 2026-12-29 found no earlier validati
 
 ## What others doubted, and what I found
 
-- KOI-5854.01, [Morton et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016ApJ...822...86M): the odds of a false alarm came out above the limit.
+- Morton et al. (May 2016, Kepler quarters 1 to 17) gave KOI-5854.01 a false-positive probability of 0.03 (limit 0.015) from the same 5 transits. Most of their number (0.03) is their boxy part, an artificial test for dips with steeper sides than their simulated planets have, not an eclipsing binary. All their eclipsing-binary parts sum to 6e-05. My radius ratio (0.0286) and impact parameter (0.48) make ingress 3.6 percent of the transit, as a small planet near the middle of the star does. The signal is 29.8 times the noise, above the Kepler instrumental-noise region (signal strength 28.4, limit 15); my probability (0.47 percent) still differs from theirs.
 - What I measure for KOI-5854.01: false-positive probability 0.47 percent, nearby false-positive probability 0 percent, on-target probability 0.9997, signal-to-noise 29.8 sigma (`fpp_01.json`). All rules hold, also those for the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/a1a6b6ba93c0/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-5854_TIC-406948587.json](KOI-5854_TIC-406948587.json).
 - Public light-curve file list: [KOI-5854_TIC-406948587_light-curve-files.csv](KOI-5854_TIC-406948587_light-curve-files.csv).
 - Folded light and transit tables: [KOI-5854.01_folded-light.csv](KOI-5854.01_folded-light.csv), [KOI-5854.01_transits.csv](KOI-5854.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/a1a6b6ba93c0/src/astronomy/again.py) (`python3 ../../programs/a1a6b6ba93c0/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/a1a6b6ba93c0/src/astronomy/twice.py --odds .` (or [twice](../../programs/a1a6b6ba93c0/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: KOI-5854, KIC 11026582, TIC 406948587, Gaia DR3 and DR4 2129569378068038144, 2MASS J19210020+4833313.
 - Alternate spellings: KOI5854, KIC-11026582, KIC11026582, TIC-406948587, TIC406948587.
 
@@ -54,4 +58,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

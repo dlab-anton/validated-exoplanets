@@ -1,5 +1,7 @@
 # TOI-2216.01: a statistically validated planet, 6.3 Earth radii, 5.6808 days (TIC 39018923)
 
+> Updated on 2026-12-31: named refereed odds from published vetting tables.
+
 TOI-2216.01 is a statistically validated planet around TOI-2216 (TIC 39018923), 547 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -19,7 +21,7 @@ A search of 41 public lists and archives on 2026-12-29 found no earlier validati
 - Public TESS light curves show 30 repeating dips of TOI-2216.01 every 5.68078 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.44 percent. All 22 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.44 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -30,6 +32,7 @@ A search of 41 public lists and archives on 2026-12-29 found no earlier validati
 
 ## What others doubted, and what I found
 
+- Valizadegan et al. (2025, TESS sector 27) gave TOI-2216.01 an ExoMiner score of 0.406 (below the 0.5 limit). A classifier score is not a false-positive probability. I also use 7 added TESS sectors (5 newer, 3 to 30 transits, signal-to-noise ratio 8.6 to 31.4), pixel images excluding 9 neighbours, and Gaia companion limits.
 - TOI-2216.01, [Machine-learned rankings of open TESS candidates](https://zenodo.org/records/25532749), [ExoMiner++ 2.0](https://zenodo.org/records/18355195): the score for a planet is low or unsure.
 - TOI-2216.01, [ad_astra](https://github.com/mariyaholic/ad_astra): an automated check came to no result or did not find the signal again.
 - TOI-2216.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
@@ -39,15 +42,15 @@ A search of 41 public lists and archives on 2026-12-29 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/a1a6b6ba93c0/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2216_TIC-39018923.json](TOI-2216_TIC-39018923.json).
 - Public light-curve file list: [TOI-2216_TIC-39018923_light-curve-files.csv](TOI-2216_TIC-39018923_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2216.01_folded-light.csv](TOI-2216.01_folded-light.csv), [TOI-2216.01_transits.csv](TOI-2216.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/a1a6b6ba93c0/src/astronomy/again.py) (`python3 ../../programs/a1a6b6ba93c0/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/a1a6b6ba93c0/src/astronomy/twice.py --odds .` (or [twice](../../programs/a1a6b6ba93c0/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: TOI-2216, TIC 39018923, Gaia DR3 and DR4 4702811519209190016, 2MASS J00481794-6826214, WISE J004817.97-682621.4.
 - Alternate spellings: TOI2216, TIC-39018923, TIC39018923.
 
@@ -55,4 +58,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

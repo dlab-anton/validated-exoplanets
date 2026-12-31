@@ -46,7 +46,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with twice the background stars | 0.98 % | the same |
 | with the colours that TRICERATOPS itself uses | 0.92 % | the same |
 | with heavier star and larger errors together | 1.2 % | the same |
-| without any one of the 24 rules | | the same |
+| without any one of the 25 rules | | the same |
 
 ## All rules
 
@@ -69,6 +69,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the length of the transit fits this star | holds | it asks for a star of 0.39 to 5.1 g/cm3, and this one has 2 | shown, does not decide |
 | the chance of another cause is below 0.015 | holds | 0.0095 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no other period: settled, and the chance is below 0.01 | holds | 0.00012 that the period is another one. The equation alone says 8e-168. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), section 7 |
+| the dip is not instrumental noise | holds | in Kepler DR25 the MES is 27.99 (at least 15, score 1.00), outside the Kepler instrumental false-alarm region of Burke et al. (2019) | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), sections 3 and 7 |
 | that is sure, also at the upper end of its range | holds | upper end 0.011 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 1766 s. With Kepler and K2, planets were validated at this pace | Rowe et al. 2014, section 2 |
@@ -86,6 +87,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - Period of KOI-1362.01: covered by exam 3 (Kepler) (29 December 2026). Planets were planted into the real light of 2,600 stars, and nobody knew the truth before the programs were frozen. Of 1343 periods that passed, 2 were wrong (at most 0.54 % at 95 % confidence).
 - Place of the light: of 120 planets with a measured mass and 120 signals that observers traced to a neighbour, the programs got 107 and 108 right and 0 and 0 wrong, and left the rest open (this is after a numerical fault was mended; before that, one planet was called wrong).
 - Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them.
+- Instrumental noise (Kepler): chance of a Kepler systematic false alarm from the Burke et al. (2019) DR25 kernel density ratio of 51 inverted and scrambled false alarms against 346 planet candidates in transit count and MES (limit 0.01 for period above 12 days, fewer than 100 transits, MES below 15).
 - The odds: where the two lines in the first table differ, the first counts Gaia companion limits, leaves out pixel-excluded neighbours, and does not favour bright stars in the likelihood. The second is public TRICERATOPS with the same light and star.
 
 ## Files in this folder
@@ -94,8 +96,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-1362.01_folded-light.csv](KOI-1362.01_folded-light.csv), [KOI-1362.01_transits.csv](KOI-1362.01_transits.csv): folded light curve and individual transits
 - [KOI-1362_TIC-123316150_light-curve-files.csv](KOI-1362_TIC-123316150_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.

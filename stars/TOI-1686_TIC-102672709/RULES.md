@@ -68,7 +68,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no refereed paper gives odds for this signal | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Giacalone et al. 2021 (J/AJ/161/24/table7) FPP 0.04 (limit 0.015), NFPP 0.00333 (limit 0.001); Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.926953 (limit 0.5). I use 3 newer TESS sectors (4 to 10 transits, signal-to-noise ratio 5.7 to 15.4), pixel images excluding 23 neighbours, Gaia companion limits (author) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | every source that could hold a word on this planet answered. SIMBAD, Semantic Scholar and Gemini did not answer on 29 December 2026. | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 63 times in a row. It is left alone for 10 more minutes | a duty of whoever publishes |
 
@@ -85,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-1686.01_folded-light.csv](TOI-1686.01_folded-light.csv), [TOI-1686.01_transits.csv](TOI-1686.01_transits.csv): folded light curve and individual transits
 - [TOI-1686_TIC-102672709_light-curve-files.csv](TOI-1686_TIC-102672709_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

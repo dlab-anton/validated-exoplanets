@@ -45,7 +45,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with twice the background stars | 1.1 % | the same |
 | with the colours that TRICERATOPS itself uses | 1.1 % | the same |
 | with heavier star and larger errors together | 1.3 % | the same |
-| without any one of the 23 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -62,6 +62,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | odd and even transits are equally deep | holds | 0.7 sigma apart | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.4.5 |
 | the times of odd and even transits fit one period | holds | the even ones come 2.7 minutes earlier than halfway between the odd ones, 1.0 sigma | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 30.5 per cent of searches, from 34 orbits (29 orbits at its phase) | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.4.7 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.12, permutation p 0.7 over 2000 shuffles, 25 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 0, from 26 dips in 1 campaigns of K2, in patches of the pixels corrected for the roll. No other star has the light for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 0, from 26 dips in 1 campaigns of K2, in patches of the pixels corrected for the roll. No other star has the light for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 1 to 20 g/cm3, and this one has 17 | shown, does not decide |
@@ -75,7 +76,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no refereed paper gives odds for this signal | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Crossfield et al. 2016 (J/ApJS/226/7/table8) FPP 0.23 (limit 0.015). same 27 transits; unnormalised BEB likelihood 88% (72% at double period); on-target pixels (share 1, 2 neighbours excluded) and odd-even depths (0.7 sigma); my FPP 1.08 percent still differs (author) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | every source that could hold a word on this planet answered. SIMBAD, DataCite, Semantic Scholar and Gemini did not answer on 29 December 2026. | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 72 times in a row. It is left alone for 14 more minutes | a duty of whoever publishes |
 
@@ -92,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-201512465.01_folded-light.csv](EPIC-201512465.01_folded-light.csv), [EPIC-201512465.01_transits.csv](EPIC-201512465.01_transits.csv): folded light curve and individual transits
 - [EPIC-201512465_TIC-380543172_light-curve-files.csv](EPIC-201512465_TIC-380543172_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

@@ -1,0 +1,153 @@
+{
+ "what_this_is": "Published false-positive probabilities or classifier scores from refereed vetting tables for signals of this star, with breakdown parts, source lines, and additions measured from this record.",
+ "entries": [
+  {
+   "signal": "01",
+   "table": "J/AJ/166/28/table11",
+   "paper": "Valizadegan et al. 2023",
+   "cite": "Valizadegan et al. (2023)",
+   "method": "neural",
+   "date": "2023-07",
+   "date_human": "July 2023",
+   "light": "Kepler quarters 1 to 17",
+   "mission": "Kepler",
+   "min_sector": 1,
+   "max_sector": 17,
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/166/28/table11",
+   "doi": "10.3847/1538-3881/acd344",
+   "place": "J/AJ/166/28/table11.tsv:1020",
+   "source_line": "    1017\t11803074\t1\tK05932.01\t355.868988000\t  3.459000111\t  12.050000190\t 1.064453840\t 1.000000000\t0.214082533\t 0.031267166",
+   "period_d": 355.868988,
+   "paper_snr": 12.05000019,
+   "values": {
+    "Score2": [
+     0.031267166,
+     false
+    ]
+   },
+   "limits": {
+    "Score2": 0.5
+   },
+   "above": true,
+   "above_fpp": true,
+   "above_nfpp": false,
+   "text": "Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.0312672",
+   "row": {
+    "KOI": "K05932.01",
+    "MES": "12.050000190"
+   },
+   "additions": {
+    "sectors_all": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     17
+    ],
+    "sectors_in_paper": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     17
+    ],
+    "sectors_newer": [],
+    "sectors_earlier": [],
+    "n_sectors_newer": 0,
+    "n_sectors_added": 0,
+    "transits_then": 3,
+    "transits_now": 3,
+    "snr_measured": 15.2,
+    "snr_formal": 15.1869,
+    "radius_ratio": 0.03488656488,
+    "impact_parameter": 0.2677330437,
+    "ingress_share": 0.03622276953047695,
+    "star_radius": {
+     "value": 1.9836,
+     "err_minus": 0.150312,
+     "err_plus": 0.156212,
+     "unit": "solar radii",
+     "source": "Stefan-Boltzmann"
+    },
+    "transit_length_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "why": "it asks for a star of 0.0039 to 0.27 g/cm3, and this one has 0.21"
+    },
+    "odd_even_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "sigma": 0.2,
+     "why": "0.2 sigma apart"
+    },
+    "second_eclipse_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "p_pct": null,
+     "why": "0 orbits cover enough of the phase, too few to ask whether a dip comes back, so only its strength counts: the strongest dip outside the transits has 3.3 sigma, the limit is 5 (5 orbits at its phase)"
+    },
+    "pixels_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "on_target": true,
+     "neighbours_ok": true,
+     "why": "ON TARGET: the target 1, all other stars together 0, from the place that the Kepler project measured (DR25). No other star has the light for it"
+    },
+    "public_fpp": 0.00666645,
+    "gaia_fpp": 0.00430387,
+    "full_fpp": 0.0063596,
+    "with_factor_fpp": null,
+    "factor": null,
+    "orbits_only": false,
+    "has_gaia_limits": true,
+    "gaia_drops_below": false,
+    "neighbours_excluded": 20,
+    "neighbours_open": 0,
+    "source_target": 1.0,
+    "without_pixels_fpp": 0.0107543,
+    "without_pixels_nfpp": 0.0,
+    "without_pixels_changes": false,
+    "sharp_images": 0,
+    "kepler_dr25": {
+     "kepoi_name": "K05932.01",
+     "disposition": "CANDIDATE",
+     "pdisposition": "CANDIDATE",
+     "score": 0.902,
+     "mes": 15.2,
+     "ntran": 4.0,
+     "period": 355.86134,
+     "source": "Kepler DR25 KOI table (koi25.csv)"
+    },
+    "kepler_noise": {
+     "ok": true,
+     "prob": 5.487096912994014e-48,
+     "prob_p95": 1.0557533083248569e-17,
+     "domain": "in_box",
+     "period_d": 355.8549756,
+     "dr25_mes": 12.052733,
+     "dr25_ntran": 4,
+     "limit": 0.01,
+     "why": "chance of Kepler instrumental noise is below 1e-6 (limit 0.01; 95th percentile below 1e-6 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (4 transits, MES 12.05, score 0.90)"
+    }
+   }
+  }
+ ]
+}

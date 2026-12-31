@@ -37,7 +37,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.31 % | the same |
-| without any one of the 22 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -53,11 +53,13 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.8 sigma apart | Rowe et al. 2014, section 5.5 |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 9.6 per cent of searches, from 29 orbits (22 orbits at its phase) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.4.1.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.09, permutation p 0.62 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 0, from the place that the Kepler project measured (DR25). No other star has the light for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 0, from the place that the Kepler project measured (DR25). No other star has the light for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.0021 to 0.21 g/cm3, and this one has 0.34. An orbit that is no circle can explain that | shown, does not decide |
 | the chance of another cause is below 0.015 | holds | 0.0031 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no other period: settled, and the chance is below 0.01 | holds | 0.00076 that the period is another one. The equation alone says 4.9e-08. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), section 7 |
+| the dip is not instrumental noise | holds | chance of Kepler instrumental noise is 3.58e-06 (limit 0.01; 95th percentile 0.102 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (24 transits, MES 8.86, score 0.93) | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), sections 3 and 7 |
 | that is sure, also at the upper end of its range | holds | upper end 0.0037 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 1766 s. With Kepler and K2, planets were validated at this pace | Rowe et al. 2014, section 2 |
@@ -75,6 +77,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - Period of KOI-5901.01: covered by exam 3 (Kepler) (29 December 2026). Planets were planted into the real light of 2,600 stars, and nobody knew the truth before the programs were frozen. Of 1343 periods that passed, 2 were wrong (at most 0.54 % at 95 % confidence).
 - Place of the light: of 120 planets with a measured mass and 120 signals that observers traced to a neighbour, the programs got 107 and 108 right and 0 and 0 wrong, and left the rest open (this is after a numerical fault was mended; before that, one planet was called wrong).
 - Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them.
+- Instrumental noise (Kepler): chance of a Kepler systematic false alarm from the Burke et al. (2019) DR25 kernel density ratio of 51 inverted and scrambled false alarms against 346 planet candidates in transit count and MES (limit 0.01 for period above 12 days, fewer than 100 transits, MES below 15).
 - The odds: where the two lines in the first table differ, the first counts Gaia companion limits, leaves out pixel-excluded neighbours, and does not favour bright stars in the likelihood. The second is public TRICERATOPS with the same light and star.
 
 ## Files in this folder
@@ -83,8 +86,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-5901.01_folded-light.csv](KOI-5901.01_folded-light.csv), [KOI-5901.01_transits.csv](KOI-5901.01_transits.csv): folded light curve and individual transits
 - [KOI-5901_TIC-424867477_light-curve-files.csv](KOI-5901_TIC-424867477_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.

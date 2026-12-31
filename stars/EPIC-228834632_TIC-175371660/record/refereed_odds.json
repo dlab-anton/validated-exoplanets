@@ -1,0 +1,137 @@
+{
+ "what_this_is": "Published false-positive probabilities or classifier scores from refereed vetting tables for signals of this star, with breakdown parts, source lines, and additions measured from this record.",
+ "entries": [
+  {
+   "signal": "01",
+   "table": "J/AJ/156/78/table5",
+   "paper": "Livingston et al. 2018a",
+   "cite": "Livingston et al. (2018a)",
+   "method": "vespa",
+   "date": "2018-08",
+   "date_human": "August 2018",
+   "light": "K2 campaign 10",
+   "mission": "K2",
+   "min_sector": 10,
+   "max_sector": 10,
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/156/78/table5",
+   "doi": "10.3847/1538-3881/aaccde",
+   "place": "J/AJ/156/78/table5.tsv:58",
+   "source_line": "      55\t228834632.01\t           \tstar\t11.73677\t 0.00854\t 0.00795\t2758.6048\t 0.0299\t 0.0292\t35.6\t 1.7\t 1.6\t 0.21\t 0.15\t 0.24\t 0.0270\t 0.0038\t 0.0033\t 0.0875\t 0.00100\t 0.00090\t 1.82\t 0.26\t 0.23\t 516\t 16\t 17\t  5.9\t 2.7\t  2.7\t 2.2\t 1.0\t 1.0\t \t 4.40\t 0.6\t 0.6\t  2e-02\tPC",
+   "period_d": 11.73677,
+   "paper_snr": null,
+   "values": {
+    "FPP": [
+     0.02,
+     false
+    ]
+   },
+   "limits": {
+    "FPP": 0.015
+   },
+   "above": true,
+   "above_fpp": true,
+   "above_nfpp": false,
+   "text": "Livingston et al. 2018a (J/AJ/156/78/table5) FPP 0.02",
+   "row": {
+    "EPIC": "228834632.01",
+    "Disp": "PC",
+    "Rp": "1.82"
+   },
+   "breakdown": {
+    "kind": "unnormalised_likelihood",
+    "table": "J/AJ/156/78/vespa",
+    "place": "J/AJ/156/78/vespa.tsv:58",
+    "source_line": "      55\t228834632.01\t 2.2e-05\t 5.1e-05\t7.6e-10 \t 3.7e-08\t3.8e-28 \t2.1e-13 \t 3.3e-03\t 2.2e-02\t11.9\t  2e-04",
+    "eb": 7.6e-10,
+    "eb2": 3.7e-08,
+    "heb": 3.8e-28,
+    "heb2": 2.1e-13,
+    "beb": 2.2e-05,
+    "beb2": 5.1e-05,
+    "boxy": 0.0,
+    "long": 0.0,
+    "pl": 0.0033,
+    "fpp": 0.022,
+    "eb_heb": 3.776021e-08,
+    "beb_total": 7.3e-05,
+    "eb_all": 7.303776021e-05
+   },
+   "paper_star": {
+    "table": "J/AJ/156/78/table6",
+    "place": "J/AJ/156/78/table6.tsv:51",
+    "source_line": "      48\t228834632\t*\tpl\t4395\t125\t135\t 4.67\t 0.01\t 0.01\t-0.21\t 0.18\t 0.17\t 0.65\t 0.02\t 0.02\t 0.62\t 0.01\t 0.01\t 285.3\t 3.0\t  3.0\t     \t     \t     \t---                    \t",
+    "radius": 0.62,
+    "err_plus": 0.01,
+    "err_minus": 0.01,
+    "unit": "solar radii"
+   },
+   "additions": {
+    "sectors_all": [
+     102
+    ],
+    "sectors_in_paper": [],
+    "sectors_newer": [
+     102
+    ],
+    "sectors_earlier": [],
+    "n_sectors_newer": 1,
+    "n_sectors_added": 1,
+    "transits_then": 0,
+    "transits_now": 3,
+    "snr_measured": 12.9,
+    "snr_formal": 12.936,
+    "radius_ratio": 0.03583994653,
+    "impact_parameter": 0.5952431964,
+    "ingress_share": 0.05264244362889048,
+    "star_radius": {
+     "value": 0.655551,
+     "err_minus": 0.0283659,
+     "err_plus": 0.027383,
+     "unit": "solar radii",
+     "source": "Mann et al. (2015), table 1"
+    },
+    "transit_length_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "why": "it asks for a star of 0.57 to 7.6 g/cm3, and this one has 3.2"
+    },
+    "odd_even_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "sigma": 0.2,
+     "why": "0.2 sigma apart"
+    },
+    "second_eclipse_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "p_pct": 93.3,
+     "why": "noise alone gives the strongest dip outside the transits in 93.3 per cent of searches, from 5 orbits (5 orbits at its phase)"
+    },
+    "pixels_rule": {
+     "ok": true,
+     "state": "HOLDS",
+     "on_target": true,
+     "neighbours_ok": true,
+     "why": "ON TARGET: the target 1, all other stars together 0, from 4 dips in 1 campaigns of K2, in patches of the pixels corrected for the roll. No other star has the light for it"
+    },
+    "public_fpp": 0.0382918,
+    "gaia_fpp": 0.0152754,
+    "full_fpp": 0.00761826,
+    "with_factor_fpp": null,
+    "factor": null,
+    "orbits_only": true,
+    "has_gaia_limits": true,
+    "gaia_drops_below": true,
+    "neighbours_excluded": 4,
+    "neighbours_open": 0,
+    "source_target": 1.0,
+    "without_pixels_fpp": null,
+    "without_pixels_nfpp": null,
+    "without_pixels_changes": null,
+    "sharp_images": 0,
+    "kepler_dr25": null,
+    "kepler_noise": null
+   }
+  }
+ ]
+}

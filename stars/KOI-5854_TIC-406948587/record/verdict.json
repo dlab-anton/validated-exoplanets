@@ -114,6 +114,17 @@
      ]
     },
     {
+     "rule": "the times of odd and even transits fit one period",
+     "state": "HOLDS",
+     "why": "the even ones come 4.4 minutes later than halfway between the odd ones, 0.4 sigma (worked out from the single transit times in the record)",
+     "another_cause": false,
+     "room": 7.14,
+     "decides": false,
+     "source": null,
+     "not_chosen": [],
+     "shown_because": "Twicken et al. (2018, section 3.3) ask this for Kepler, but take the length of a transit as the error, which only a shift of hours can miss. With the errors of the times it is much sharper than anything published, and a planet near twice the period can make such a shift too. So it is shown, and a person looks"
+    },
+    {
      "rule": "no second eclipse",
      "state": "HOLDS",
      "why": "noise alone gives the strongest dip outside the transits in 16.3 per cent of searches, from 7 orbits (6 orbits at its phase)",
@@ -130,6 +141,26 @@
       "authority": true,
       "looser": 0,
       "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 +0.15, permutation p 0.16 over 2000 shuffles, 33 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
      },
      "not_chosen": []
     },
@@ -255,14 +286,34 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the dip is not instrumental noise",
+     "state": "HOLDS",
+     "why": "in Kepler DR25 the MES is 28.41 (at least 15, score 0.98), outside the Kepler instrumental false-alarm region of Burke et al. (2019)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "sections 3 and 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level against systematic false alarms of the Kepler light, measured from the DR25 inverted and scrambled kernel density ratio in transit count and MES (P > 12 d, fewer than 100 transits, MES < 15)",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
      },
      "not_chosen": []
     },
@@ -491,7 +542,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no refereed paper gives odds for this signal",
+     "why": "others reckoned: Morton et al. 2016 (J/ApJ/822/86/table6) FPP 0.03 (limit 0.015); Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.981838 (limit 0.5). same 5 transits; boxy part 0.03 (artificial steep-sides test, EB parts sum to 6e-05); radius ratio 0.0286 and impact parameter 0.48 put ingress at 3.6 percent; signal 29.8 times noise, noise test outside the noise region (Kepler signal strength 28.4, at least 15); my FPP 0.47 percent still differs (author)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -724,7 +775,29 @@
      "holds": []
     },
     {
+     "off": "the times of odd and even transits fit one period",
+     "kind": "rule",
+     "fpp": 0.00465195,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
      "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.00465195,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
      "kind": "rule",
      "fpp": 0.00465195,
      "range": null,
@@ -780,6 +853,17 @@
     },
     {
      "off": "no other period: settled, and the chance is below 0.01",
+     "kind": "rule",
+     "fpp": 0.00465195,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the dip is not instrumental noise",
      "kind": "rule",
      "fpp": 0.00465195,
      "range": null,

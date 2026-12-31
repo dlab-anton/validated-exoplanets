@@ -1,5 +1,7 @@
 # EPIC 211731298.01: a statistically validated planet, 1.6 Earth radii, 1.9903 days (TIC 21223416)
 
+> Updated on 2026-12-31: corrected which telescope recorded the dips.
+
 EPIC 211731298.01 is a statistically validated planet around EPIC 211731298 (TIC 21223416), 284 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -16,10 +18,10 @@ A search of 50 public lists and archives on 2026-12-29 found no earlier validati
 
 ## Why it passes as a planet
 
-- Public TESS and K2 light curves show 51 repeating dips of EPIC 211731298.01 every 1.99030 days.
+- K2 recorded 51 usable dips for EPIC 211731298.01 (period 1.99030 days). TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in K2 light, 1 of 1693 recovered periods was wrong.
 - Light curves measured in apertures of several sizes show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -42,15 +44,15 @@ A search of 50 public lists and archives on 2026-12-29 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/a1a6b6ba93c0/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-211731298_TIC-21223416.json](EPIC-211731298_TIC-21223416.json).
 - Public light-curve file list: [EPIC-211731298_TIC-21223416_light-curve-files.csv](EPIC-211731298_TIC-21223416_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-211731298.01_folded-light.csv](EPIC-211731298.01_folded-light.csv), [EPIC-211731298.01_transits.csv](EPIC-211731298.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/a1a6b6ba93c0/src/astronomy/again.py) (`python3 ../../programs/a1a6b6ba93c0/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/a1a6b6ba93c0/src/astronomy/twice.py --odds .` (or [twice](../../programs/a1a6b6ba93c0/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: EPIC 211731298, TIC 21223416, Gaia DR3 and DR4 658032802709988480, 2MASS J08360989+1620373, WISE J083609.86+162037.2.
 - Alternate spellings: EPIC-211731298, EPIC211731298, TIC-21223416, TIC21223416.
 
@@ -58,4 +60,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.

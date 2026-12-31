@@ -276,14 +276,36 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the dip is not instrumental noise",
+     "state": "HOLDS",
+     "why": "chance of Kepler instrumental noise is below 1e-6 (limit 0.01; 95th percentile below 1e-6 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (4 transits, MES 12.05, score 0.90)",
+     "another_cause": false,
+     "room": 1.82e+45,
+     "value": 5.487e-48,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "sections 3 and 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level against systematic false alarms of the Kepler light, measured from the DR25 inverted and scrambled kernel density ratio in transit count and MES (P > 12 d, fewer than 100 transits, MES < 15)",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
      },
      "not_chosen": []
     },
@@ -364,7 +386,7 @@
     {
      "rule": "it is smaller than 8 Earth radii",
      "state": "HOLDS",
-     "why": "7.57 Earth radii, with its error up to 8.2. A brown dwarf or a small star can be this large, and only a mass tells",
+     "why": "7.57 Earth radii, with its error up to 8.2",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -512,7 +534,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no refereed paper gives odds for this signal",
+     "why": "others reckoned: Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.0312672 (limit 0.5). same Kepler light (3 transits); classifier score is not an FPP; Kepler final vetting candidate (score 0.902); noise test below 0.0001 percent (limit 1 percent); my test on false positives with such scores is still open (author)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -812,6 +834,17 @@
     },
     {
      "off": "no other period: settled, and the chance is below 0.01",
+     "kind": "rule",
+     "fpp": 0.0063596,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the dip is not instrumental noise",
      "kind": "rule",
      "fpp": 0.0063596,
      "range": null,

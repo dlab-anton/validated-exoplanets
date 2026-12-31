@@ -1,5 +1,7 @@
 # KOI-1362.01: a statistically validated planet, 3.0 Earth radii, 20.5135 days (TIC 123316150)
 
+> Updated on 2026-12-31: corrected which telescope recorded the dips.
+
 KOI-1362.01 is a statistically validated planet around KOI-1362 (KIC 6837146, TIC 123316150), 848 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), Kepler and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -16,10 +18,10 @@ A search of 54 public lists and archives on 2026-12-29 found no earlier validati
 
 ## Why it passes as a planet
 
-- Public TESS and Kepler light curves show 54 repeating dips of KOI-1362.01 every 20.51354 days.
+- Kepler recorded 54 usable dips for KOI-1362.01 (period 20.51354 days). TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in Kepler light, 2 of 1343 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.95 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.95 percent. All 25 validation rules pass ([RULES.md](RULES.md)).
 - Without the pixel-image check, KOI-1362.01 still has a false-positive probability of 0.9 percent and passes validation.
 
 ## What is not established
@@ -44,15 +46,15 @@ A search of 54 public lists and archives on 2026-12-29 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-1362_TIC-123316150.json](KOI-1362_TIC-123316150.json).
 - Public light-curve file list: [KOI-1362_TIC-123316150_light-curve-files.csv](KOI-1362_TIC-123316150_light-curve-files.csv).
 - Folded light and transit tables: [KOI-1362.01_folded-light.csv](KOI-1362.01_folded-light.csv), [KOI-1362.01_transits.csv](KOI-1362.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: KOI-1362, KIC 6837146, TIC 123316150, Gaia DR3 and DR4 2104723713815048064, 2MASS J18462529+4223255.
 - Alternate spellings: KOI1362, KIC-6837146, KIC6837146, TIC-123316150, TIC123316150.
 
@@ -60,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.

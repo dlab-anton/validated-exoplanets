@@ -159,6 +159,26 @@
      "not_chosen": []
     },
     {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 +0.16, permutation p 0.14 over 2000 shuffles, 34 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
+     },
+     "not_chosen": []
+    },
+    {
      "rule": "no neighbour can be the source",
      "state": "HOLDS",
      "why": "ON TARGET: the target 0.9999, all other stars together 5.6e-05, from 39 sectors. The likeliest other one is 2263558162831409280, 12.6 arcsec away, with 3.2e-05; it would need an eclipse of 5.5 per cent",
@@ -280,14 +300,14 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
      },
      "not_chosen": []
     },
@@ -516,7 +536,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no conflicting refereed odds in the search before first publication on 2026-12-13 (10.5281/zenodo.25165108)",
+     "why": "others reckoned: Giacalone et al. 2021 (J/AJ/161/24/table7) FPP 0.05 (limit 0.015), NFPP 0.0109 (limit 0.001); Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.988462 (limit 0.5). I use 29 newer TESS sectors (26 to 82 transits, signal-to-noise ratio 13.3 to 23.9), pixel images excluding 12 neighbours, Gaia companion limits (author)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -644,6 +664,17 @@
     },
     {
      "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.00178021,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
      "kind": "rule",
      "fpp": 0.00178021,
      "range": null,
@@ -990,6 +1021,26 @@
      "not_chosen": []
     },
     {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 +0.28, permutation p 0.028 over 2000 shuffles, 34 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
+     },
+     "not_chosen": []
+    },
+    {
      "rule": "no neighbour can be the source",
      "state": "HOLDS",
      "why": "ON TARGET: the target 1, all other stars together 3.3e-05, from 41 sectors. The likeliest other one is 2263558162831409280, 12.6 arcsec away, with 2e-05; it would need an eclipse of 3.15 per cent",
@@ -1111,14 +1162,14 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
      },
      "not_chosen": []
     },
@@ -1347,7 +1398,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no conflicting refereed odds in the search before first publication on 2026-12-13 (10.5281/zenodo.25165108)",
+     "why": "others reckoned: Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.98078 (limit 0.5)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -1475,6 +1526,17 @@
     },
     {
      "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.00386417,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
      "kind": "rule",
      "fpp": 0.00386417,
      "range": null,

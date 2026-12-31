@@ -2,7 +2,7 @@
  "what_this_is": "Fixed rules, applied to the files of this record by tools/verdict. A test that was not done does not count as passed.",
  "signals": {
   "01": {
-   "verdict": "VALIDATED",
+   "verdict": "CANDIDATE",
    "odds": {
     "alone": 0.0022884,
     "used": 0.0022884,
@@ -145,6 +145,26 @@
      "not_chosen": []
     },
     {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 +0.09, permutation p 0.25 over 2000 shuffles, 34 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
+     },
+     "not_chosen": []
+    },
+    {
      "rule": "no neighbour can be the source",
      "state": "HOLDS",
      "why": "ON TARGET: the target 0.9999, all other stars together 8.3e-05, from the place that the Kepler project measured (DR25). The likeliest other one is 2105474057482376576, 14.5 arcsec away, with 8.3e-05; it would need an eclipse of 1.43e+03 per cent",
@@ -266,14 +286,36 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the dip is not instrumental noise",
+     "state": "DOES NOT HOLD",
+     "why": "chance of Kepler instrumental noise is 0.187 (limit 0.01; 95th percentile 0.756 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (5 transits, MES 8.32, score 0.50)",
+     "another_cause": false,
+     "room": 0.0536,
+     "value": 0.1866,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "sections 3 and 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level against systematic false alarms of the Kepler light, measured from the DR25 inverted and scrambled kernel density ratio in transit count and MES (P > 12 d, fewer than 100 transits, MES < 15)",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
      },
      "not_chosen": []
     },
@@ -502,7 +544,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no conflicting refereed odds in the search before first publication on 2026-12-21 (10.5281/zenodo.25510059)",
+     "why": "others reckoned: Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.00665628 (limit 0.5); Morton et al. 2016 (J/ApJ/822/86/table6) FPP 0.003 (limit 0.015). same Kepler light (5 transits); classifier score is not an FPP; Kepler final vetting candidate (score 0.502); noise test 18.7 percent (above the 1 percent limit); my test on false positives with such scores is still open (author)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -539,7 +581,9 @@
      "not_chosen": []
     }
    ],
-   "because": [],
+   "because": [
+    "the dip is not instrumental noise: does not hold. chance of Kepler instrumental noise is 0.187 (limit 0.01; 95th percentile 0.756 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (5 transits, MES 8.32, score 0.50)"
+   ],
    "telescope": "Kepler",
    "switched_off": [
     {
@@ -557,7 +601,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -568,7 +612,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -579,7 +623,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -590,7 +634,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -601,7 +645,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -612,7 +656,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -623,7 +667,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -634,7 +678,18 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
+     "kind": "rule",
+     "fpp": 0.0022884,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -645,7 +700,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -656,7 +711,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -667,7 +722,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -678,7 +733,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -689,8 +744,19 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the dip is not instrumental noise",
+     "kind": "rule",
+     "fpp": 0.0022884,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": true,
      "falls": [],
      "holds": []
     },
@@ -700,7 +766,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -711,7 +777,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -722,7 +788,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -733,7 +799,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -744,7 +810,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -755,7 +821,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -766,7 +832,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -777,7 +843,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -788,7 +854,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -799,7 +865,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []
@@ -810,7 +876,7 @@
      "fpp": 0.0022884,
      "range": null,
      "nfpp": 0.0,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false,
      "falls": [],
      "holds": []

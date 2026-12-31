@@ -1,7 +1,7 @@
 {
  "what_this_is": "The outcome for this star in one file. README.md says the same in words.",
  "format": "3",
- "title": "KOI-7764.01: a statistically validated planet, 2.4 Earth radii, 227.8020 days (TIC 137408113)",
+ "title": "WITHDRAWN: KOI-7764.01: validation withdrawn, 2.4 Earth radii, 227.8020 days (TIC 137408113)",
  "repository": "https://github.com/dlab-anton/validated-exoplanets",
  "peer_reviewed": false,
  "star": {
@@ -64,7 +64,7 @@
   {
    "number": "01",
    "name": "KOI-7764.01",
-   "verdict": "VALIDATED",
+   "verdict": "CANDIDATE",
    "values": {
     "period": {
      "value": 227.8020238,
@@ -179,6 +179,7 @@
     "the length of the transit fits this star": "HOLDS",
     "the chance of another cause is below 0.015": "HOLDS",
     "no other period: settled, and the chance is below 0.01": "HOLDS",
+    "the dip is not instrumental noise": "DOES NOT HOLD",
     "that is sure, also at the upper end of its range": "HOLDS",
     "the part of known neighbours is below 0.001": "HOLDS",
     "the data are fast enough for the method": "HOLDS",
@@ -196,67 +197,76 @@
      "off": "what others wrote",
      "kind": "evidence",
      "fpp": 0.00287823,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "larger errors",
      "kind": "assumption",
      "fpp": 0.00278625,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "heavier star",
      "kind": "assumption",
      "fpp": 0.00373458,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "lighter star",
      "kind": "assumption",
      "fpp": 0.00187501,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "circular orbits",
      "kind": "assumption",
      "fpp": 1.35955e-05,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "half the background stars",
      "kind": "assumption",
      "fpp": 0.00259187,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "twice the background stars",
      "kind": "assumption",
      "fpp": 0.00289483,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "colours of the original",
      "kind": "assumption",
      "fpp": 0.00256563,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
     },
     {
      "off": "heavier star and twice the background stars together",
      "kind": "assumption",
      "fpp": 0.00401566,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
+    },
+    {
+     "off": "the dip is not instrumental noise",
+     "kind": "rule",
+     "fpp": 0.00287823,
+     "verdict": "VALIDATED",
+     "changes": true
     }
    ],
-   "reasons": [],
+   "reasons": [
+    "the dip is not instrumental noise: does not hold. chance of Kepler instrumental noise is 0.0685 (limit 0.01; 95th percentile 0.526 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (6 transits, MES 8.78, score 0.99)"
+   ],
    "odds": {
     "what_this_is": "What the rules hold against the limits. fpp: with the other sound signals of the star counted in favour, where there are any; alone: without them. nfpp: as TRICERATOPS prints it, for which the limit was made; nfpp_with_all_light: with the term for the light of each neighbour given back.",
     "fpp": 0.00287823,
@@ -315,7 +325,12 @@
     "missing": []
    },
    "exominer_low": [],
-   "earlier_work_searched": "2026-12-30"
+   "earlier_work_searched": "2026-12-30",
+   "status": {
+    "what": "withdrawn",
+    "at": "2026-12-31",
+    "why": "My own check found that my rules lacked a test for instrumental noise in Kepler light (Burke et al. 2019). My earlier tests used planted planets, so they could not show how often noise imitates one. Here that chance is 6.85 percent (0.0685), above my 1 percent limit. KOI-7764.01 returns to candidate status, though it may well be a real planet. Two Kepler planets fail this test, and no other public planet changes: 712 validated planets become 710."
+   }
   }
  ],
  "earlier_work": "searched, nothing that settles it",
@@ -342,7 +357,12 @@
   "made_by": [
    "921c78a036a4"
   ],
-  "folder": "b7498a1f40d5"
+  "folder": "9e1af00c678a"
  },
- "changes": []
+ "changes": [
+  {
+   "at": "2026-12-31",
+   "why": "named refereed odds from published vetting tables"
+  }
+ ]
 }

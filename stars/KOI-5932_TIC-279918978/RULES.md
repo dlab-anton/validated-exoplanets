@@ -46,7 +46,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with twice the background stars | 1.1 % | the same |
 | with the colours that TRICERATOPS itself uses | 0.72 % | the same |
 | with heavier star and twice the background stars together | 1.3 % | the same |
-| without any one of the 23 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -68,15 +68,16 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the length of the transit fits this star | holds | it asks for a star of 0.0039 to 0.27 g/cm3, and this one has 0.21 | shown, does not decide |
 | the chance of another cause is below 0.015 | holds | 0.0064 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no other period: settled, and the chance is below 0.01 | holds | 0.00061 that the period is another one. The equation alone says 1.4e-13. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), section 7 |
+| the dip is not instrumental noise | holds | chance of Kepler instrumental noise is below 1e-6 (limit 0.01; 95th percentile below 1e-6 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (4 transits, MES 12.05, score 0.90) | [Burke et al. 2019](https://doi.org/10.3847/1538-3881/aafb79), sections 3 and 7 |
 | that is sure, also at the upper end of its range | holds | upper end 0.0099 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 1765 s. With Kepler and K2, planets were validated at this pace | Rowe et al. 2014, section 2 |
-| it is smaller than 8 Earth radii | holds | 7.57 Earth radii, with its error up to 8.2. A brown dwarf or a small star can be this large, and only a mass tells | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
+| it is smaller than 8 Earth radii | holds | 7.57 Earth radii, with its error up to 8.2 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
 | the star shows no sign of a companion | holds | RUWE 1.04, and nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no refereed paper gives odds for this signal | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.0312672 (limit 0.5). same Kepler light (3 transits); classifier score is not an FPP; Kepler final vetting candidate (score 0.902); noise test below 0.0001 percent (limit 1 percent); my test on false positives with such scores is still open (author) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | every source that could hold a word on this planet answered. SIMBAD, Semantic Scholar and Gemini did not answer on 29 December 2026. | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 82 times in a row. It is left alone for 13 more minutes | a duty of whoever publishes |
 
@@ -85,6 +86,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - Period of KOI-5932.01: covered by exam 3 (Kepler) (29 December 2026). Planets were planted into the real light of 2,600 stars, and nobody knew the truth before the programs were frozen. Of 1343 periods that passed, 2 were wrong (at most 0.54 % at 95 % confidence).
 - Place of the light: of 120 planets with a measured mass and 120 signals that observers traced to a neighbour, the programs got 107 and 108 right and 0 and 0 wrong, and left the rest open (this is after a numerical fault was mended; before that, one planet was called wrong).
 - Odds: of 63 signals that are known to be pairs of stars 4 pass the limits of the odds, and of 41 planets with a measured mass 36 do. The odds alone let some false signals through; the other rules have to catch them.
+- Instrumental noise (Kepler): chance of a Kepler systematic false alarm from the Burke et al. (2019) DR25 kernel density ratio of 51 inverted and scrambled false alarms against 346 planet candidates in transit count and MES (limit 0.01 for period above 12 days, fewer than 100 transits, MES below 15).
 - The odds: where the two lines in the first table differ, the first counts Gaia companion limits, leaves out pixel-excluded neighbours, and does not favour bright stars in the likelihood. The second is public TRICERATOPS with the same light and star.
 
 ## Files in this folder
@@ -93,8 +95,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-5932.01_folded-light.csv](KOI-5932.01_folded-light.csv), [KOI-5932.01_transits.csv](KOI-5932.01_transits.csv): folded light curve and individual transits
 - [KOI-5932_TIC-279918978_light-curve-files.csv](KOI-5932_TIC-279918978_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

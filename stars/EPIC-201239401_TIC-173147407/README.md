@@ -1,5 +1,7 @@
 # EPIC 201239401.01: a statistically validated planet, 1.5 Earth radii, 0.9056 days (TIC 173147407)
 
+> Updated on 2026-12-31: corrected which telescope recorded the dips.
+
 I first published EPIC 201239401.01 on 2026-12-21 ([10.5281/zenodo.25493489](https://doi.org/10.5281/zenodo.25493489), December 2026). Here I measure it again with one program; it is not a new discovery. EPIC 201239401.01 is a statistically validated planet around EPIC 201239401 (TIC 173147407), 191 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -18,10 +20,10 @@ Earlier work was searched on 2026-12-21, before the first publication on 2026-12
 
 ## Why it passes as a planet
 
-- Public TESS and K2 light curves show 58 repeating dips of EPIC 201239401.01 every 0.90564 days.
+- K2 recorded 58 usable dips for EPIC 201239401.01 (period 0.90564 days). TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in K2 light, 1 of 1693 recovered periods was wrong.
 - Light curves measured in apertures of several sizes show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.83 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.83 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -35,15 +37,15 @@ Earlier work was searched on 2026-12-21, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-201239401_TIC-173147407.json](EPIC-201239401_TIC-173147407.json).
 - Public light-curve file list: [EPIC-201239401_TIC-173147407_light-curve-files.csv](EPIC-201239401_TIC-173147407_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-201239401.01_folded-light.csv](EPIC-201239401.01_folded-light.csv), [EPIC-201239401.01_transits.csv](EPIC-201239401.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: EPIC 201239401, TIC 173147407, Gaia DR3 and DR4 3793161154135363072, 2MASS J11321270-0322128, WISE J113212.69-032213.0.
 - Alternate spellings: EPIC-201239401, EPIC201239401, TIC-173147407, TIC173147407.
 
@@ -51,4 +53,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.

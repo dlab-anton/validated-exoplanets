@@ -49,28 +49,6 @@
    "signal": "01",
    "planet": "KOI-4647.01",
    "who": {
-    "work": "Petigura et al. (2022)",
-    "version": "",
-    "date": "",
-    "url": "https://ui.adsabs.harvard.edu/abs/2022AJ....163..179P"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "their study flags the star as a double-lined pair of stars",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.000498,
-    "sigma": 9.05,
-    "text": "false-positive probability 0.05 percent, nearby false-positive probability 0 percent, on-target probability 0.9997, signal-to-noise 9.0 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "KOI-4647.01",
-   "who": {
     "work": "Virtual Lab: Eksoplanet",
     "version": "",
     "date": "",
@@ -176,6 +154,19 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "Petigura et al. (2022)",
+   "meaning": "their study flags the star as a double-lined pair of stars",
+   "why": "misread code in Petigura et al. (2022) corrected: their search for the lines of a second star saw none",
+   "the_paper": "arXiv:2201.10020, note to table 1: SB2 1 = No detection of SB2",
+   "code": "1",
+   "table": "J/AJ/163/179/table1",
+   "place": "J/AJ/163/179/table1.tsv:1539",
+   "source_line": "290.2593019\t+46.8850931\t    1536\t4647\t2127819883269785088\t11.77\t 0.01\t 0.86\t 0.01\t5167\t100\t 0.25\t 0.06\t  3.0\t 2.52\t 0.11\t-0.11\t 1.32\t 0.04\t-0.04\t 2.52\t 0.06\t-0.06\t 0.08\t 0.01\t-0.01\t 4.0\t 0.5\t-0.3\t 1.07\t 0.17\t  -0.19\tsyn\t1\t0\tKOI-4647                    \t290.25930\t+46.88509"
   }
  ]
 }

@@ -77,7 +77,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source said so in the search before first publication on 2026-12-21 (10.5281/zenodo.25479244) | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no conflicting refereed odds in the search before first publication on 2026-12-21 (10.5281/zenodo.25479244) | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Giacalone et al. 2021 (J/AJ/161/24/table7) FPP 0.51 (limit 0.015), NFPP 0.0513 (limit 0.001); Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.994667 (limit 0.5). I use 30 newer TESS sectors (58 to 206 transits, signal-to-noise ratio 3.3 to 17.1), pixel images excluding 23 neighbours, Gaia companion limits, the multi-planet factor of 54 (author) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | earlier work was searched across 19 sources before the first publication on 2026-12-21 (10.5281/zenodo.25479244) | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes | a duty of whoever publishes |
 
@@ -106,7 +106,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source said so in the search before first publication on 2026-12-21 (10.5281/zenodo.25479244) | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no conflicting refereed odds in the search before first publication on 2026-12-21 (10.5281/zenodo.25479244) | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.963215 (limit 0.5) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | earlier work was searched across 19 sources before the first publication on 2026-12-21 (10.5281/zenodo.25479244) | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes | a duty of whoever publishes |
 
@@ -125,8 +125,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-797.03_folded-light.csv](TOI-797.03_folded-light.csv), [TOI-797.03_transits.csv](TOI-797.03_transits.csv): folded light curve and individual transits
 - [TOI-797_TIC-271596225_light-curve-files.csv](TOI-797_TIC-271596225_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

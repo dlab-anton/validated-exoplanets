@@ -1,7 +1,7 @@
 {
  "what_this_is": "The outcome for this star in one file. README.md says the same in words.",
  "format": "3",
- "title": "KOI-5336.01: a statistically validated planet, 2.8 Earth radii, 265.6969 days (TIC 158316820)",
+ "title": "WITHDRAWN: KOI-5336.01: validation withdrawn, 2.8 Earth radii, 265.6969 days (TIC 158316820)",
  "repository": "https://github.com/dlab-anton/validated-exoplanets",
  "peer_reviewed": false,
  "star": {
@@ -64,7 +64,7 @@
   {
    "number": "01",
    "name": "KOI-5336.01",
-   "verdict": "VALIDATED",
+   "verdict": "CANDIDATE",
    "values": {
     "period": {
      "value": 265.6968844,
@@ -173,11 +173,13 @@
     "odd and even transits are equally deep": "HOLDS",
     "the times of odd and even transits fit one period": "HOLDS",
     "no second eclipse": "HOLDS",
+    "no waves beside the dip": "HOLDS",
     "no neighbour can be the source": "HOLDS",
     "the lost light comes from the star": "HOLDS",
     "the length of the transit fits this star": "HOLDS",
     "the chance of another cause is below 0.015": "HOLDS",
     "no other period: settled, and the chance is below 0.01": "HOLDS",
+    "the dip is not instrumental noise": "DOES NOT HOLD",
     "that is sure, also at the upper end of its range": "HOLDS",
     "the part of known neighbours is below 0.001": "HOLDS",
     "the data are fast enough for the method": "HOLDS",
@@ -195,11 +197,20 @@
      "off": "what others wrote",
      "kind": "evidence",
      "fpp": 0.0022884,
-     "verdict": "VALIDATED",
+     "verdict": "CANDIDATE",
      "changes": false
+    },
+    {
+     "off": "the dip is not instrumental noise",
+     "kind": "rule",
+     "fpp": 0.0022884,
+     "verdict": "VALIDATED",
+     "changes": true
     }
    ],
-   "reasons": [],
+   "reasons": [
+    "the dip is not instrumental noise: does not hold. chance of Kepler instrumental noise is 0.187 (limit 0.01; 95th percentile 0.756 with Burke et al. 2019 section 5 MES scatter 0.8 and reflection at MES 7.5), from Kepler DR25 (5 transits, MES 8.32, score 0.50)"
+   ],
    "odds": {
     "what_this_is": "What the rules hold against the limits. fpp: with the other sound signals of the star counted in favour, where there are any; alone: without them. nfpp: as TRICERATOPS prints it, for which the limit was made; nfpp_with_all_light: with the term for the light of each neighbour given back.",
     "fpp": 0.0022884,
@@ -267,6 +278,11 @@
     "old_period_d": 265.701378,
     "old_radius_rearth": 2.881,
     "old_name": "KOI-5336.01"
+   },
+   "status": {
+    "what": "withdrawn",
+    "at": "2026-12-31",
+    "why": "My own check found that my rules lacked a test for instrumental noise in Kepler light (Burke et al. 2019). My earlier tests used planted planets, so they could not show how often noise imitates one. Here that chance is 18.7 percent (0.187), above my 1 percent limit. KOI-5336.01 returns to candidate status, though it may well be a real planet. Two Kepler planets fail this test, and no other public planet changes: 712 validated planets become 710."
    }
   }
  ],
@@ -288,7 +304,12 @@
   "made_by": [
    "921c78a036a4"
   ],
-  "folder": "33e14eeeccda"
+  "folder": "9e1af00c678a"
  },
- "changes": []
+ "changes": [
+  {
+   "at": "2026-12-31",
+   "why": "named refereed odds from published vetting tables"
+  }
+ ]
 }

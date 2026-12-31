@@ -1,5 +1,7 @@
 # TOI-1082.01: a statistically validated planet, 2.9 Earth radii, 16.3469 days (TIC 261108236)
 
+> Updated on 2026-12-31: named refereed odds from published vetting tables.
+
 I first published TOI-1082.01 on 2026-12-09 ([10.5281/zenodo.24993249](https://doi.org/10.5281/zenodo.24993249), December 2026). Here I measure it again with one program; it is not a new discovery. TOI-1082.01 is a statistically validated planet around TOI-1082 (TIC 261108236), 100 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -21,7 +23,7 @@ Earlier work was searched on 2026-12-08, before the first publication on 2026-12
 - Public TESS light curves show 23 repeating dips of TOI-1082.01 every 16.34690 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent. All 22 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -32,6 +34,8 @@ Earlier work was searched on 2026-12-08, before the first publication on 2026-12
 
 ## What others doubted, and what I found
 
+- Giacalone et al. (January 2021, TESS sectors 1 to 26) gave TOI-1082.01 a false-positive probability of 0.06 (limit 0.015) and a nearby one of 0.0219 (limit 0.001). I use 15 newer TESS sectors (4 to 23 transits, signal-to-noise ratio 7.1 to 25.9), pixel images excluding 17 neighbours, and Gaia companion limits.
+- Valizadegan et al. (2025, TESS sectors 1 to 65) gave TOI-1082.01 an ExoMiner score of 0.177 (below the 0.5 limit). A classifier score is not a false-positive probability. I also use 7 newer TESS sectors (15 to 23 transits, signal-to-noise ratio 16.4 to 25.9), pixel images excluding 17 neighbours, and Gaia companion limits.
 - TOI-1082.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
 - What I measure for TOI-1082.01: false-positive probability 0.16 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 25.9 sigma (`fpp_01.json`). All rules hold, also those for the odds.
 
@@ -39,15 +43,15 @@ Earlier work was searched on 2026-12-08, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1082_TIC-261108236.json](TOI-1082_TIC-261108236.json).
 - Public light-curve file list: [TOI-1082_TIC-261108236_light-curve-files.csv](TOI-1082_TIC-261108236_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1082.01_folded-light.csv](TOI-1082.01_folded-light.csv), [TOI-1082.01_transits.csv](TOI-1082.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
 - Star identifiers: TOI-1082, TIC 261108236, Gaia DR3 and DR4 4621526273835900288, 2MASS J05330624-8048563, WISE J053306.21-804855.9.
 - Alternate spellings: TOI1082, TIC-261108236, TIC261108236.
 
@@ -55,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.

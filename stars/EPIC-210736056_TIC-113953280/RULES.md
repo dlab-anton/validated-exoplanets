@@ -45,7 +45,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with twice the background stars | 1.6 % | **candidate** |
 | with the colours that TRICERATOPS itself uses | 1.4 % | the same |
 | with heavier star and larger errors together | 1.8 % | **candidate** |
-| without any one of the 22 rules | | the same |
+| without any one of the 23 rules | | the same |
 
 ## All rules
 
@@ -61,6 +61,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 1.9 sigma apart | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.4.5 |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 22.6 per cent of searches, from 8 orbits (6 orbits at its phase) | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.4.7 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.24, permutation p 0.83 over 2000 shuffles, 25 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 1.9e-05, from 7 dips in 1 campaigns of K2, in patches of the pixels corrected for the roll. The likeliest other one is 56950239849716992, 24.1 arcsec away, with 1.9e-05; it would need an eclipse of 47.4 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 1.9e-05, from 7 dips in 1 campaigns of K2, in patches of the pixels corrected for the roll. The likeliest other one is 56950239849716992, 24.1 arcsec away, with 1.9e-05; it would need an eclipse of 47.4 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.3 to 79 g/cm3, and this one has 13 | shown, does not decide |
@@ -91,8 +92,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-210736056.91_folded-light.csv](EPIC-210736056.91_folded-light.csv), [EPIC-210736056.91_transits.csv](EPIC-210736056.91_transits.csv): folded light curve and individual transits
 - [EPIC-210736056_TIC-113953280_light-curve-files.csv](EPIC-210736056_TIC-113953280_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.
