@@ -37,7 +37,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 1.3 % | the same |
-| without any one of the 23 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -54,6 +54,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | odd and even transits are equally deep | holds | 0.5 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | the times of odd and even transits fit one period | holds | the even ones come 2.0 minutes later than halfway between the odd ones, 0.8 sigma | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 66.9 per cent of searches, from 44 orbits (38 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 +0.03, permutation p 0.35 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 5e-36, from 7 sectors. The likeliest other one is 6535465233959597312, 187.4 arcsec away, with 5e-36; it would need an eclipse of 6.49 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 5e-36, from 7 sectors. The likeliest other one is 6535465233959597312, 187.4 arcsec away, with 5e-36; it would need an eclipse of 6.49 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.35 to 1.3 g/cm3, and this one has 0.39 | shown, does not decide |
@@ -63,7 +64,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 120 s | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), section 4.2 |
 | it is smaller than 8 Earth radii | holds | 7.48 Earth radii, with its error up to 7.9 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 2e-09, goodness 5.1, 57 transits; the test of Katz et al. 2023). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 2e-09, goodness 5.1, 57 transits; the test of Katz et al. 2023). One of its 57 single speeds makes that (-45.1 +/- 6.7 km/s, 61 km/s from the others); the other 56 agree within their errors (goodness 0.5; a star varies above 4). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
@@ -84,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-301.01_folded-light.csv](TOI-301.01_folded-light.csv), [TOI-301.01_transits.csv](TOI-301.01_transits.csv): folded light curve and individual transits
 - [TOI-301_TIC-144301052_light-curve-files.csv](TOI-301_TIC-144301052_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/a1a6b6ba93c0/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.

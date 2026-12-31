@@ -1,5 +1,7 @@
 # TIC 273395731: 3 statistically validated planets, .91 (9.1389 days), .92 (2.9178 days), .93 (4.6172 days)
 
+> Updated on 2026-12-31: checked candidate listings, known planets and dip descriptions.
+
 TIC 273395731, 165 parsecs away, has 3 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -58,15 +60,15 @@ A search of 42 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-273395731.json](TIC-273395731.json).
 - Public light-curve file list: [TIC-273395731_light-curve-files.csv](TIC-273395731_light-curve-files.csv).
 - Folded light and transit tables: [TIC-273395731.91_folded-light.csv](TIC-273395731.91_folded-light.csv), [TIC-273395731.91_transits.csv](TIC-273395731.91_transits.csv), [TIC-273395731.92_folded-light.csv](TIC-273395731.92_folded-light.csv), [TIC-273395731.92_transits.csv](TIC-273395731.92_transits.csv), [TIC-273395731.93_folded-light.csv](TIC-273395731.93_folded-light.csv), [TIC-273395731.93_transits.csv](TIC-273395731.93_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 273395731, Gaia DR3 6382483000000566016, Gaia DR4 6382483000002899584, 2MASS J22431358-7235000, WISE J224313.52-723500.4.
 - Alternate spellings: TIC-273395731, TIC273395731.
 
@@ -74,4 +76,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 3 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.

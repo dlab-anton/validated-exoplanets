@@ -37,14 +37,14 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.49 % | the same |
-| without any one of the 22 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 **Signal 91: validated**
 
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.18 % | the same |
-| without any one of the 22 rules | | the same |
+| without any one of the 23 rules | | the same |
 
 ## All rules
 
@@ -59,7 +59,9 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | there is a dip wherever one should be | does not hold | 1 of 6 parts have none: TESS S1751 (719 +- 191 ppm, and 1725 should be there) | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.5 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
+| the times of odd and even transits fit one period | holds | the even ones come 2.5 minutes earlier than halfway between the odd ones, 0.6 sigma (worked out from the single transit times in the record) | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 11.4 per cent of searches, from 10 orbits (6 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.17, permutation p 0.8 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 1.5e-05, from 5 sectors. The likeliest other one is 872158706489898752, 47.4 arcsec away, with 1.5e-05; it would need an eclipse of 33.1 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 1.5e-05, from 5 sectors. The likeliest other one is 872158706489898752, 47.4 arcsec away, with 1.5e-05; it would need an eclipse of 33.1 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.2 to 1.6 g/cm3, and this one has 1.1 | shown, does not decide |
@@ -82,11 +84,12 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | Rule | Result | Why | Limit from |
 |---|---|---|---|
 | at least three transits were seen, or two that are alike | holds | 6 transits of which at least half was watched, 5 of them well enough to be measured alone | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
-| the signal is at least 7 times the noise | holds | 10.5 times, with the measured noise; 15.4 times with the formal error, as the limit is meant; nobody else has listed this signal, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
+| the signal is at least 7 times the noise | holds | 10.5 times, with the measured noise; 15.4 times with the formal error, as the limit is meant; my record takes this signal from my own search and not from someone else's list, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
 | there is a dip wherever one should be | holds | in all 4 parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.7 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 41.4 per cent of searches, from 5 orbits (2 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 +0.22, permutation p 0.07 over 2000 shuffles, 35 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 1.4e-05, from 4 sectors. The likeliest other one is 872158706489898752, 47.4 arcsec away, with 9.1e-06; it would need an eclipse of 16.1 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 1.4e-05, from 4 sectors. The likeliest other one is 872158706489898752, 47.4 arcsec away, with 9.1e-06; it would need an eclipse of 16.1 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.12 to 1.9 g/cm3, and this one has 1.1 | shown, does not decide |
@@ -119,8 +122,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-5504.91_folded-light.csv](TOI-5504.91_folded-light.csv), [TOI-5504.91_transits.csv](TOI-5504.91_transits.csv): folded light curve and individual transits
 - [TOI-5504_TIC-95079513_light-curve-files.csv](TOI-5504_TIC-95079513_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-30: says that one test, which is shown and does not decide, is not met. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.

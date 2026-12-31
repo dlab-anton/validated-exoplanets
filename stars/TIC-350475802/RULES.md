@@ -78,7 +78,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 600 s | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), section 4.2 |
 | it is smaller than 8 Earth radii | holds | 2.18 Earth radii, with its error up to 2.3 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 0, goodness 7.8, 30 transits; the test of Katz et al. 2023). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 0, goodness 7.8, 30 transits; the test of Katz et al. 2023). One of its 30 single speeds makes that (108.5 +/- 7.7 km/s, 88 km/s from the others); the other 29 agree within their errors (goodness -0.3; a star varies above 4). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
@@ -107,7 +107,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 600 s | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), section 4.2 |
 | it is smaller than 8 Earth radii | holds | 2.31 Earth radii, with its error up to 2.5 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 0, goodness 7.8, 30 transits; the test of Katz et al. 2023). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 0, goodness 7.8, 30 transits; the test of Katz et al. 2023). One of its 30 single speeds makes that (108.5 +/- 7.7 km/s, 88 km/s from the others); the other 29 agree within their errors (goodness -0.3; a star varies above 4). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
@@ -120,7 +120,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | Rule | Result | Why | Limit from |
 |---|---|---|---|
 | at least three transits were seen, or two that are alike | holds | 76 transits of which at least half was watched, 71 of them well enough to be measured alone | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
-| the signal is at least 7 times the noise | holds | 7.9 times, with the measured noise; 10.1 times with the formal error, as the limit is meant; nobody else has listed this signal, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
+| the signal is at least 7 times the noise | holds | 7.9 times, with the measured noise; 10.1 times with the formal error, as the limit is meant; my record takes this signal from my own search and not from someone else's list, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
 | there is a dip wherever one should be | holds | in all 2 parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 1.2 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
@@ -135,7 +135,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 600 s | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), section 4.2 |
 | it is smaller than 8 Earth radii | holds | 1.92 Earth radii, with its error up to 2.1 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 0, goodness 7.8, 30 transits; the test of Katz et al. 2023). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE and what others saw show none. But the velocities of Gaia vary (p = 0, goodness 7.8, 30 transits; the test of Katz et al. 2023). One of its 30 single speeds makes that (108.5 +/- 7.7 km/s, 88 km/s from the others); the other 29 agree within their errors (goodness -0.3; a star varies above 4). That is told, and the published limits do not ask for it | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
@@ -160,8 +160,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-350475802.93_folded-light.csv](TIC-350475802.93_folded-light.csv), [TIC-350475802.93_transits.csv](TIC-350475802.93_transits.csv): folded light curve and individual transits
 - [TIC-350475802_light-curve-files.csv](TIC-350475802_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.

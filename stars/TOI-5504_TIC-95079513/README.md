@@ -6,6 +6,8 @@
 
 > Updated on 2026-12-30: says that one test, which is shown and does not decide, is not met.
 
+> Updated on 2026-12-31: checked candidate listings, known planets and dip descriptions.
+
 TOI-5504 (TIC 95079513), 254 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -26,7 +28,7 @@ A search of 51 public lists and archives on 2026-12-29 found no earlier validati
 
 ## Why these pass as planets
 
-- Public TESS light curves show 10 dips of TOI-5504.01 (13.24355 days) and 5 dips of TOI-5504.91 (32.43812 days).
+- Public TESS light curves show 10 dips of TOI-5504.01 (13.24355 days) and 5 dips of TOI-5504.91 (32.43812 days). One dip of TOI-5504.01, on barycentric Julian day 2461059.57, reads 719 ± 191 parts per million where the others give 1,823. Something else may overlap it, or the dip may be missing.
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
 - TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.49 percent and 0.18 percent. Full rule results are in [RULES.md](RULES.md).
@@ -51,15 +53,15 @@ A search of 51 public lists and archives on 2026-12-29 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-5504_TIC-95079513.json](TOI-5504_TIC-95079513.json).
 - Public light-curve file list: [TOI-5504_TIC-95079513_light-curve-files.csv](TOI-5504_TIC-95079513_light-curve-files.csv).
 - Folded light and transit tables: [TOI-5504.01_folded-light.csv](TOI-5504.01_folded-light.csv), [TOI-5504.01_transits.csv](TOI-5504.01_transits.csv), [TOI-5504.91_folded-light.csv](TOI-5504.91_folded-light.csv), [TOI-5504.91_transits.csv](TOI-5504.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/cdd655b225ab/src/astronomy/again.py) (`python3 ../../programs/cdd655b225ab/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/cdd655b225ab/src/astronomy/twice.py --odds .` (or [twice](../../programs/cdd655b225ab/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TOI-5504, TIC 95079513, Gaia DR3 and DR4 872158672130162176, 2MASS J07382911+2654346, WISE J073829.11+265434.3.
 - Alternate spellings: TOI5504, TIC-95079513, TIC95079513.
 
@@ -67,4 +69,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-30: says that one test, which is shown and does not decide, is not met. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.

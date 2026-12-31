@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions.
+
 TIC 350475802 (EPIC 201976005), 197 parsecs away, has 3 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -37,6 +39,7 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 - This work has not been reviewed by referees for a journal.
 - I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP), such as high-resolution images or spectra.
 - An unseen companion star could still change the planet radius or refute the validation.
+- Gaia's summary says that the star's velocity varies (the test of Katz et al. 2023). One of its 30 single speeds makes that (108.5 ± 7.7 km/s, 88 km/s from the others); the other 29 agree within their errors (goodness −0.3; a star varies above 4). So I do not take it for a sign of a companion.
 - For .91: with public TRICERATOPS alone it would not pass (3.6 %); Gaia's limits on unseen companions bring it down.
 - For .92: with public TRICERATOPS alone it would not pass (3.4 %); Gaia's limits on unseen companions bring it down.
 - For .93: with public TRICERATOPS alone it would not pass (5.8 %); Gaia's limits on unseen companions bring it down.
@@ -75,15 +78,15 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-350475802.json](TIC-350475802.json).
 - Public light-curve file list: [TIC-350475802_light-curve-files.csv](TIC-350475802_light-curve-files.csv).
 - Folded light and transit tables: [TIC-350475802.91_folded-light.csv](TIC-350475802.91_folded-light.csv), [TIC-350475802.91_transits.csv](TIC-350475802.91_transits.csv), [TIC-350475802.92_folded-light.csv](TIC-350475802.92_folded-light.csv), [TIC-350475802.92_transits.csv](TIC-350475802.92_transits.csv), [TIC-350475802.93_folded-light.csv](TIC-350475802.93_folded-light.csv), [TIC-350475802.93_transits.csv](TIC-350475802.93_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 350475802, EPIC 201976005, Gaia DR3 and DR4 3911885595068731520, 2MASS J11475552+0904252, WISE J114755.48+090425.1.
 - Alternate spellings: TIC-350475802, TIC350475802, EPIC-201976005, EPIC201976005.
 
@@ -91,4 +94,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
