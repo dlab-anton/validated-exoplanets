@@ -4,6 +4,10 @@ Newest first. Withdrawn planets and changed verdicts stand on top of each batch.
 
 For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/validated-exoplanets/releases). The full record with checksums is [log.jsonl](log.jsonl).
 
+## Since the last batch (2026-12-31)
+
+Programs: [9e1af00c678a](programs/9e1af00c678a/README.md).
+
 ## Batch 10 (2026-12-30)
 
 [114 planets](batches/batch-010/README.md) around 98 stars added. DOI [10.5281/zenodo.25796517](https://doi.org/10.5281/zenodo.25796517).
