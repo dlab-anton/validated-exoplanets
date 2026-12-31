@@ -6,6 +6,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
+
 I first published HIP 8152 d (TIC 164767175.91) on 2026-12-07 ([10.5281/zenodo.24923376](https://doi.org/10.5281/zenodo.24923376), December 2026). Here I measure it again with one program; it is not a new discovery. TIC 164767175.91 is a statistically validated planet around TIC 164767175, 102 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -43,15 +45,15 @@ Earlier work was searched on 2026-12-07, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-164767175.json](TIC-164767175.json).
 - Public light-curve file list: [TIC-164767175_light-curve-files.csv](TIC-164767175_light-curve-files.csv).
 - Folded light and transit tables: [TIC-164767175.91_folded-light.csv](TIC-164767175.91_folded-light.csv), [TIC-164767175.91_transits.csv](TIC-164767175.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 164767175, TOI-266, HIP 8152, Gaia DR3 and DR4 5140454049422547200, 2MASS J01445032-1824032.
 - Alternate spellings: TIC-164767175, TIC164767175, TOI266, HIP-8152, HIP8152.
 
@@ -59,4 +61,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 5, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.

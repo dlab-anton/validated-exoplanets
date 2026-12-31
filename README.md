@@ -85,4 +85,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 12.0.0, updated 2026-12-31: froze batch-012 (11 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 12.0.0, updated 2026-12-31: replaced TOI-7715_TIC-200001699. Earlier versions remain in [log.jsonl](log.jsonl).

@@ -1,5 +1,7 @@
 # TIC 435924571.91: a statistically validated planet, 2.6 Earth radii, 11.4229 days
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TIC 435924571.91 is a statistically validated planet around TIC 435924571, 95 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -34,7 +36,6 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets), [Claybrook (2026)](https://zenodo.org/records/25648885): the odds of a false alarm came out above the limit.
-- TIC 435924571.91, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 87 arcseconds away.
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their check flagged a neighbouring star 18 arcseconds away.
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in sector 71 the dimming appeared far from the centre of the light.
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the nearest star that could mimic the dip lay 71.92 arcseconds away.
@@ -43,21 +44,22 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their false-alarm chance fell to 1.26 per cent after limits on companion stars.
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their test put the odds of a false alarm at 4.1 per cent.
 - TIC 435924571.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their automated check put the dimming 4.98 off centre.
+- TIC 435924571.91, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star is listed as a very wide partner, at least 999.9 arcseconds away.
 - What I measure for TIC 435924571.91: false-positive probability 0.45 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 10.7 sigma (`fpp_91.json`). All rules hold, also those for the source of the light and the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-435924571.json](TIC-435924571.json).
 - Public light-curve file list: [TIC-435924571_light-curve-files.csv](TIC-435924571_light-curve-files.csv).
 - Folded light and transit tables: [TIC-435924571.91_folded-light.csv](TIC-435924571.91_folded-light.csv), [TIC-435924571.91_transits.csv](TIC-435924571.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 435924571, Gaia DR3 and DR4 3307090668636350976, 2MASS J04222525+1153258, WISE J042225.35+115325.6, LP 475-440.
 - Alternate spellings: TIC-435924571, TIC435924571.
 
@@ -65,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

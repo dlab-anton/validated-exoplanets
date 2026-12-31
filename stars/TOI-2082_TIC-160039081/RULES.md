@@ -37,7 +37,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.16 % | the same |
-| without any one of the 22 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -52,7 +52,9 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | there is a dip wherever one should be | holds | in all 7 parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.7 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
+| the times of odd and even transits fit one period | holds | the even ones come 1.7 minutes later than halfway between the odd ones, 0.4 sigma (worked out from the single transit times in the record) | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 78.9 per cent of searches, from 11 orbits (5 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.08, permutation p 0.64 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | 2 neighbours excluded, 0 not, 4 could not be tested; the odds count those that are left, and give them 0.00054 (0.00054 with the neighbours' light counted right, the larger of the two; 3.5e-06 as TRICERATOPS prints it) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | offset 4.52 arcsec, 0.7 sigma; a pixel is 19.1 arcsec wide | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.57 to 2.8 g/cm3, and this one has 1.1 | shown, does not decide |
@@ -66,7 +68,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source says so | a duty of whoever publishes |
-| others' refereed odds agree, or the difference is explained | holds | no refereed paper gives odds for this signal | a duty of whoever publishes |
+| others' refereed odds agree, or the difference is explained | holds | others reckoned: Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.996213 (limit 0.5) | a duty of whoever publishes |
 | the search for earlier work was complete | holds | every source that could hold a word on this planet answered. SIMBAD, Semantic Scholar and Gemini did not answer on 29 December 2026. | a duty of whoever publishes |
 | every archive that was asked about the star has answered | holds | yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 67 times in a row. It is left alone for 6 more minutes | a duty of whoever publishes |
 
@@ -83,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-2082.01_folded-light.csv](TOI-2082.01_folded-light.csv), [TOI-2082.01_transits.csv](TOI-2082.01_transits.csv): folded light curve and individual transits
 - [TOI-2082_TIC-160039081_light-curve-files.csv](TOI-2082_TIC-160039081_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: corrected who first listed the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

@@ -1,5 +1,7 @@
 # TIC 38680704: 2 statistically validated planets, .91 (26.1705 days), .92 (15.3536 days)
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TIC 38680704, 342 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -37,10 +39,9 @@ A search of 43 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 38680704.92, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in the light taken every two minutes the signal is weak.
 - TIC 38680704.92, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): at one of the times a dip should be, none is seen.
 - TIC 38680704.92, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
-- TIC 38680704.92, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the odds of a false alarm came out above the limit.
 - TIC 38680704.92, [Planodia transit search](https://zenodo.org/records/23680647): their search found a weak dip at a shorter period, with a signal-to-noise ratio of 5.88.
 - TIC 38680704.92, [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
-- What I measure for TIC 38680704.92: false-positive probability 0.15 percent, nearby false-positive probability 0.00012 percent, on-target probability 0.9973, signal-to-noise 14.9 sigma (`fpp_92.json`). All rules hold, also those for the source of the light, the strength of the signal, the period and the odds.
+- What I measure for TIC 38680704.92: false-positive probability 0.15 percent, nearby false-positive probability 0.00012 percent, on-target probability 0.9973, signal-to-noise 14.9 sigma (`fpp_92.json`). All rules hold, also those for the source of the light, the strength of the signal and the period.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in the light taken every two minutes the signal is weak.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): at one of the times a dip should be, none is seen.
 - TIC 38680704.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
@@ -52,15 +53,15 @@ A search of 43 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-38680704.json](TIC-38680704.json).
 - Public light-curve file list: [TIC-38680704_light-curve-files.csv](TIC-38680704_light-curve-files.csv).
 - Folded light and transit tables: [TIC-38680704.91_folded-light.csv](TIC-38680704.91_folded-light.csv), [TIC-38680704.91_transits.csv](TIC-38680704.91_transits.csv), [TIC-38680704.92_folded-light.csv](TIC-38680704.92_folded-light.csv), [TIC-38680704.92_transits.csv](TIC-38680704.92_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 38680704, Gaia DR3 4675680107720307584, Gaia DR4 4675680107722872448, 2MASS J04223981-6318252, WISE J042239.77-631825.4.
 - Alternate spellings: TIC-38680704, TIC38680704.
 
@@ -68,4 +69,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

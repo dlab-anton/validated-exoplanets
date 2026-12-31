@@ -1,5 +1,7 @@
 # KOI-1420.01: a statistically validated planet, 4.4 Earth radii, 13.3515 days (TIC 267749287)
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 KOI-1420.01 is a statistically validated planet around KOI-1420 (KIC 11026304, TIC 267749287), 764 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), Kepler and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -44,23 +46,23 @@ A search of 53 public lists and archives on 2026-12-29 found no earlier validati
 - KOI-1420.01, [Identifying Exoplanets with Deep Learning (2025)](https://arxiv.org/abs/2509.04793), [Thomas et al. (2025)](https://arxiv.org/abs/2509.04793): their study puts it in a second tier, for shallow dips or caution flags.
 - KOI-1420.01, [The page of the star on ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=267749287), [Furlan et al. (2017)](https://ui.adsabs.harvard.edu/abs/2017AJ....153...71F): a nearby star may add light to the measurement.
 - KOI-1420.01, [ExoFOP-Kepler observer](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=267749287): a possible companion star was seen in infrared images.
-- KOI-1420.01, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 87 arcseconds away.
 - KOI-1420.01, [The Gaia-Kepler stellar properties catalog. II. Planet (2020)](https://ui.adsabs.harvard.edu/abs/2020AJ....160..108B): a companion star seen in images affects the radius.
+- KOI-1420.01, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 3.5 arcseconds away.
 - What I measure for KOI-1420.01: false-positive probability 0.37 percent, nearby false-positive probability 1.1e-96 percent, on-target probability 1.0000, signal-to-noise 86.7 sigma (`fpp_01.json`). All rules hold, also those for the source of the light and the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-1420_TIC-267749287.json](KOI-1420_TIC-267749287.json).
 - Public light-curve file list: [KOI-1420_TIC-267749287_light-curve-files.csv](KOI-1420_TIC-267749287_light-curve-files.csv).
 - Folded light and transit tables: [KOI-1420.01_folded-light.csv](KOI-1420.01_folded-light.csv), [KOI-1420.01_transits.csv](KOI-1420.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: KOI-1420, KIC 11026304, TIC 267749287, Gaia DR3 and DR4 2129476744214357760, 2MASS J19202705+4834400.
 - Alternate spellings: KOI1420, KIC-11026304, KIC11026304, TIC-267749287, TIC267749287.
 
@@ -68,4 +70,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

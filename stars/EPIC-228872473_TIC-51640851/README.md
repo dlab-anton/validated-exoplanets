@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
+
 EPIC 228872473 (TIC 51640851), 949 parsecs away, has 2 statistically validated planets, tested with public data from K2 and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -48,15 +50,15 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-228872473_TIC-51640851.json](EPIC-228872473_TIC-51640851.json).
 - Public light-curve file list: [EPIC-228872473_TIC-51640851_light-curve-files.csv](EPIC-228872473_TIC-51640851_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-228872473.01_folded-light.csv](EPIC-228872473.01_folded-light.csv), [EPIC-228872473.01_transits.csv](EPIC-228872473.01_transits.csv), [EPIC-228872473.91_folded-light.csv](EPIC-228872473.91_folded-light.csv), [EPIC-228872473.91_transits.csv](EPIC-228872473.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: EPIC 228872473, TIC 51640851, Gaia DR3 and DR4 3681309244991296512, 2MASS J12380373-0344335, WISE J123803.72-034433.4.
 - Alternate spellings: EPIC-228872473, EPIC228872473, TIC-51640851, TIC51640851.
 
@@ -64,4 +66,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.

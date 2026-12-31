@@ -27,28 +27,6 @@
    "signal": "02",
    "planet": "KOI-3395.02",
    "who": {
-    "work": "Morton et al. (2016)",
-    "version": "",
-    "date": "",
-    "url": "https://ui.adsabs.harvard.edu/abs/2016ApJ...822...86M"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "the odds of a false alarm came out above the limit",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_02.json",
-    "number": 0.003187,
-    "sigma": 7.26,
-    "text": "false-positive probability 0.32 percent, nearby false-positive probability 0.00017 percent, on-target probability 0.9959, signal-to-noise 7.3 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "02",
-   "planet": "KOI-3395.02",
-   "who": {
     "work": "A calibrated regression on Kepler candidates",
     "version": "",
     "date": "",
@@ -225,14 +203,14 @@
    "signal": "02",
    "planet": "KOI-3395.02",
    "who": {
-    "work": "The Washington Double Star Catalog",
+    "work": "Morton et al. (2016)",
     "version": "",
     "date": "",
-    "url": "https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds"
+    "url": "https://ui.adsabs.harvard.edu/abs/2016ApJ...822...86M"
    },
    "answer_kind": "against",
    "exact_text": "",
-   "meaning": "a fainter star stands 87 arcseconds away",
+   "meaning": "they give a false-positive probability of 0.08 percent and keep it a candidate",
    "our_measurement": {
     "program": "verdict.py",
     "file": "fpp_02.json",
@@ -242,6 +220,42 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "02",
+   "planet": "KOI-3395.02",
+   "who": {
+    "work": "The Washington Double Star Catalog",
+    "version": "",
+    "date": "",
+    "url": "https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "a fainter star stands 3.7 arcseconds away",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_02.json",
+    "number": 0.003187,
+    "sigma": 7.26,
+    "text": "false-positive probability 0.32 percent, nearby false-positive probability 0.00017 percent, on-target probability 0.9959, signal-to-noise 7.3 sigma"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "02",
+   "work": "Morton et al. (2016)",
+   "meaning": "the odds of a false alarm came out above the limit",
+   "the_source_says": "Disp CA; FPP 8e-04"
+  },
+  {
+   "signal": "02",
+   "work": "The Washington Double Star Catalog",
+   "meaning": "a fainter star stands 87 arcseconds away",
+   "the_source_says": "separation 3.7"
   }
  ]
 }

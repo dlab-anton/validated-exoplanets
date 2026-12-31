@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: added known planets from NASA Exoplanet Archive.
 
+> Updated on 2026-12-31: says in the noise rule that the signal came from my own search; tells the older motion error of Gaia beside the newest one, which decides.
+
 I first published TOI-1467.91 on 2026-12-06 ([10.5281/zenodo.24891547](https://doi.org/10.5281/zenodo.24891547), December 2026). Here I measure it again with one program; it is not a new discovery. TOI-1467.91 is a statistically validated planet around TOI-1467 (TIC 240968774), 38 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | With the factor for several planets | Status |
@@ -41,15 +43,15 @@ Earlier work was searched on 2026-12-06, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1467_TIC-240968774.json](TOI-1467_TIC-240968774.json).
 - Public light-curve file list: [TOI-1467_TIC-240968774_light-curve-files.csv](TOI-1467_TIC-240968774_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1467.91_folded-light.csv](TOI-1467.91_folded-light.csv), [TOI-1467.91_transits.csv](TOI-1467.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TOI-1467, TIC 240968774, Gaia DR3 and DR4 403141126645929728, 2MASS J01162733+4914017, WISE J011627.45+491400.0.
 - Alternate spellings: TOI1467, TIC-240968774, TIC240968774.
 
@@ -57,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search; tells the older motion error of Gaia beside the newest one, which decides. Earlier versions remain in the repository log.

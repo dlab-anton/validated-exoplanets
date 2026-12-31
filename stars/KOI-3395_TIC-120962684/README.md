@@ -1,5 +1,7 @@
 # KOI-3395.02: a statistically validated planet, 1.5 Earth radii, 5.0397 days (TIC 120962684)
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 KOI-3395.02 is a statistically validated planet around KOI-3395 (KIC 3219037, TIC 120962684), 1653 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS), Kepler and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -31,7 +33,6 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 ## What others doubted, and what I found
 
 - KOI-3395.02, [A synthetic classifier of Kepler candidates](https://zenodo.org/records/20557165): the score for a planet is low or unsure.
-- KOI-3395.02, [Morton et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016ApJ...822...86M): the odds of a false alarm came out above the limit.
 - KOI-3395.02, [A calibrated regression on Kepler candidates](https://zenodo.org/records/25624622): the score for a planet lies in its uncertain range.
 - KOI-3395.02, [The Kepler follow-up observation program. I. A (2017)](https://ui.adsabs.harvard.edu/abs/2017AJ....153...71F): light of the companion star changes the radius by a factor of 1.0206.
 - KOI-3395.02, [The Kepler follow-up observation program. I. A (2017)](https://ui.adsabs.harvard.edu/abs/2017AJ....153...71F): one fainter companion star is listed near the host.
@@ -39,22 +40,23 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 - KOI-3395.02, [The Kepler follow-up observation program. I. A (2017)](https://ui.adsabs.harvard.edu/abs/2017AJ....153...71F), [The page of the star on ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=120962684): a fainter companion star lies 3.689 arcseconds away.
 - KOI-3395.02, [ExoFOP observing note](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=120962684): a possible companion star was seen 3.69 arcseconds away.
 - KOI-3395.02, [martindevora/exoml](https://github.com/martindevora/exoml): their classifier gives a low planet score of 0.389258.
-- KOI-3395.02, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 87 arcseconds away.
+- KOI-3395.02, [Morton et al. (2016)](https://ui.adsabs.harvard.edu/abs/2016ApJ...822...86M): they give a false-positive probability of 0.08 percent and keep it a candidate.
+- KOI-3395.02, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 3.7 arcseconds away.
 - What I measure for KOI-3395.02: false-positive probability 0.32 percent, nearby false-positive probability 0.00017 percent, on-target probability 0.9959, signal-to-noise 7.3 sigma (`fpp_02.json`). All rules hold, also those for the source of the light and the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-3395_TIC-120962684.json](KOI-3395_TIC-120962684.json).
 - Public light-curve file list: [KOI-3395_TIC-120962684_light-curve-files.csv](KOI-3395_TIC-120962684_light-curve-files.csv).
 - Folded light and transit tables: [KOI-3395.02_folded-light.csv](KOI-3395.02_folded-light.csv), [KOI-3395.02_transits.csv](KOI-3395.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: KOI-3395, KIC 3219037, TIC 120962684, Gaia DR3 and DR4 2099979389861133696, 2MASS J19060969+3819573.
 - Alternate spellings: KOI3395, KIC-3219037, KIC3219037, TIC-120962684, TIC120962684.
 
@@ -62,4 +64,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

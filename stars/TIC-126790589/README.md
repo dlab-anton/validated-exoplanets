@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TIC 126790589.91 is a statistically validated planet around TIC 126790589, 118 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -39,7 +41,6 @@ A search of 46 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the centre of the light seemed to move away from the star.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): the odds of a false alarm came out above the limit.
 - TIC 126790589.91, [transit-trials](https://github.com/derek/transit-trials), [El-Badry et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.2269E): a second star moves with this one and shares its TESS pixel.
-- TIC 126790589.91, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 87 arcseconds away.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in sector 62 an unlabelled table showed an unusual 102.3 and 97.7 pair.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in the light taken every two minutes the signal is weak.
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): in several sectors, their unlabelled light-centre table leaves offset units unclear.
@@ -47,21 +48,22 @@ A search of 46 public lists and archives on 2026-12-30 found no earlier validati
 - TIC 126790589.91, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): an unlabelled table shows an apparent false-positive chance up to 4.08 per cent.
 - TIC 126790589.91, [macrogrants/skydex](https://github.com/macrogrants/skydex): a star catalogue lists a wide companion about 36.8 arcseconds away.
 - TIC 126790589.91, [transit-trials](https://github.com/derek/transit-trials): a table lists a wide companion 36.8 arcseconds away, with an unclear flag.
+- TIC 126790589.91, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 36.8 arcseconds away.
 - What I measure for TIC 126790589.91: false-positive probability 0.33 percent, nearby false-positive probability 0 percent, on-target probability 1.0000, signal-to-noise 11.3 sigma (`fpp_91.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-126790589.json](TIC-126790589.json).
 - Public light-curve file list: [TIC-126790589_light-curve-files.csv](TIC-126790589_light-curve-files.csv).
 - Folded light and transit tables: [TIC-126790589.91_folded-light.csv](TIC-126790589.91_folded-light.csv), [TIC-126790589.91_transits.csv](TIC-126790589.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 126790589, HD 78837, Gaia DR3 and DR4 5326698090671028352, 2MASS J09083592-4841111, WISE J090835.84-484110.7.
 - Alternate spellings: TIC-126790589, TIC126790589, HD-78837, HD78837.
 
@@ -69,4 +71,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

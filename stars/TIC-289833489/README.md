@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions.
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TIC 289833489.01 is a statistically validated planet around TIC 289833489, 178 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -34,12 +36,12 @@ A search of 48 public lists and archives on 2026-12-28 found no earlier validati
 
 ## What others doubted, and what I found
 
-- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): a chance of about a quarter that the light is lost on a nearby star.
-- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their classifier scored it above 0.99, yet left it off their validated list.
 - TIC 289833489.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their classifier labels it real in the low signal-to-noise band, flagging a close neighbour.
 - TIC 289833489.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their classifier gave a score of 0.705 and flagged a nearby star.
-- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score for ruling out a nearby false positive was 0.974.
 - TIC 289833489.01, [eumemic/exoplanets](https://github.com/eumemic/exoplanets): their classifier gave a score of 0.718 and flagged a nearby star.
+- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 2.6 per cent that the light is lost on a nearby star.
+- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their classifier scored it above 0.99, yet left it off their validated list.
+- TIC 289833489.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score for ruling out a nearby false positive was 0.974.
 - What I measure for TIC 289833489.01: false-positive probability 0.48 percent, nearby false-positive probability 0 percent, on-target probability 0.9997, signal-to-noise 13.0 sigma (`fpp_01.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
 
 ## Use of AI
@@ -62,4 +64,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

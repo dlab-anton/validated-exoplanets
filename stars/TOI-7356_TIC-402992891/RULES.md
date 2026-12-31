@@ -37,14 +37,14 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.25 % | the same |
-| without any one of the 22 rules | | the same |
+| without any one of the 23 rules | | the same |
 
 **Signal 91: validated**
 
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
 | without what others wrote | 0.45 % | the same |
-| without any one of the 23 rules | | the same |
+| without any one of the 24 rules | | the same |
 
 ## All rules
 
@@ -60,6 +60,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.8 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | no second eclipse | holds | 3 orbits cover enough of the phase, too few to ask whether a dip comes back, so only its strength counts: the strongest dip outside the transits has 3.4 sigma, the limit is 5 (3 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.01, permutation p 0.46 over 2000 shuffles, 34 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | ON TARGET: the target 1, all other stars together 1.2e-07, from 2 sectors. The likeliest other one is 2760577963077816960, 27.6 arcsec away, with 1.2e-07; it would need an eclipse of 121 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | ON TARGET: the target 1, all other stars together 1.2e-07, from 2 sectors. The likeliest other one is 2760577963077816960, 27.6 arcsec away, with 1.2e-07; it would need an eclipse of 121 per cent | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.4 to 3.7 g/cm3, and this one has 2.6 | shown, does not decide |
@@ -82,12 +83,13 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | Rule | Result | Why | Limit from |
 |---|---|---|---|
 | at least three transits were seen, or two that are alike | holds | 7 transits used | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
-| the signal is at least 7 times the noise | holds | 9.8 times, with the measured noise; 14.4 times with the formal error, as the limit is meant; nobody else has listed this signal, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
+| the signal is at least 7 times the noise | holds | 9.8 times, with the measured noise; 14.4 times with the formal error, as the limit is meant; my record takes this signal from my own search and not from someone else's list, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
 | there is a dip wherever one should be | holds | in all 2 parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.5 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
 | the times of odd and even transits fit one period | holds | the even ones come 10.0 minutes earlier than halfway between the odd ones, 1.7 sigma | shown, does not decide |
 | no second eclipse | holds | noise alone gives the strongest dip outside the transits in 98.5 per cent of searches, from 8 orbits (6 orbits at its phase) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.2 |
+| no waves beside the dip | holds | folded points outside the transit show no clear wave (within-wing lag-1 -0.05, permutation p 0.55 over 2000 shuffles, 35 points) | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.1 and A.3.4 |
 | no neighbour can be the source | holds | the place where the light is lost fits no catalogue star. The odds count every non-arithmetic neighbour without pixel weights, and give them 0.0005 (0.0005 with the neighbours' light counted right, the larger of the two; 8.3e-07 as TRICERATOPS prints it) | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the lost light comes from the star | holds | offset 14.60 arcsec, 1.0 sigma; a pixel is 19.6 arcsec wide. Single sectors scatter 3.1 times wider than their errors, which is counted | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the length of the transit fits this star | holds | it asks for a star of 0.062 to 2.3 g/cm3, and this one has 2.6. An orbit that is no circle can explain that | shown, does not decide |
@@ -120,8 +122,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-7356.91_folded-light.csv](TOI-7356.91_folded-light.csv), [TOI-7356.91_transits.csv](TOI-7356.91_transits.csv): folded light curve and individual transits
 - [TOI-7356_TIC-402992891_light-curve-files.csv](TOI-7356_TIC-402992891_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.

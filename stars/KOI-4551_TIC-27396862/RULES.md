@@ -85,7 +85,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | Rule | Result | Why | Limit from |
 |---|---|---|---|
 | at least three transits were seen, or two that are alike | holds | 420 transits of which at least half was watched, 384 of them well enough to be measured alone | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.7 |
-| the signal is at least 7 times the noise | holds | 7.1 times, with the measured noise; 9.1 times with the formal error, as the limit is meant; nobody else has listed this signal, so it needs them with the measured noise | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.7 |
+| the signal is at least 7 times the noise | holds | 7.1 times, with the measured noise; 9.1 times with the formal error, as the limit is meant; my record takes this signal from my own search and not from someone else's list, so it needs them with the measured noise | [Thompson et al. 2018](https://doi.org/10.3847/1538-4365/aab4f9), appendix A.3.7 |
 | there is a dip wherever one should be | holds | in all 3 parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.1 sigma apart | Rowe et al. 2014, section 5.5 |
@@ -125,8 +125,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-4551.91_folded-light.csv](KOI-4551.91_folded-light.csv), [KOI-4551.91_transits.csv](KOI-4551.91_transits.csv): folded light curve and individual transits
 - [KOI-4551_TIC-27396862_light-curve-files.csv](KOI-4551_TIC-27396862_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

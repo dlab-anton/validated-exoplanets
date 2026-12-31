@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-31: named refereed odds from published vetting tables.
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TOI-1686.01 is a statistically validated planet around TOI-1686 (TIC 102672709), 205 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -43,22 +45,22 @@ A search of 49 public lists and archives on 2026-12-29 found no earlier validati
 - TOI-1686.01, [The page of the star on ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=102672709): sharp infrared images show a fainter companion star 4.6 arcseconds away, inside the same pixel.
 - TOI-1686.01, [Observer note on ExoFOP](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=102672709): the star's speed varied by 226 metres per second with no clear orbital pattern.
 - TOI-1686.01, [ad_astra](https://github.com/mariyaholic/ad_astra): an automated check came to no result or did not find the signal again.
-- TOI-1686.01, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 87 arcseconds away.
+- TOI-1686.01, [The Washington Double Star Catalog](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/wds): a fainter star stands 15.7 arcseconds away.
 - What I measure for TOI-1686.01: false-positive probability 0.26 percent, nearby false-positive probability 0.00016 percent, on-target probability 0.9524, signal-to-noise 15.4 sigma (`fpp_01.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1686_TIC-102672709.json](TOI-1686_TIC-102672709.json).
 - Public light-curve file list: [TOI-1686_TIC-102672709_light-curve-files.csv](TOI-1686_TIC-102672709_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1686.01_folded-light.csv](TOI-1686.01_folded-light.csv), [TOI-1686.01_transits.csv](TOI-1686.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TOI-1686, TIC 102672709, Gaia DR3 and DR4 489195267484624128, 2MASS J04065544+6607107, WISE J040655.46+660710.6.
 - Alternate spellings: TOI1686, TIC-102672709, TIC102672709.
 
@@ -66,4 +68,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

@@ -1,5 +1,7 @@
 # TIC 41860468.91: a statistically validated planet, 3.2 Earth radii, 12.8139 days
 
+> Updated on 2026-12-31: tells the older motion error of Gaia beside the newest one, which decides.
+
 TIC 41860468.91 is a statistically validated planet around TIC 41860468, 238 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -40,15 +42,15 @@ A search of 49 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-41860468.json](TIC-41860468.json).
 - Public light-curve file list: [TIC-41860468_light-curve-files.csv](TIC-41860468_light-curve-files.csv).
 - Folded light and transit tables: [TIC-41860468.91_folded-light.csv](TIC-41860468.91_folded-light.csv), [TIC-41860468.91_transits.csv](TIC-41860468.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 41860468, Gaia DR3 and DR4 5009420885054862592, 2MASS J01221113-3907512, WISE J012211.13-390751.4, TYC 7541-00790-1.
 - Alternate spellings: TIC-41860468, TIC41860468.
 
@@ -56,4 +58,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: tells the older motion error of Gaia beside the newest one, which decides. Earlier versions remain in the repository log.

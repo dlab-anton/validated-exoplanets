@@ -93,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-212495601.01_folded-light.csv](EPIC-212495601.01_folded-light.csv), [EPIC-212495601.01_transits.csv](EPIC-212495601.01_transits.csv): folded light curve and individual transits
 - [EPIC-212495601_TIC-347808666_light-curve-files.csv](EPIC-212495601_TIC-347808666_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: added the verdict of de Leon et al. (2021). Earlier versions remain in the repository log.

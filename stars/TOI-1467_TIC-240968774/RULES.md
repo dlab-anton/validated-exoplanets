@@ -58,7 +58,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | Rule | Result | Why | Limit from |
 |---|---|---|---|
 | at least three transits were seen, or two that are alike | holds | 24 transits used | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
-| the signal is at least 7 times the noise | holds | 9.4 times, with the measured noise; 12.1 times with the formal error, as the limit is meant; nobody else has listed this signal, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
+| the signal is at least 7 times the noise | holds | 9.4 times, with the measured noise; 12.1 times with the formal error, as the limit is meant; my record takes this signal from my own search and not from someone else's list, so it needs them with the measured noise | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.1 |
 | there is a dip wherever one should be | holds | in all 4 parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 1.4 sigma apart | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.2.1 |
@@ -74,7 +74,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | the part of known neighbours is below 0.001 | holds | 0 | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | the data are fast enough for the method | holds | one measurement every 120 s | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), section 4.2 |
 | it is smaller than 8 Earth radii | holds | 1.30 Earth radii, with its error up to 1.4 | [Giacalone et al. 2021](https://doi.org/10.3847/1538-3881/abc6af), on planets above 8 Earth radii |
-| the star shows no sign of a companion | holds | RUWE 1.06, and nothing else in the saved rows | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
+| the star shows no sign of a companion | holds | RUWE 1.06 in Gaia DR4, the newest and longest data, which decides. The older DR3 gave 1.47, above the limit of 1.4. There is no other sign in the measurements available | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | a sharp image shows no companion | holds | 0 images with a contrast curve. There is none, so the odds have to be low enough without | [Collier et al. 2026](https://doi.org/10.3847/1538-3881/aea4aa), section 4.7 |
 | no observation contradicts it | holds | none does | a duty of whoever publishes |
 | nobody has shown that it is a false alarm | holds | no source said so in the search before first publication on 2026-12-06 (10.5281/zenodo.24891547) | a duty of whoever publishes |
@@ -95,8 +95,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-1467.91_folded-light.csv](TOI-1467.91_folded-light.csv), [TOI-1467.91_transits.csv](TOI-1467.91_transits.csv): folded light curve and individual transits
 - [TOI-1467_TIC-240968774_light-curve-files.csv](TOI-1467_TIC-240968774_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 4, updated 2026-12-31: says in the noise rule that the signal came from my own search; tells the older motion error of Gaia beside the newest one, which decides. Earlier versions remain in the repository log.

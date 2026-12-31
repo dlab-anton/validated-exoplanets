@@ -1,5 +1,7 @@
 # TOI-6944.01: a statistically validated planet, 2.7 Earth radii, 12.3027 days (TIC 421005422)
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TOI-6944.01 is a statistically validated planet around TOI-6944 (TIC 421005422), 122 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -31,28 +33,28 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 
 ## What others doubted, and what I found
 
-- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): a chance of about a quarter that the light is lost on a nearby star.
-- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
-- TOI-6944.01, [Collier and Derfer (2026)](https://auto-fpp.com/): the odds of a false alarm came out above the limit.
 - TOI-6944.01, [The TESS-Gaia hybrid catalogue](https://zenodo.org/records/25446286), [eumemic/exoplanets](https://github.com/eumemic/exoplanets): a neighbouring star is close enough to be the source of the dip.
 - TOI-6944.01, [ad_astra](https://github.com/mariyaholic/ad_astra): an automated check came to no result or did not find the signal again.
-- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their search gave a 98 per cent chance of a false alarm from a nearby star.
 - TOI-6944.01, [The Bayesian Exoplanets catalogue](https://bayesianexoplanets.github.io): from the folded light alone, other causes came out above the limit.
+- TOI-6944.01, [Collier and Derfer (2026)](https://auto-fpp.com/): their table flags a problem with the quality of the data.
+- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 2.4 per cent that the light is lost on a nearby star.
+- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
+- TOI-6944.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their search gave a 98 per cent chance of a false alarm from a nearby star.
 - What I measure for TOI-6944.01: false-positive probability 0.47 percent, nearby false-positive probability 0 percent, on-target probability 0.9999, signal-to-noise 13.5 sigma (`fpp_01.json`). All rules hold, also those for the source of the light, the strength of the signal and the odds.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-6944_TIC-421005422.json](TOI-6944_TIC-421005422.json).
 - Public light-curve file list: [TOI-6944_TIC-421005422_light-curve-files.csv](TOI-6944_TIC-421005422_light-curve-files.csv).
 - Folded light and transit tables: [TOI-6944.01_folded-light.csv](TOI-6944.01_folded-light.csv), [TOI-6944.01_transits.csv](TOI-6944.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TOI-6944, TIC 421005422, Gaia DR3 and DR4 3155597379582329984, 2MASS J07274276+0958105, WISE J072742.74+095810.4.
 - Alternate spellings: TOI6944, TIC-421005422, TIC421005422.
 
@@ -60,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

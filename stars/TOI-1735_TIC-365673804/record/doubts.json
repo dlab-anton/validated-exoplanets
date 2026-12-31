@@ -27,28 +27,6 @@
    "signal": "01",
    "planet": "TOI-1735.01",
    "who": {
-    "work": "Collier and Derfer (2026)",
-    "version": "",
-    "date": "",
-    "url": "https://auto-fpp.com/"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "the odds of a false alarm came out above the limit",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.001021,
-    "sigma": 29.45,
-    "text": "false-positive probability 0.1 percent, nearby false-positive probability 1.3e-60 percent, on-target probability 0.9951, signal-to-noise 29.5 sigma"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "TOI-1735.01",
-   "who": {
     "work": "The TESS-Gaia hybrid catalogue",
     "version": "",
     "date": "",
@@ -286,6 +264,36 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "01",
+   "planet": "TOI-1735.01",
+   "who": {
+    "work": "Collier and Derfer (2026)",
+    "version": "",
+    "date": "",
+    "url": "https://auto-fpp.com/"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "their table counts one unresolved companion star",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_01.json",
+    "number": 0.001021,
+    "sigma": 29.45,
+    "text": "false-positive probability 0.1 percent, nearby false-positive probability 1.3e-60 percent, on-target probability 0.9951, signal-to-noise 29.5 sigma"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "Collier and Derfer (2026)",
+   "meaning": "the odds of a false alarm came out above the limit",
+   "the_source_says": "unresolved_companion_count 1; latest_fpp_mean 4.99e-05"
   }
  ]
 }

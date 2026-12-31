@@ -5,29 +5,6 @@
    "signal": "01",
    "planet": "TOI-5582.01",
    "who": {
-    "work": "Collier and Derfer (2026)",
-    "version": "",
-    "date": "",
-    "url": "https://auto-fpp.com/"
-   },
-   "answer_kind": "against",
-   "exact_text": "",
-   "meaning": "the odds of a false alarm came out above the limit",
-   "our_measurement": {
-    "program": "verdict.py",
-    "file": "fpp_01.json",
-    "number": 0.001301,
-    "sigma": 13.5,
-    "text": "false-positive probability 0.13 percent, nearby false-positive probability 0.00032 percent, on-target probability 0.9974, signal-to-noise 13.5 sigma",
-    "shown_not_met": "one part of the light shows no clear dip where dips should be; the numbers are in `RULES.md`"
-   },
-   "outcome": "answered",
-   "source": "earlier_gate"
-  },
-  {
-   "signal": "01",
-   "planet": "TOI-5582.01",
-   "who": {
     "work": "The TESS-Gaia hybrid catalogue",
     "version": "",
     "date": "",
@@ -46,6 +23,37 @@
    },
    "outcome": "answered",
    "source": "earlier_gate"
+  },
+  {
+   "signal": "01",
+   "planet": "TOI-5582.01",
+   "who": {
+    "work": "Collier and Derfer (2026)",
+    "version": "",
+    "date": "",
+    "url": "https://auto-fpp.com/"
+   },
+   "answer_kind": "against",
+   "exact_text": "",
+   "meaning": "their table flags that the light also varies outside the dips",
+   "our_measurement": {
+    "program": "verdict.py",
+    "file": "fpp_01.json",
+    "number": 0.001301,
+    "sigma": 13.5,
+    "text": "false-positive probability 0.13 percent, nearby false-positive probability 0.00032 percent, on-target probability 0.9974, signal-to-noise 13.5 sigma",
+    "shown_not_met": "one part of the light shows no clear dip where dips should be; the numbers are in `RULES.md`"
+   },
+   "outcome": "answered",
+   "source": "earlier_gate"
+  }
+ ],
+ "misread": [
+  {
+   "signal": "01",
+   "work": "Collier and Derfer (2026)",
+   "meaning": "the odds of a false alarm came out above the limit",
+   "the_source_says": "reliability_flags oot_variability; no odds"
   }
  ]
 }

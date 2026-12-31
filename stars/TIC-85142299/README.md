@@ -1,5 +1,7 @@
 # TIC 85142299.01: a statistically validated planet, 4.6 Earth radii, 4.6418 days
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TIC 85142299.01 is a statistically validated planet around TIC 85142299, 410 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -31,7 +33,7 @@ A search of 47 public lists and archives on 2026-12-28 found no earlier validati
 
 ## What others doubted, and what I found
 
-- TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): a chance of about a quarter that the light is lost on a nearby star.
+- TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): they leave a chance of 1.2 per cent that the light is lost on a nearby star.
 - TIC 85142299.01, [Lafarga et al. (2026)](https://zenodo.org/records/19661443): their score leaves a chance for two stars that eclipse each other.
 - What I measure for TIC 85142299.01: false-positive probability 0.54 percent, nearby false-positive probability 0 percent, on-target probability 0.9130, signal-to-noise 12.6 sigma (`fpp_01.json`). All rules hold, also those for the source of the light and the odds.
 
@@ -39,15 +41,15 @@ A search of 47 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-85142299.json](TIC-85142299.json).
 - Public light-curve file list: [TIC-85142299_light-curve-files.csv](TIC-85142299_light-curve-files.csv).
 - Folded light and transit tables: [TIC-85142299.01_folded-light.csv](TIC-85142299.01_folded-light.csv), [TIC-85142299.01_transits.csv](TIC-85142299.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 85142299, Gaia DR3 and DR4 1087097866621001216, 2MASS J07294416+6102346, WISE J072944.14+610234.6, APASS 59075781.
 - Alternate spellings: TIC-85142299, TIC85142299.
 
@@ -55,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

@@ -1,5 +1,7 @@
 # TOI-1735.01: a statistically validated planet, 2.6 Earth radii, 10.3858 days (TIC 365673804)
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TOI-1735.01 is a statistically validated planet around TOI-1735 (TIC 365673804), 99 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -31,7 +33,6 @@ A search of 48 public lists and archives on 2026-12-29 found no earlier validati
 ## What others doubted, and what I found
 
 - TOI-1735.01, [The note of the TESS project on ExoFOP](https://exofop.ipac.caltech.edu/tess/): the field around the star is crowded.
-- TOI-1735.01, [Collier and Derfer (2026)](https://auto-fpp.com/): the odds of a false alarm came out above the limit.
 - TOI-1735.01, [The TESS-Gaia hybrid catalogue](https://zenodo.org/records/25446286): the dip is too weak in the slow images to say which star it comes from.
 - TOI-1735.01, [The TESS-Gaia hybrid catalogue](https://zenodo.org/records/25446286): a neighbouring star is close enough to be the source of the dip.
 - TOI-1735.01, [The TESS mission's own search](https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html): the centre of the light seemed to move away from the star.
@@ -43,21 +44,22 @@ A search of 48 public lists and archives on 2026-12-29 found no earlier validati
 - TOI-1735.01, [Observer note 4711 on ExoFOP](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=365673804): the star's measured speed may show a long-term drift.
 - TOI-1735.01, [Observer note 4628 on ExoFOP](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=365673804): two speed measurements show an out-of-phase shift of 273 metres per second.
 - TOI-1735.01, [ad_astra](https://github.com/mariyaholic/ad_astra): an automated check came to no result or did not find the signal again.
-- What I measure for TOI-1735.01: false-positive probability 0.1 percent, nearby false-positive probability 1.3e-60 percent, on-target probability 0.9951, signal-to-noise 29.5 sigma (`fpp_01.json`). All rules hold, also those for a second dip, the source of the light, the strength of the signal and the odds.
+- TOI-1735.01, [Collier and Derfer (2026)](https://auto-fpp.com/): their table counts one unresolved companion star.
+- What I measure for TOI-1735.01: false-positive probability 0.1 percent, nearby false-positive probability 1.3e-60 percent, on-target probability 0.9951, signal-to-noise 29.5 sigma (`fpp_01.json`). All rules hold, also those for a second dip, the source of the light and the strength of the signal.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b7498a1f40d5/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1735_TIC-365673804.json](TOI-1735_TIC-365673804.json).
 - Public light-curve file list: [TOI-1735_TIC-365673804_light-curve-files.csv](TOI-1735_TIC-365673804_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1735.01_folded-light.csv](TOI-1735.01_folded-light.csv), [TOI-1735.01_transits.csv](TOI-1735.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b7498a1f40d5/src/astronomy/again.py) (`python3 ../../programs/b7498a1f40d5/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b7498a1f40d5/src/astronomy/twice.py --odds .` (or [twice](../../programs/b7498a1f40d5/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TOI-1735, TIC 365673804, Gaia DR3 and DR4 2197103787427997056, 2MASS J20532129+6413440, WISE J205321.36+641344.7.
 - Alternate spellings: TOI1735, TIC-365673804, TIC365673804.
 
@@ -65,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

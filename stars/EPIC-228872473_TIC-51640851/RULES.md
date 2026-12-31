@@ -100,7 +100,7 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 | Rule | Result | Why | Limit from |
 |---|---|---|---|
 | at least three transits were seen, or two that are alike | holds | 13 transits of which at least half was watched, 11 of them well enough to be measured alone | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.3 |
-| the signal is at least 7 times the noise | holds | 9.1 times, with the measured noise; 13.5 times with the formal error, as the limit is meant; nobody else has listed this signal, so it needs them with the measured noise | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.3 |
+| the signal is at least 7 times the noise | holds | 9.1 times, with the measured noise; 13.5 times with the formal error, as the limit is meant; my record takes this signal from my own search and not from someone else's list, so it needs them with the measured noise | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.3 |
 | there is a dip wherever one should be | holds | the dips are too weak to look at them in parts | shown, does not decide |
 | the answer of the programs explains all the light | holds | period and day are those that explain the light of the whole star best | a duty of whoever publishes |
 | odd and even transits are equally deep | holds | 0.7 sigma apart | [Zink et al. 2021](https://doi.org/10.3847/1538-3881/ac2309), section 3.4.5 |
@@ -139,8 +139,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-228872473.91_folded-light.csv](EPIC-228872473.91_folded-light.csv), [EPIC-228872473.91_transits.csv](EPIC-228872473.91_transits.csv): folded light curve and individual transits
 - [EPIC-228872473_TIC-51640851_light-curve-files.csv](EPIC-228872473_TIC-51640851_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.

@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-30: says that one test, which is shown and does not decide, is not met.
 
+> Updated on 2026-12-31: corrected what other works say about the signal.
+
 TOI-5582.01 is a statistically validated planet around TOI-5582 (TIC 392064198), 528 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -33,23 +35,23 @@ A search of 52 public lists and archives on 2026-12-29 found no earlier validati
 
 ## What others doubted, and what I found
 
-- TOI-5582.01, [Collier and Derfer (2026)](https://auto-fpp.com/): the odds of a false alarm came out above the limit.
 - TOI-5582.01, [The TESS-Gaia hybrid catalogue](https://zenodo.org/records/25446286): a neighbouring star is close enough to be the source of the dip.
-- What I measure for TOI-5582.01: false-positive probability 0.13 percent, nearby false-positive probability 0.00032 percent, on-target probability 0.9974, signal-to-noise 13.5 sigma (`fpp_01.json`). All rules that decide hold, also those for the source of the light and the odds. One more test is shown and does not decide: one part of the light shows no clear dip where dips should be; the numbers are in `RULES.md`.
+- TOI-5582.01, [Collier and Derfer (2026)](https://auto-fpp.com/): their table flags that the light also varies outside the dips.
+- What I measure for TOI-5582.01: false-positive probability 0.13 percent, nearby false-positive probability 0.00032 percent, on-target probability 0.9974, signal-to-noise 13.5 sigma (`fpp_01.json`). All rules that decide hold, also those for the source of the light. One more test is shown and does not decide: one part of the light shows no clear dip where dips should be; the numbers are in `RULES.md`.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-5582_TIC-392064198.json](TOI-5582_TIC-392064198.json).
 - Public light-curve file list: [TOI-5582_TIC-392064198_light-curve-files.csv](TOI-5582_TIC-392064198_light-curve-files.csv).
 - Folded light and transit tables: [TOI-5582.01_folded-light.csv](TOI-5582.01_folded-light.csv), [TOI-5582.01_transits.csv](TOI-5582.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/cdd655b225ab/src/astronomy/again.py) (`python3 ../../programs/cdd655b225ab/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/cdd655b225ab/src/astronomy/twice.py --odds .` (or [twice](../../programs/cdd655b225ab/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TOI-5582, TIC 392064198, Gaia DR3 and DR4 885923389478367872, 2MASS J07223351+3025058, WISE J072233.51+302506.0.
 - Alternate spellings: TOI5582, TIC-392064198, TIC392064198.
 
@@ -57,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: says that one test, which is shown and does not decide, is not met. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.

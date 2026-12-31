@@ -2,6 +2,8 @@
 
 > Updated on 2026-12-29: corrected who first listed the signal.
 
+> Updated on 2026-12-31: says in the noise rule that the signal came from my own search.
+
 TIC 462551899, 536 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -25,7 +27,7 @@ A search of 47 public lists and archives on 2026-12-28 found no earlier validati
 - Public TESS light curves show 39 dips of TIC 462551899.01 (9.02037 days) and 80 dips of TIC 462551899.91 (4.35297 days).
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.47 percent and 0.43 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.47 percent and 0.43 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
 
 ## What is not established
 
@@ -44,15 +46,15 @@ A search of 47 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/6b41a388d5fb/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-462551899.json](TIC-462551899.json).
 - Public light-curve file list: [TIC-462551899_light-curve-files.csv](TIC-462551899_light-curve-files.csv).
 - Folded light and transit tables: [TIC-462551899.01_folded-light.csv](TIC-462551899.01_folded-light.csv), [TIC-462551899.01_transits.csv](TIC-462551899.01_transits.csv), [TIC-462551899.91_folded-light.csv](TIC-462551899.91_folded-light.csv), [TIC-462551899.91_transits.csv](TIC-462551899.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/6b41a388d5fb/src/astronomy/again.py) (`python3 ../../programs/6b41a388d5fb/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/6b41a388d5fb/src/astronomy/twice.py --odds .` (or [twice](../../programs/6b41a388d5fb/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
 - Star identifiers: TIC 462551899, Gaia DR3 and DR4 1698609816963017472, 2MASS J14575280+7222455, WISE J145752.83+722245.4, APASS 60272627.
 - Alternate spellings: TIC-462551899, TIC462551899.
 
@@ -60,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-29: corrected who first listed the signal. Earlier versions remain in the repository log.
+Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
