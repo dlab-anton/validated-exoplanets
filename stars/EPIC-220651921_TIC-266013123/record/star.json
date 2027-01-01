@@ -1,0 +1,309 @@
+{
+ "what_this_is": "The star of epic220651921 worked out again from the saved catalogue rows by star.py. No number was typed.",
+ "values": {
+  "star_parallax": {
+   "value": 4.84009,
+   "err_minus": 0.0301069,
+   "err_plus": 0.0310986,
+   "unit": "mas",
+   "replaces": null,
+   "how": "Gaia DR4 parallax minus its bias; error with the variation over the sky",
+   "source": "catalogues.json gaia_dr4.star; arXiv:2612.06191"
+  },
+  "star_distance": {
+   "value": 206.609,
+   "err_minus": 1.31962,
+   "err_plus": 1.29262,
+   "unit": "pc",
+   "replaces": null,
+   "how": "one over the corrected parallax",
+   "source": "star_parallax"
+  },
+  "star_extinction_v": {
+   "value": 0.105858,
+   "err_minus": 0.0395375,
+   "err_plus": 0.0314603,
+   "unit": "mag",
+   "replaces": null,
+   "how": "middle of what is known about the dust",
+   "source": "the TESS catalogue (Pan-STARRS map at its distance)"
+  },
+  "star_extinction_v_whole_line_of_sight": {
+   "value": 0.1531,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "mag",
+   "replaces": null,
+   "how": "all dust in this direction, an upper limit",
+   "source": "the command line"
+  },
+  "star_temperature": {
+   "value": 3558.57,
+   "err_minus": 87.7472,
+   "err_plus": 94.2511,
+   "unit": "K",
+   "replaces": null,
+   "how": "from luminosity and radius",
+   "source": "Stefan-Boltzmann"
+  },
+  "star_luminosity": {
+   "value": 0.0287456,
+   "err_minus": 0.00177922,
+   "err_plus": 0.00191684,
+   "unit": "solar luminosities",
+   "replaces": null,
+   "how": "absolute Ks and its bolometric correction",
+   "source": "Mann et al. (2015)"
+  },
+  "star_radius": {
+   "value": 0.44589,
+   "err_minus": 0.0186978,
+   "err_plus": 0.0197766,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "from absolute Ks",
+   "source": "Mann et al. (2015), table 1"
+  },
+  "star_mass": {
+   "value": 0.442621,
+   "err_minus": 0.0225646,
+   "err_plus": 0.0223163,
+   "unit": "solar masses",
+   "replaces": null,
+   "how": "from absolute Ks",
+   "source": "Mann et al. (2019), table 6"
+  },
+  "star_density": {
+   "value": 7.01442,
+   "err_minus": 0.874591,
+   "err_plus": 1.03215,
+   "unit": "g/cm3",
+   "replaces": null,
+   "how": "from mass and radius of the same samples",
+   "source": "star_mass, star_radius"
+  },
+  "star_logg": {
+   "value": 4.78518,
+   "err_minus": 0.0422452,
+   "err_plus": 0.0415298,
+   "unit": "dex",
+   "replaces": null,
+   "how": "from mass and radius of the same samples",
+   "source": "star_mass, star_radius"
+  },
+  "star_absolute_ks": {
+   "value": 5.98609,
+   "err_minus": 0.0272004,
+   "err_plus": 0.0285332,
+   "unit": "mag",
+   "replaces": null,
+   "how": "Ks without dust at the distance",
+   "source": "2MASS"
+  },
+  "star_radius_with_no_parallax_correction": {
+   "value": 0.450841,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with no parallax correction",
+   "source": "the adopted choice gives 0.4465"
+  },
+  "star_radius_with_the_median_parallax_correction_of_dr4_for_all_stars": {
+   "value": 0.447688,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but one choice changed",
+   "source": "the adopted choice gives 0.4465"
+  },
+  "star_radius_with_no_dust": {
+   "value": 0.444513,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with no dust",
+   "source": "the adopted choice gives 0.4465"
+  },
+  "star_radius_with_all_dust_of_the_line_of_sight": {
+   "value": 0.447238,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with all dust of the line of sight",
+   "source": "the adopted choice gives 0.4465"
+  },
+  "star_light_of_others_within_4_arcsec": {
+   "value": 0.0,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "of its own in G",
+   "replaces": null,
+   "how": "stars of Gaia this close are one star for 2MASS",
+   "source": "saved Gaia rows"
+  }
+ },
+ "checks": [
+  {
+   "what": "star: companion number",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.98688275,
+    "err": null,
+    "unit": "DR3.ruwe"
+   },
+   "why": "DR3.ruwe=0.98688275 (no sign). Told only: the RUWE of DR4 is newer and decides",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.044310875,
+    "err": null,
+    "unit": "DR3.ipd_gof_harmonic_amplitude"
+   },
+   "why": "DR3.ipd_gof_harmonic_amplitude=0.044310875 (no sign). Told only: no published validation limit for this number, phase 63.5701 degrees (told only)",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0,
+    "err": null,
+    "unit": "DR3.ipd_frac_multi_peak"
+   },
+   "why": "DR3.ipd_frac_multi_peak=0 (no sign). Told only: no published validation limit for this number",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.9734065,
+    "err": null,
+    "unit": "DR4.ruwe"
+   },
+   "why": "DR4.ruwe=0.9734065 (no sign). Limit > 1.4 (RAVEN §2.7.2, DR3, retained for DR4)",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.2996467,
+    "err": null,
+    "unit": "DR4.ipd_gof_harmonic_amplitude"
+   },
+   "why": "DR4.ipd_gof_harmonic_amplitude=0.2996467 (no sign). Told only: no published validation limit for this number, phase 65.8577 degrees (told only)",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0,
+    "err": null,
+    "unit": "DR4.ipd_frac_multi_peak"
+   },
+   "why": "DR4.ipd_frac_multi_peak=0 (no sign). Told only: no published validation limit for this number",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "APOGEE DR17 (not measured). No matched row",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "RAVE DR6 (not measured). No matched velocities with uncertainties",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "GALAH DR3 (not measured). No matched row",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "GALAH DR4 (not measured). No matched row",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "LAMOST DR5 (not measured). No matched velocities with uncertainties",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "LAMOST DR7 (not measured). No matched velocities with uncertainties",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "LAMOST Su (not measured). No matched velocities with uncertainties",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: companion number",
+   "state": "NOT DONE",
+   "saved": null,
+   "measured": null,
+   "why": "LAMOST Qin (not measured). No matched velocities with uncertainties",
+   "by": "companion numbers"
+  },
+  {
+   "what": "star: signs of a companion",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.9734065,
+    "err": null,
+    "unit": "RUWE"
+   },
+   "why": "RUWE 0.97, and no sign in the measurements available"
+  },
+  {
+   "what": "star: crowding",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.0,
+    "err": null,
+    "unit": "of the light"
+   },
+   "why": "0 stars within 4 arcsec with 0.0 % of its light"
+  }
+ ]
+}

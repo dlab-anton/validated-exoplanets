@@ -1,0 +1,271 @@
+{
+ "what_this_is": "The star of koi4773 worked out again from the saved catalogue rows by star.py. No number was typed.",
+ "values": {
+  "star_parallax": {
+   "value": 0.860734,
+   "err_minus": 0.0112091,
+   "err_plus": 0.0111271,
+   "unit": "mas",
+   "replaces": null,
+   "how": "Gaia DR4 parallax minus its bias; error with the variation over the sky",
+   "source": "catalogues.json gaia_dr4.star; arXiv:2612.06191"
+  },
+  "star_distance": {
+   "value": 1161.82,
+   "err_minus": 14.8462,
+   "err_plus": 15.3106,
+   "unit": "pc",
+   "replaces": null,
+   "how": "one over the corrected parallax",
+   "source": "star_parallax"
+  },
+  "star_extinction_v": {
+   "value": 0.534838,
+   "err_minus": 0.0306202,
+   "err_plus": 0.0300534,
+   "unit": "mag",
+   "replaces": null,
+   "how": "middle of what is known about the dust",
+   "source": "the TESS catalogue (Pan-STARRS map at its distance); GSP-Phot of Gaia DR4; the colour against the spectrum"
+  },
+  "star_extinction_v_whole_line_of_sight": {
+   "value": 0.6414,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "mag",
+   "replaces": null,
+   "how": "all dust in this direction, an upper limit",
+   "source": "the command line"
+  },
+  "star_temperature": {
+   "value": 6254.78,
+   "err_minus": 137.017,
+   "err_plus": 139.285,
+   "unit": "K",
+   "replaces": null,
+   "how": "mean of 2 spectra and the colours, with the limit of Tayar et al.",
+   "source": "CKS LAMOST"
+  },
+  "star_temperature_without_the_limit": {
+   "value": 6254.87,
+   "err_minus": 62.4072,
+   "err_plus": 63.2558,
+   "unit": "K",
+   "replaces": null,
+   "how": "the same without the limit of Tayar et al.",
+   "source": "star_temperature"
+  },
+  "star_luminosity": {
+   "value": 5.77841,
+   "err_minus": 0.305446,
+   "err_plus": 0.331704,
+   "unit": "solar luminosities",
+   "replaces": null,
+   "how": "absolute Ks and its bolometric correction",
+   "source": "Pecaut & Mamajek (2013)"
+  },
+  "star_luminosity_from_g": {
+   "value": 5.94467,
+   "err_minus": 0.29718,
+   "err_plus": 0.314768,
+   "unit": "solar luminosities",
+   "replaces": null,
+   "how": "absolute G and its bolometric correction, without the limit",
+   "source": "Andrae et al. (2018), table 4; Casagrande et al. (2021)"
+  },
+  "star_luminosity_from_ks": {
+   "value": 5.77699,
+   "err_minus": 0.277505,
+   "err_plus": 0.294951,
+   "unit": "solar luminosities",
+   "replaces": null,
+   "how": "absolute Ks and its bolometric correction, without the limit",
+   "source": "Pecaut & Mamajek (2013), table 4"
+  },
+  "star_radius": {
+   "value": 2.04569,
+   "err_minus": 0.0912523,
+   "err_plus": 0.100068,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "from luminosity and temperature, with the limits of Tayar et al.",
+   "source": "Stefan-Boltzmann"
+  },
+  "star_mass": {
+   "value": 1.33683,
+   "err_minus": 0.0854965,
+   "err_plus": 0.088256,
+   "unit": "solar masses",
+   "replaces": null,
+   "how": "from temperature, log g and metals, with its own log g",
+   "source": "Torres et al. (2010), table 1"
+  },
+  "star_density": {
+   "value": 0.220188,
+   "err_minus": 0.0335871,
+   "err_plus": 0.0371365,
+   "unit": "g/cm3",
+   "replaces": null,
+   "how": "from mass and radius of the same samples",
+   "source": "star_mass, star_radius"
+  },
+  "star_logg": {
+   "value": 3.94174,
+   "err_minus": 0.0542539,
+   "err_plus": 0.0513765,
+   "unit": "dex",
+   "replaces": null,
+   "how": "from mass and radius of the same samples",
+   "source": "star_mass, star_radius"
+  },
+  "star_absolute_ks": {
+   "value": 1.6547,
+   "err_minus": 0.0344494,
+   "err_plus": 0.0348483,
+   "unit": "mag",
+   "replaces": null,
+   "how": "Ks without dust at the distance",
+   "source": "2MASS"
+  },
+  "star_temperature_from_bp_rp": {
+   "value": 6299.17,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "K",
+   "replaces": null,
+   "how": "from the colour BP-RP without dust",
+   "source": "Casagrande et al. (2021), table A1"
+  },
+  "star_temperature_from_g_ks": {
+   "value": 6365.49,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "K",
+   "replaces": null,
+   "how": "from the colour G-Ks without dust",
+   "source": "Casagrande et al. (2021), table A1"
+  },
+  "star_radius_with_no_parallax_correction": {
+   "value": 2.18903,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with no parallax correction",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_radius_with_the_median_parallax_correction_of_dr4_for_all_stars": {
+   "value": 2.07059,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but one choice changed",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_radius_with_no_dust": {
+   "value": 1.98585,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with no dust",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_radius_with_all_dust_of_the_line_of_sight": {
+   "value": 2.05632,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with all dust of the line of sight",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_radius_with_the_temperature_from_bp_rp": {
+   "value": 2.03594,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with the temperature from BP-RP",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_radius_with_the_temperature_from_g_ks": {
+   "value": 2.02558,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with the temperature from G-Ks",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_radius_with_the_temperature_of_gsp_phot": {
+   "value": 2.04181,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "solar radii",
+   "replaces": null,
+   "how": "all as adopted, but with the temperature of GSP-Phot",
+   "source": "the adopted choice gives 2.044"
+  },
+  "star_light_of_others_within_4_arcsec": {
+   "value": 0.0,
+   "err_minus": null,
+   "err_plus": null,
+   "unit": "of its own in G",
+   "replaces": null,
+   "how": "stars of Gaia this close are one star for 2MASS",
+   "source": "saved Gaia rows"
+  }
+ },
+ "checks": [
+  {
+   "what": "star: spectra against colours",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 6340.0,
+    "err": 69.0,
+    "unit": "K"
+   },
+   "why": "the colours give a temperature +0.9 times the common error from the spectra"
+  },
+  {
+   "what": "star: G against Ks",
+   "state": "OK",
+   "saved": {
+    "value": 2.0766511270357038,
+    "err": 0.06920704294593882,
+    "place": "radius from G"
+   },
+   "measured": {
+    "value": 2.046584531808568,
+    "err": 0.046723803721312684,
+    "unit": "solar radii"
+   },
+   "why": "G gives +3 % light against Ks, 0.5 times the error"
+  },
+  {
+   "what": "star: signs of a companion",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.98534524,
+    "err": null,
+    "unit": "RUWE"
+   },
+   "why": "RUWE 0.99, and nothing else in the saved rows"
+  },
+  {
+   "what": "star: crowding",
+   "state": "OK",
+   "saved": null,
+   "measured": {
+    "value": 0.0,
+    "err": null,
+    "unit": "of the light"
+   },
+   "why": "0 stars within 4 arcsec with 0.0 % of its light"
+  }
+ ]
+}

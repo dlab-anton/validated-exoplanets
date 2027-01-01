@@ -1,0 +1,1750 @@
+{
+ "what_this_is": "Fixed rules, applied to the files of this record by tools/verdict. A test that was not done does not count as passed.",
+ "commit": "b70e365ddd63f878f1db97f54ecf78b44078eb16",
+ "inputs": {
+  "catalogues.json": "041e264e7efe913e794d3b43f9d80514ec1c511fd08e5a3ec613d392c770e857",
+  "data.json": "3ab42d0c92340ecd53ab1e17e66c8c778bebbf4c18436805b16fb8b3c074a377",
+  "explanation.json": "632686332a8c86436fb153fdd9787df7f6591ae8d98e5001de7d682d3fef1303",
+  "followup.json": "12d590add5cdf56314cd2b817c0cb2bd2faf6c24a150664fb729d821c19d018e",
+  "fpp_01.json": "4b491bce13e687aaec0dfcc22ec421c51022896a540c26b5744c095c1c4b5486",
+  "fpp_01_trials.csv": "6b294c8c978f43379d7d4db9f7a3aad738629063e05e0244fb869711f4addfd8",
+  "fpp_02.json": "80d64c6a76704c3eb715684b256c154fcbbe8ce5a735b0cb18ba46b514e76a84",
+  "fpp_02_trials.csv": "e50df901f52551dba92db92dedb0c8cb23b57bf8cf6265dfea4bb5e523d893d9",
+  "identity.json": "b12a40e091a3d0406d0a8d0783d92d679d35594cab9ad44ef9496017386a1c1e",
+  "odds_explained_01.json": "932a0afba230addb954d64e6c33283a4da159fbe5cbef4b64895ac4e10e91d21",
+  "odds_explained_02.json": "24d73d41b78a972f0744fa61cf779b7f0ac68d782f255aa7b4a59d2e86eb5f39",
+  "planet_01.json": "a0f428068cba31e60916a6089370dac9634cddc184003e43447ef3af83eb1526",
+  "planet_01_model.csv": "3c174d91032c7a6e5c88030d148773f8609100b6bbf68de6686395187dc0ca1e",
+  "planet_02.json": "cc7867e8c5cd5bbbcf6af8e0945387d65b92a09a86eb09da302212939cb09c99",
+  "planet_02_model.csv": "f6db4273b433f32d559067108d170ba7044386a7125d99707d22bb9f3b94e27a",
+  "prior.json": "925ef73931571be70a08b89884c837f137412176680f7ace2795f18ed8cd20af",
+  "refereed_odds.json": "369d325c44ad762847d62359f223ab58a0c79d39ae3cda2df48c3ca0de61d650",
+  "settle.json": "cb1c8debbfaecb55ee641dcaa2903b4d1e78d61a5a85ae487261385fdf3fa546",
+  "signals.json": "cb962d12347a800953a43e25c6591b19300e09b8bb87a43438013367f7f0e834",
+  "star.json": "e4e5f792e24c180cd05ac2f67b1877b4aa22e67b0d37c720858d13d9791ee9f5"
+ },
+ "signals": {
+  "01": {
+   "verdict": "VALIDATED",
+   "odds": {
+    "alone": 0.000700854,
+    "used": 0.000700854,
+    "upper": 0.000791325,
+    "factor": null,
+    "signals": [],
+    "why": "no confirmed transiting partner of the star is independent of this signal",
+    "wrong_period": 0.000662
+   },
+   "rules": [
+    {
+     "rule": "at least three transits were seen, or two that are alike",
+     "state": "HOLDS",
+     "why": "138 transits of which at least half was watched, 132 of them well enough to be measured alone",
+     "another_cause": false,
+     "room": 46.0,
+     "value": 138.0,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.7",
+      "says": "at least three valid transits, and one is valid if 75 per cent of the points of two transit lengths are there (A.3.7.1)",
+      "limit": 3,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "a transit counts if at least half of it was watched, as in our exam with planted planets"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the signal is at least 7 times the noise",
+     "state": "HOLDS",
+     "why": "9.2 times, with the measured noise; 14.0 times with the formal error, as the limit is meant",
+     "another_cause": false,
+     "room": 1.99,
+     "value": 13.96,
+     "measured_noise_required": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.7",
+      "says": "a strength of 7.1",
+      "limit": 7.1,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "there is a dip wherever one should be",
+     "state": "HOLDS",
+     "why": "in all 3 parts",
+     "another_cause": false,
+     "decides": false,
+     "source": null,
+     "not_chosen": [],
+     "shown_because": "no published source asks for this, so it is shown and does not decide"
+    },
+    {
+     "rule": "our answer explains all the light",
+     "state": "HOLDS",
+     "why": "period and day are those that explain the light of the whole star best",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "odd and even transits are equally deep",
+     "state": "HOLDS",
+     "why": "1.5 sigma apart",
+     "another_cause": false,
+     "room": 2.01,
+     "decides": true,
+     "source": {
+      "paper": "Rowe2014",
+      "place": "section 5.5",
+      "says": "above 3 sigma the transits were looked at, to be sure that the effect is real",
+      "limit": 3.0,
+      "year": 2014,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Thompson2018",
+       "place": "appendix A.4.1.4",
+       "says": "the difference over its error, equation A16: 1.1 with the scatter of the points, 11.2 or 19.8 with the whole transit",
+       "limit": 11.2,
+       "year": 2018,
+       "validation": false,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the times of odd and even transits fit one period",
+     "state": "HOLDS",
+     "why": "the even ones come 2.0 minutes earlier than halfway between the odd ones, 0.1 sigma",
+     "another_cause": false,
+     "room": 34.8,
+     "decides": false,
+     "source": null,
+     "not_chosen": [],
+     "shown_because": "Twicken et al. (2018, section 3.3) ask this for Kepler, but take the length of a transit as the error, which only a shift of hours can miss. With the errors of the times it is much sharper than anything published, and a planet near twice the period can make such a shift too. So it is shown, and a person looks"
+    },
+    {
+     "rule": "no second eclipse",
+     "state": "HOLDS",
+     "why": "noise alone gives the strongest dip outside the transits in 77.4 per cent of searches, from 161 orbits (137 orbits at its phase)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.4.1.2",
+      "says": "a second event that is significant and unique",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 -0.01, permutation p 0.45 over 2000 shuffles, 32 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no neighbour can be the source",
+     "state": "HOLDS",
+     "why": "ON TARGET: the target 0.9978, all other stars together 0.0022, from the place that the Kepler project measured (DR25). The likeliest other one is 2078802624118065280, 13.3 arcsec away, with 0.0015; it would need an eclipse of 9.12 per cent",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit",
+      "limit": 0.001,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4.1",
+       "says": "and below an NFPP of 0.001",
+       "limit": 0.001,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the lost light comes from the star",
+     "state": "HOLDS",
+     "why": "ON TARGET: the target 0.9978, all other stars together 0.0022, from the place that the Kepler project measured (DR25). The likeliest other one is 2078802624118065280, 13.3 arcsec away, with 0.0015; it would need an eclipse of 9.12 per cent",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit",
+      "limit": 0.001,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4.1",
+       "says": "and below an NFPP of 0.001",
+       "limit": 0.001,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the length of the transit fits this star",
+     "state": "HOLDS",
+     "why": "it asks for a star of 0.0047 to 0.27 g/cm3, and this one has 0.22",
+     "another_cause": false,
+     "room": 3.63,
+     "decides": false,
+     "source": null,
+     "not_chosen": [],
+     "shown_because": "no published source asks for this, so it is shown and does not decide"
+    },
+    {
+     "rule": "the chance of another cause is below 0.015",
+     "state": "HOLDS",
+     "why": "0.0007",
+     "another_cause": false,
+     "room": 21.4,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit, of the mean of 20 runs",
+      "limit": 0.015,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4",
+       "says": "a planet is validated below an FPP of 0.015",
+       "limit": 0.015,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "no other period: settled, and the chance is below 0.01",
+     "state": "HOLDS",
+     "why": "0.00066 that the period is another one. The equation alone says 1.6e-12. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period",
+     "another_cause": false,
+     "room": 15.1,
+     "value": 0.000662,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "section 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the dip is not instrumental noise",
+     "state": "HOLDS",
+     "why": "in Kepler DR25 the period is 8.85 days (at most 12 days, score 0.52), outside the Kepler instrumental false-alarm region of Burke et al. (2019)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "sections 3 and 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level against systematic false alarms of the Kepler light, measured from the DR25 inverted and scrambled kernel density ratio in transit count and MES (P > 12 d, fewer than 100 transits, MES < 15)",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "that is sure, also at the upper end of its range",
+     "state": "HOLDS",
+     "why": "upper end 0.00079",
+     "another_cause": false,
+     "room": 19.0,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the mean of 20 runs is held against the limit",
+      "limit": null,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the part of known neighbours is below 0.001",
+     "state": "HOLDS",
+     "why": "0",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit",
+      "limit": 0.001,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4.1",
+       "says": "and below an NFPP of 0.001",
+       "limit": 0.001,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the data are fast enough for the method",
+     "state": "HOLDS",
+     "why": "one measurement every 1766 s. With Kepler and K2, planets were validated at this pace",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Rowe2014",
+      "place": "section 2",
+      "says": "planets validated from 29.4-minute Kepler long-cadence light curves",
+      "limit": 1800.0,
+      "year": 2014,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "it is smaller than 8 Earth radii",
+     "state": "HOLDS",
+     "why": "1.35 Earth radii, with its error up to 1.4",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Giacalone2021",
+      "place": "on planets above 8 Earth radii",
+      "says": "brown dwarfs and small stars have the same size, so the odds alone do not hold there",
+      "limit": 8.0,
+      "year": 2021,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Christiansen2025",
+       "place": "section 2.1.1",
+       "says": "up to 30 Jupiter masses the archive calls it a planet",
+       "limit": 30.0,
+       "year": 2025,
+       "validation": false,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": "3-sigma circular upper mass limit from Gaia DR4 speeds at star mass +1 sigma below 30 Jupiter masses, AND combined FPP below 0.015 with our open-list prior (15:4:65) and host star mass error integrated over"
+      },
+      {
+       "paper": "Kunimoto2025",
+       "place": "section 7.2",
+       "says": "the same limit, after Giacalone et al.",
+       "limit": 8.0,
+       "year": 2025,
+       "validation": false,
+       "refereed": true,
+       "authority": false,
+       "looser": 0,
+       "ours": ""
+      },
+      {
+       "paper": "Mireles2023",
+       "place": "section 3.3",
+       "says": "a planet of 9.4 Earth radii validated with a 3-sigma circular upper mass limit of 9.27 Jupiter masses from speeds",
+       "limit": null,
+       "year": 2023,
+       "validation": false,
+       "refereed": true,
+       "authority": false,
+       "looser": 0,
+       "ours": ""
+      },
+      {
+       "paper": "Mayo2018",
+       "place": "section 5",
+       "says": "above it only if speeds of the star rule out a pair of stars",
+       "limit": 8.0,
+       "year": 2018,
+       "validation": false,
+       "refereed": true,
+       "authority": false,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the star shows no sign of a companion",
+     "state": "HOLDS",
+     "why": "RUWE 0.99",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "RUWE of at most 1.4",
+      "limit": 1.4,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "above it, or with any other sign, the odds have to hold with a companion taken for certain, as RAVEN takes it"
+     },
+     "not_chosen": [
+      {
+       "paper": "Hadjigeorghiou2026",
+       "place": "section 2.7.2",
+       "says": "the fraction of double stars is set to 1 for a RUWE above 1.4, and the star is not left out",
+       "limit": 1.4,
+       "year": 2026,
+       "validation": true,
+       "refereed": true,
+       "authority": false,
+       "looser": 1,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "a sharp image shows no companion",
+     "state": "HOLDS",
+     "why": "0 images with a contrast curve. There is none, so the odds have to be low enough without",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "no listed companion that is not a star of the field within 1.5 arcsec",
+      "limit": 1.5,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no observation contradicts it",
+     "state": "HOLDS",
+     "why": "none does",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "nobody has shown that it is a false alarm",
+     "state": "HOLDS",
+     "why": "no source says so",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "others' refereed odds agree, or the difference is explained",
+     "state": "HOLDS",
+     "why": "others reckoned: Morton et al. 2016 (J/ApJ/822/86/table6) FPP 0.03 (limit 0.015); Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.952728 (limit 0.5). same 132 transits; boxy part 0.02 (artificial steep-sides test, EB parts sum to 1.2e-05); radius ratio 0.00599 and impact parameter 0.19 put ingress at 0.62 percent; signal 9.2 times noise, noise test outside the noise region (period 8.85 days, at most 12 days); my FPP 0.07 percent still differs (author)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the search for earlier work was complete",
+     "state": "HOLDS",
+     "why": "every source that could hold a word on this planet answered. SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 30 December 2026.",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "every archive that was asked about the star has answered",
+     "state": "HOLDS",
+     "why": "yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 55 times in a row. It is left alone for 1 more minutes",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    }
+   ],
+   "because": [],
+   "telescope": "Kepler",
+   "switched_off": [
+    {
+     "off": "what others wrote",
+     "kind": "evidence",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "at least three transits were seen, or two that are alike",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the signal is at least 7 times the noise",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "there is a dip wherever one should be",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "our answer explains all the light",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "odd and even transits are equally deep",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the times of odd and even transits fit one period",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no neighbour can be the source",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the lost light comes from the star",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the length of the transit fits this star",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the chance of another cause is below 0.015",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no other period: settled, and the chance is below 0.01",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the dip is not instrumental noise",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "that is sure, also at the upper end of its range",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the part of known neighbours is below 0.001",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the data are fast enough for the method",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "it is smaller than 8 Earth radii",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the star shows no sign of a companion",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "a sharp image shows no companion",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no observation contradicts it",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "nobody has shown that it is a false alarm",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "others' refereed odds agree, or the difference is explained",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the search for earlier work was complete",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "every archive that was asked about the star has answered",
+     "kind": "rule",
+     "fpp": 0.000700854,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    }
+   ],
+   "elsewhere": null
+  },
+  "02": {
+   "verdict": "VALIDATED",
+   "odds": {
+    "alone": 0.00106465,
+    "used": 0.00106465,
+    "upper": 0.0011821,
+    "factor": null,
+    "signals": [],
+    "why": "no confirmed transiting partner of the star is independent of this signal",
+    "wrong_period": 0.0012
+   },
+   "rules": [
+    {
+     "rule": "at least three transits were seen, or two that are alike",
+     "state": "HOLDS",
+     "why": "111 transits of which at least half was watched, 100 of them well enough to be measured alone",
+     "another_cause": false,
+     "room": 37.0,
+     "value": 111.0,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.7",
+      "says": "at least three valid transits, and one is valid if 75 per cent of the points of two transit lengths are there (A.3.7.1)",
+      "limit": 3,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "a transit counts if at least half of it was watched, as in our exam with planted planets"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the signal is at least 7 times the noise",
+     "state": "HOLDS",
+     "why": "8.0 times, with the measured noise; 12.0 times with the formal error, as the limit is meant",
+     "another_cause": false,
+     "room": 1.71,
+     "value": 11.99,
+     "measured_noise_required": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.7",
+      "says": "a strength of 7.1",
+      "limit": 7.1,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "there is a dip wherever one should be",
+     "state": "HOLDS",
+     "why": "in all 3 parts",
+     "another_cause": false,
+     "decides": false,
+     "source": null,
+     "not_chosen": [],
+     "shown_because": "no published source asks for this, so it is shown and does not decide"
+    },
+    {
+     "rule": "our answer explains all the light",
+     "state": "HOLDS",
+     "why": "period and day are those that explain the light of the whole star best",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "odd and even transits are equally deep",
+     "state": "HOLDS",
+     "why": "1.9 sigma apart",
+     "another_cause": false,
+     "room": 1.58,
+     "decides": true,
+     "source": {
+      "paper": "Rowe2014",
+      "place": "section 5.5",
+      "says": "above 3 sigma the transits were looked at, to be sure that the effect is real",
+      "limit": 3.0,
+      "year": 2014,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Thompson2018",
+       "place": "appendix A.4.1.4",
+       "says": "the difference over its error, equation A16: 1.1 with the scatter of the points, 11.2 or 19.8 with the whole transit",
+       "limit": 11.2,
+       "year": 2018,
+       "validation": false,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "no second eclipse",
+     "state": "HOLDS",
+     "why": "noise alone gives the strongest dip outside the transits in 40.9 per cent of searches, from 130 orbits (98 orbits at its phase)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.4.1.2",
+      "says": "a second event that is significant and unique",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 +0.44, permutation p 0.0029 over 50000 shuffles, 33 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no neighbour can be the source",
+     "state": "HOLDS",
+     "why": "ON TARGET: the target 0.9988, all other stars together 0.0012, from the place that the Kepler project measured (DR25). The likeliest other one is 2078802624118065280, 13.3 arcsec away, with 0.00053; it would need an eclipse of 8.68 per cent",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit",
+      "limit": 0.001,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4.1",
+       "says": "and below an NFPP of 0.001",
+       "limit": 0.001,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the lost light comes from the star",
+     "state": "HOLDS",
+     "why": "ON TARGET: the target 0.9988, all other stars together 0.0012, from the place that the Kepler project measured (DR25). The likeliest other one is 2078802624118065280, 13.3 arcsec away, with 0.00053; it would need an eclipse of 8.68 per cent",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit",
+      "limit": 0.001,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4.1",
+       "says": "and below an NFPP of 0.001",
+       "limit": 0.001,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the length of the transit fits this star",
+     "state": "HOLDS",
+     "why": "it asks for a star of 0.0033 to 0.22 g/cm3, and this one has 0.22",
+     "another_cause": false,
+     "room": 3.0,
+     "decides": false,
+     "source": null,
+     "not_chosen": [],
+     "shown_because": "no published source asks for this, so it is shown and does not decide"
+    },
+    {
+     "rule": "the chance of another cause is below 0.015",
+     "state": "HOLDS",
+     "why": "0.0011",
+     "another_cause": false,
+     "room": 14.1,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit, of the mean of 20 runs",
+      "limit": 0.015,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4",
+       "says": "a planet is validated below an FPP of 0.015",
+       "limit": 0.015,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "no other period: settled, and the chance is below 0.01",
+     "state": "HOLDS",
+     "why": "0.0012 that the period is another one. The equation alone says 5e-09. The rest is what it cannot weigh: of 3087 periods that it settled for planted planets, 87 were wrong. A second program, blind on the same light, settles the same period",
+     "another_cause": false,
+     "room": 8.33,
+     "value": 0.0012,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "section 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the dip is not instrumental noise",
+     "state": "HOLDS",
+     "why": "in Kepler DR25 the period is 11.14 days (at most 12 days, score 0.99), outside the Kepler instrumental false-alarm region of Burke et al. (2019)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Burke2019",
+      "place": "sections 3 and 7",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level against systematic false alarms of the Kepler light, measured from the DR25 inverted and scrambled kernel density ratio in transit count and MES (P > 12 d, fewer than 100 transits, MES < 15)",
+      "limit": 0.01,
+      "year": 2019,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "that is sure, also at the upper end of its range",
+     "state": "HOLDS",
+     "why": "upper end 0.0012",
+     "another_cause": false,
+     "room": 12.7,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the mean of 20 runs is held against the limit",
+      "limit": null,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the part of known neighbours is below 0.001",
+     "state": "HOLDS",
+     "why": "0",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "the same limit",
+      "limit": 0.001,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Giacalone2021",
+       "place": "section 4.1",
+       "says": "and below an NFPP of 0.001",
+       "limit": 0.001,
+       "year": 2021,
+       "validation": true,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the data are fast enough for the method",
+     "state": "HOLDS",
+     "why": "one measurement every 1766 s. With Kepler and K2, planets were validated at this pace",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Rowe2014",
+      "place": "section 2",
+      "says": "planets validated from 29.4-minute Kepler long-cadence light curves",
+      "limit": 1800.0,
+      "year": 2014,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "it is smaller than 8 Earth radii",
+     "state": "HOLDS",
+     "why": "1.39 Earth radii, with its error up to 1.5",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Giacalone2021",
+      "place": "on planets above 8 Earth radii",
+      "says": "brown dwarfs and small stars have the same size, so the odds alone do not hold there",
+      "limit": 8.0,
+      "year": 2021,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": [
+      {
+       "paper": "Christiansen2025",
+       "place": "section 2.1.1",
+       "says": "up to 30 Jupiter masses the archive calls it a planet",
+       "limit": 30.0,
+       "year": 2025,
+       "validation": false,
+       "refereed": true,
+       "authority": true,
+       "looser": 0,
+       "ours": "3-sigma circular upper mass limit from Gaia DR4 speeds at star mass +1 sigma below 30 Jupiter masses, AND combined FPP below 0.015 with our open-list prior (15:4:65) and host star mass error integrated over"
+      },
+      {
+       "paper": "Kunimoto2025",
+       "place": "section 7.2",
+       "says": "the same limit, after Giacalone et al.",
+       "limit": 8.0,
+       "year": 2025,
+       "validation": false,
+       "refereed": true,
+       "authority": false,
+       "looser": 0,
+       "ours": ""
+      },
+      {
+       "paper": "Mireles2023",
+       "place": "section 3.3",
+       "says": "a planet of 9.4 Earth radii validated with a 3-sigma circular upper mass limit of 9.27 Jupiter masses from speeds",
+       "limit": null,
+       "year": 2023,
+       "validation": false,
+       "refereed": true,
+       "authority": false,
+       "looser": 0,
+       "ours": ""
+      },
+      {
+       "paper": "Mayo2018",
+       "place": "section 5",
+       "says": "above it only if speeds of the star rule out a pair of stars",
+       "limit": 8.0,
+       "year": 2018,
+       "validation": false,
+       "refereed": true,
+       "authority": false,
+       "looser": 0,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "the star shows no sign of a companion",
+     "state": "HOLDS",
+     "why": "RUWE 0.99",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "RUWE of at most 1.4",
+      "limit": 1.4,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "above it, or with any other sign, the odds have to hold with a companion taken for certain, as RAVEN takes it"
+     },
+     "not_chosen": [
+      {
+       "paper": "Hadjigeorghiou2026",
+       "place": "section 2.7.2",
+       "says": "the fraction of double stars is set to 1 for a RUWE above 1.4, and the star is not left out",
+       "limit": 1.4,
+       "year": 2026,
+       "validation": true,
+       "refereed": true,
+       "authority": false,
+       "looser": 1,
+       "ours": ""
+      }
+     ]
+    },
+    {
+     "rule": "a sharp image shows no companion",
+     "state": "HOLDS",
+     "why": "0 images with a contrast curve. There is none, so the odds have to be low enough without",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Collier2026",
+      "place": "section 4.7",
+      "says": "no listed companion that is not a star of the field within 1.5 arcsec",
+      "limit": 1.5,
+      "year": 2026,
+      "validation": true,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no observation contradicts it",
+     "state": "HOLDS",
+     "why": "none does",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "nobody has shown that it is a false alarm",
+     "state": "HOLDS",
+     "why": "no source says so",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "others' refereed odds agree, or the difference is explained",
+     "state": "HOLDS",
+     "why": "others reckoned: Valizadegan et al. 2023 (J/AJ/166/28/table11) Score2 0.102283 (limit 0.5). same Kepler light (100 transits); classifier score is not an FPP; Kepler final vetting candidate (score 0.989); noise test outside the noise region (period 11.14 days, at most 12 days); my test on false positives with such scores is still open (author)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "the search for earlier work was complete",
+     "state": "HOLDS",
+     "why": "every source that could hold a word on this planet answered. SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 30 December 2026.",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "every archive that was asked about the star has answered",
+     "state": "HOLDS",
+     "why": "yes, all that are needed. Without an answer so far: dust_3d: argonaut.skymaps.info: timeout, 55 times in a row. It is left alone for 1 more minutes",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": null,
+      "place": null,
+      "says": "a duty of whoever publishes, without a limit"
+     },
+     "not_chosen": []
+    }
+   ],
+   "because": [],
+   "telescope": "Kepler",
+   "switched_off": [
+    {
+     "off": "what others wrote",
+     "kind": "evidence",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "at least three transits were seen, or two that are alike",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the signal is at least 7 times the noise",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "there is a dip wherever one should be",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "our answer explains all the light",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "odd and even transits are equally deep",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no neighbour can be the source",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the lost light comes from the star",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the length of the transit fits this star",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the chance of another cause is below 0.015",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no other period: settled, and the chance is below 0.01",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the dip is not instrumental noise",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "that is sure, also at the upper end of its range",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the part of known neighbours is below 0.001",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the data are fast enough for the method",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "it is smaller than 8 Earth radii",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the star shows no sign of a companion",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "a sharp image shows no companion",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no observation contradicts it",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "nobody has shown that it is a false alarm",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "others' refereed odds agree, or the difference is explained",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "the search for earlier work was complete",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "every archive that was asked about the star has answered",
+     "kind": "rule",
+     "fpp": 0.00106465,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    }
+   ],
+   "elsewhere": null
+  }
+ }
+}
