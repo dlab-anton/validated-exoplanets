@@ -1,9 +1,80 @@
 {
  "what_this_is": "The chance that signal 02 is no planet, by fpp.py with TRICERATOPS 1.1.0. No number was typed.",
- "at": "2026-12-29T06:40:59Z",
+ "listed_companions": {
+  "input_sha256": "fbbedc31674776f854453e6179b35661d8c94422779b16347ce952177c8b3067",
+  "components": [
+   {
+    "id": "165317331",
+    "catalogued": true,
+    "sep_arcsec": 18.9637,
+    "pa_deg": null,
+    "method": "T",
+    "contrasts": [
+     3.8106
+    ],
+    "replace": false,
+    "rows": [
+     "25446210/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:113",
+     "25446210/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:114"
+    ],
+    "old_ratio": 0.0253147,
+    "cases": [
+     {
+      "dm": 3.8106,
+      "ratio": 0.0254386,
+      "share": 0.0240396,
+      "stellar": [
+       0.97,
+       0.886593,
+       5539.0
+      ],
+      "required_depth": 0.0138633
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "incomplete": 0,
+  "radius_factor": 1.00006,
+  "radius_earth": 1.19124,
+  "original_radius_earth": 1.19117,
+  "draws": 1000000,
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120
+  ]
+ },
+ "at": "2026-12-30T20:51:53Z",
  "version": "1.1.0",
+ "commit": "ca1a052a5007",
  "light_sum": "81d7c0b61b788120",
  "values": {
+  "planet_radius_diluted": {
+   "value": 1.19124,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "Earth radii",
+   "how": "Furlan et al. 2017 eq. 5, additional aperture light only",
+   "source": "companions.json"
+  },
   "fpp": {
    "value": 0.00424396,
    "err_plus": 0.000113063,
@@ -343,6 +414,11 @@
    "what": "a pair of stars ruled out by speeds",
    "state": "OK",
    "why": "Gaia measured the speed of the star 24 times across 20 visibility periods. It scatters by 1.3 km/s. The lightest star in this period would swing it by 17, a twin in twice the period by 74, on a round orbit. Stretched orbits can hide: of all that such pairs have, 0.00011 and 0.00013 would look as quiet. So these scenarios keep this share: EB 0.000112576229, PEB 0.000112576229, EBx2P 0.000130811049, PEBx2P 0.000130811049. The table of the trials has them whole"
+  },
+  {
+   "what": "listed companions",
+   "state": "OK",
+   "why": "Main trials include listed hosts. Other runs and first trials retain the original field. Missing stellar properties use the TRICERATOPS solar defaults."
   },
   {
    "what": "limit of published validations: high cadence",
@@ -947,20 +1023,40 @@
   {
    "what": "fast scoring",
    "state": "OK",
-   "why": "all trials reused from earlier run"
+   "why": "fpp_fast (fpp_kernels.c) scored 48 trials"
   }
  ],
- "depends_on": [],
+ "depends_on": [
+  {
+   "what": "without listed companions",
+   "kind": "without evidence",
+   "fpp": 0.00424396,
+   "range": [
+    0.00413316,
+    0.00435702
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00424396,
+   "nfpp_plain": 0.0,
+   "trials": 20,
+   "sentence": "The original field, before adding the listed stars."
+  }
+ ],
  "runs": [
   {
    "what": "first trials",
    "trials": 8,
-   "inputs": "ac32b79423b3e16f"
+   "inputs": "ea25fe5476ab994e"
   },
   {
    "what": "main",
    "trials": 20,
-   "inputs": "ac32b79423b3e16f"
+   "inputs": "ac4e4ac7f035e153"
+  },
+  {
+   "what": "without listed companions",
+   "trials": 20,
+   "inputs": "ea25fe5476ab994e"
   }
  ],
  "evidence": {

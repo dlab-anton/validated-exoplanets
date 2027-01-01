@@ -1,0 +1,4 @@
+#!/bin/bash
+# Is there one more planet at this star? What is found, and what would have been found
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+exec "${MEASURE_PYTHON:-$(p=$(python3 -IBS "$here/own.py" python_measure); echo "${p:-python3}")}" -IB "$here/seek.py" "$@"

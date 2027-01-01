@@ -1,0 +1,3 @@
+#!/bin/bash
+# Has somebody listed this star or this signal already?
+exec python3 -IBS "$(dirname -- "$(realpath -- "$0")")/../src/astronomy/listed.py" "$@"
