@@ -10,7 +10,7 @@ KOI-7432.01 is a statistically validated planet around KOI-7432 (KIC 11286311, T
 
 ## Who found it
 
-- KOI-7432.01 was first listed by the Kepler project (reported in 2016); newly validated here. Thompson et al. 2015 and Coughlin et al. 2016 detected the signal too.
+- In the lists I searched, KOI-7432.01 was first listed by the Kepler project (reported in 2016); newly validated here. Thompson et al. 2015 and Coughlin et al. 2016 detected the signal too.
 
 A search of 53 public lists and archives on 2026-12-29 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-29.
 
@@ -53,15 +53,15 @@ KOI-7432.01 — I found 6 other entries. None raises a further objection. ([reco
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/97cce6141658/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-7432_TIC-350813593.json](KOI-7432_TIC-350813593.json).
 - Public light-curve file list: [KOI-7432_TIC-350813593_light-curve-files.csv](KOI-7432_TIC-350813593_light-curve-files.csv).
-- Folded light and transit tables: [KOI-7432.01_folded-light.csv](KOI-7432.01_folded-light.csv), [KOI-7432.01_transits.csv](KOI-7432.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/97cce6141658/src/astronomy/again.py) (`python3 ../../programs/97cce6141658/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/97cce6141658/src/astronomy/twice.py --odds .` (or [twice](../../programs/97cce6141658/tools/twice)).
+- Folded light and transit tables: [KOI-7432.01_transit_folded_light.csv](KOI-7432.01_transit_folded_light.csv) (the numbers of the picture), [KOI-7432.01_folded-light.csv](KOI-7432.01_folded-light.csv), [KOI-7432.01_transits.csv](KOI-7432.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: KOI-7432, KIC 11286311, TIC 350813593, Gaia DR3 and DR4 2131952054124268928, 2MASS J19023283+4900328.
 - Alternate spellings: KOI7432, KIC-11286311, KIC11286311, TIC-350813593, TIC350813593.
 
@@ -69,4 +69,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2027-01-01: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

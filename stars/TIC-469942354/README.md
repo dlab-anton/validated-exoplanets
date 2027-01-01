@@ -10,16 +10,16 @@ TIC 469942354.91 is a statistically validated planet around TIC 469942354, 211 p
 
 ## Who found it
 
-- TIC 469942354.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09.
+- In the lists I searched, TIC 469942354.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09.
 
-A search of 46 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 46 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 36 repeating dips of TIC 469942354.91 every 3.59347 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.49 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.49 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 - Without the pixel-image check, TIC 469942354.91 still has a false-positive probability of 0.49 percent and passes validation.
 
 ## What is not established
@@ -40,15 +40,15 @@ A search of 46 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/bfd289b3a63a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-469942354.json](TIC-469942354.json).
 - Public light-curve file list: [TIC-469942354_light-curve-files.csv](TIC-469942354_light-curve-files.csv).
-- Folded light and transit tables: [TIC-469942354.91_folded-light.csv](TIC-469942354.91_folded-light.csv), [TIC-469942354.91_transits.csv](TIC-469942354.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/bfd289b3a63a/src/astronomy/again.py) (`python3 ../../programs/bfd289b3a63a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/bfd289b3a63a/src/astronomy/twice.py --odds .` (or [twice](../../programs/bfd289b3a63a/tools/twice)).
+- Folded light and transit tables: [TIC-469942354.91_transit_folded_light.csv](TIC-469942354.91_transit_folded_light.csv) (the numbers of the picture), [TIC-469942354.91_folded-light.csv](TIC-469942354.91_folded-light.csv), [TIC-469942354.91_transits.csv](TIC-469942354.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 469942354, Gaia DR3 and DR4 4926681913508740992, 2MASS J00411646-5000243, WISE J004116.53-500024.9, TYC 8030-01152-1.
 - Alternate spellings: TIC-469942354, TIC469942354.
 
@@ -56,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

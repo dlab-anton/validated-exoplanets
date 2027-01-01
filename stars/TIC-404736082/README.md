@@ -20,8 +20,8 @@ I first published these 2 planets around TIC 404736082, 157 parsecs away one by 
 
 ## Who found it
 
-- TIC 404736082.01 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413, and again by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
-- TIC 404736082.91 was first listed by Lafarga and co-authors and Salinas and co-authors, as unlinked dips on 2026-03-25.
+- In the lists I searched, TIC 404736082.01 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413, and again by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
+- In the lists I searched, TIC 404736082.91 was first listed by Lafarga and co-authors and Salinas and co-authors, as unlinked dips on 2026-03-25.
 
 Earlier work was searched on 2026-12-10, before the first publication on 2026-12-11 ([10.5281/zenodo.25075178](https://doi.org/10.5281/zenodo.25075178)).
 
@@ -45,15 +45,15 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-404736082.json](TIC-404736082.json).
 - Public light-curve file list: [TIC-404736082_light-curve-files.csv](TIC-404736082_light-curve-files.csv).
-- Folded light and transit tables: [TIC-404736082.01_folded-light.csv](TIC-404736082.01_folded-light.csv), [TIC-404736082.01_transits.csv](TIC-404736082.01_transits.csv), [TIC-404736082.91_folded-light.csv](TIC-404736082.91_folded-light.csv), [TIC-404736082.91_transits.csv](TIC-404736082.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
+- Folded light and transit tables: [TIC-404736082.01_transit_folded_light.csv](TIC-404736082.01_transit_folded_light.csv) (the numbers of the picture), [TIC-404736082.01_folded-light.csv](TIC-404736082.01_folded-light.csv), [TIC-404736082.01_transits.csv](TIC-404736082.01_transits.csv), [TIC-404736082.91_transit_folded_light.csv](TIC-404736082.91_transit_folded_light.csv) (the numbers of the picture), [TIC-404736082.91_folded-light.csv](TIC-404736082.91_folded-light.csv), [TIC-404736082.91_transits.csv](TIC-404736082.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 404736082, Gaia DR3 and DR4 77946720050797696, 2MASS J02012460+1444222, WISE J020124.60+144421.2, TYC 0629-00760-1.
 - Alternate spellings: TIC-404736082, TIC404736082.
 
@@ -61,4 +61,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

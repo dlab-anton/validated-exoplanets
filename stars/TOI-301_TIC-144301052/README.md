@@ -12,16 +12,16 @@ TOI-301.01 is a statistically validated planet around TOI-301 (TIC 144301052), 6
 
 ## Who found it
 
-- TOI-301.01 was first listed by TESS project on 2018-12-20.
+- In the lists I searched, TOI-301.01 was first listed by TESS project on 2018-12-20.
 
-A search of 45 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 2026-12-28.
+A search of 45 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 2026-12-28.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 37 repeating dips of TOI-301.01 every 3.74402 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -42,15 +42,15 @@ A search of 45 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-301_TIC-144301052.json](TOI-301_TIC-144301052.json).
 - Public light-curve file list: [TOI-301_TIC-144301052_light-curve-files.csv](TOI-301_TIC-144301052_light-curve-files.csv).
-- Folded light and transit tables: [TOI-301.01_folded-light.csv](TOI-301.01_folded-light.csv), [TOI-301.01_transits.csv](TOI-301.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Folded light and transit tables: [TOI-301.01_transit_folded_light.csv](TOI-301.01_transit_folded_light.csv) (the numbers of the picture), [TOI-301.01_folded-light.csv](TOI-301.01_folded-light.csv), [TOI-301.01_transits.csv](TOI-301.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-301, TIC 144301052, Gaia DR3 and DR4 6535464989145617920, 2MASS J23371139-4200369, WISE J233711.37-420037.0.
 - Alternate spellings: TOI301, TIC-144301052, TIC144301052.
 
@@ -58,4 +58,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: added Gaia's single velocity measurements of the star; checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

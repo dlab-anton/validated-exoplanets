@@ -119,12 +119,14 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 ## Files in this folder
 
 - [TOI-1692_TIC-288636342.json](TOI-1692_TIC-288636342.json): machine-readable summary
+- [TOI-1692.01_transit_folded_light.csv](TOI-1692.01_transit_folded_light.csv): the numbers that the folded light in TOI-1692.01_transit.svg is drawn with
+- [TOI-1692.02_transit_folded_light.csv](TOI-1692.02_transit_folded_light.csv): the numbers that the folded light in TOI-1692.02_transit.svg is drawn with
 - [TOI-1692.01_folded-light.csv](TOI-1692.01_folded-light.csv), [TOI-1692.01_transits.csv](TOI-1692.01_transits.csv): folded light curve and individual transits
 - [TOI-1692.02_folded-light.csv](TOI-1692.02_folded-light.csv), [TOI-1692.02_transits.csv](TOI-1692.02_transits.csv): folded light curve and individual transits
 - [TOI-1692_TIC-288636342_light-curve-files.csv](TOI-1692_TIC-288636342_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

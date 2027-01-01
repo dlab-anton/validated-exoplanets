@@ -10,16 +10,16 @@ TIC 362063952.91 is a statistically validated planet around TIC 362063952, 198 p
 
 ## Who found it
 
-- TIC 362063952.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09.
+- In the lists I searched, TIC 362063952.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09.
 
-A search of 50 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 50 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 18 repeating dips of TIC 362063952.91 every 9.91491 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.57 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.57 percent. All 23 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -41,15 +41,15 @@ A search of 50 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-362063952.json](TIC-362063952.json).
 - Public light-curve file list: [TIC-362063952_light-curve-files.csv](TIC-362063952_light-curve-files.csv).
-- Folded light and transit tables: [TIC-362063952.91_folded-light.csv](TIC-362063952.91_folded-light.csv), [TIC-362063952.91_transits.csv](TIC-362063952.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/cdd655b225ab/src/astronomy/again.py) (`python3 ../../programs/cdd655b225ab/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/cdd655b225ab/src/astronomy/twice.py --odds .` (or [twice](../../programs/cdd655b225ab/tools/twice)).
+- Folded light and transit tables: [TIC-362063952.91_transit_folded_light.csv](TIC-362063952.91_transit_folded_light.csv) (the numbers of the picture), [TIC-362063952.91_folded-light.csv](TIC-362063952.91_folded-light.csv), [TIC-362063952.91_transits.csv](TIC-362063952.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 362063952, Gaia DR3 and DR4 1365839186843014528, 2MASS J17145792+4751308, WISE J171457.90+475131.0, TYC 3504-01989-1.
 - Alternate spellings: TIC-362063952, TIC362063952.
 
@@ -57,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

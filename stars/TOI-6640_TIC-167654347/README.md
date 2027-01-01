@@ -24,18 +24,18 @@ TOI-6640 (TIC 167654347), 201 parsecs away, has 3 statistically validated planet
 
 ## Who found it
 
-- TOI-6640.01 was first listed by TESS project on 2023-08-15.
-- TOI-6640.02 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user munavarhussain on 2023-12-02.
-- TOI-6640.91 was first listed by the TESS mission's own signal search, then the Bayesian Exoplanets catalogue on 2026-09-24, and in a report by Zacharopoulos on 2026-12-17 in Zenodo record 25327939.
+- In the lists I searched, TOI-6640.01 was first listed by TESS project on 2023-08-15.
+- In the lists I searched, TOI-6640.02 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user munavarhussain on 2023-12-02.
+- In the lists I searched, TOI-6640.91 was first listed by the TESS mission's own signal search, then the Bayesian Exoplanets catalogue on 2026-09-24, and in a report by Zacharopoulos on 2026-12-17 in Zenodo record 25327939.
 
-A search of 41 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 23 earlier works for this signal, notably [zenodo:25446285](https://zenodo.org/records/25446286), [github:mariyaholic/ad_astra](https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-a6595fee2744ffc9/REPORT.md), and found no prior validation.
+A search of 41 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 23 earlier works for this signal, notably [zenodo:25446285](https://zenodo.org/records/25446286), [github:mariyaholic/ad_astra](https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-a6595fee2744ffc9/REPORT.md), and found no prior validation.
 
 ## Why these pass as planets
 
 - Public TESS light curves show 84 repeating dips across 3 signals, with periods from 16.93579 to 47.51436 days.
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent to 0.49 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent to 0.49 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 - Without the pixel-image check, nearby stars raise the chance of a nearby false positive to 0.41 percent, so TOI-6640.02 would not pass validation.
 
 ## What is not established
@@ -55,15 +55,15 @@ A search of 41 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-6640_TIC-167654347.json](TOI-6640_TIC-167654347.json).
 - Public light-curve file list: [TOI-6640_TIC-167654347_light-curve-files.csv](TOI-6640_TIC-167654347_light-curve-files.csv).
-- Folded light and transit tables: [TOI-6640.01_folded-light.csv](TOI-6640.01_folded-light.csv), [TOI-6640.01_transits.csv](TOI-6640.01_transits.csv), [TOI-6640.02_folded-light.csv](TOI-6640.02_folded-light.csv), [TOI-6640.02_transits.csv](TOI-6640.02_transits.csv), [TOI-6640.91_folded-light.csv](TOI-6640.91_folded-light.csv), [TOI-6640.91_transits.csv](TOI-6640.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Folded light and transit tables: [TOI-6640.01_transit_folded_light.csv](TOI-6640.01_transit_folded_light.csv) (the numbers of the picture), [TOI-6640.01_folded-light.csv](TOI-6640.01_folded-light.csv), [TOI-6640.01_transits.csv](TOI-6640.01_transits.csv), [TOI-6640.02_transit_folded_light.csv](TOI-6640.02_transit_folded_light.csv) (the numbers of the picture), [TOI-6640.02_folded-light.csv](TOI-6640.02_folded-light.csv), [TOI-6640.02_transits.csv](TOI-6640.02_transits.csv), [TOI-6640.91_transit_folded_light.csv](TOI-6640.91_transit_folded_light.csv) (the numbers of the picture), [TOI-6640.91_folded-light.csv](TOI-6640.91_folded-light.csv), [TOI-6640.91_transits.csv](TOI-6640.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-6640, TIC 167654347, Gaia DR3 and DR4 5286334331619918336, 2MASS J06500974-6327568, WISE J065009.75-632756.3.
 - Alternate spellings: TOI6640, TIC-167654347, TIC167654347.
 
@@ -71,4 +71,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

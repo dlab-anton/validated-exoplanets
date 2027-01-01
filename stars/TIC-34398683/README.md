@@ -12,7 +12,7 @@ TIC 34398683.01 is a statistically validated planet around TIC 34398683, 96 pars
 
 ## Who found it
 
-- TIC 34398683.01 was first listed by Lafarga and co-authors in Zenodo record 19661443, posted on 2026-04-20. On 2026-08-27, the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro, from the same group, listed it again.
+- In the lists I searched, TIC 34398683.01 was first listed by Lafarga and co-authors in Zenodo record 19661443, posted on 2026-04-20. On 2026-08-27, the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro, from the same group, listed it again.
 
 A search of 49 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -40,15 +40,15 @@ A search of 49 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-34398683.json](TIC-34398683.json).
 - Public light-curve file list: [TIC-34398683_light-curve-files.csv](TIC-34398683_light-curve-files.csv).
-- Folded light and transit tables: [TIC-34398683.01_folded-light.csv](TIC-34398683.01_folded-light.csv), [TIC-34398683.01_transits.csv](TIC-34398683.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
+- Folded light and transit tables: [TIC-34398683.01_transit_folded_light.csv](TIC-34398683.01_transit_folded_light.csv) (the numbers of the picture), [TIC-34398683.01_folded-light.csv](TIC-34398683.01_folded-light.csv), [TIC-34398683.01_transits.csv](TIC-34398683.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 34398683, Gaia DR3 and DR4 3016583650581765376, 2MASS J05295104-0723567, WISE J052951.08-072357.7, APASS 3050117.
 - Alternate spellings: TIC-34398683, TIC34398683.
 
@@ -56,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

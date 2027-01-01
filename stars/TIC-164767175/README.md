@@ -22,7 +22,7 @@ I first published HIP 8152 d (TIC 164767175.91) on 2026-12-07 ([10.5281/zenodo.2
 
 ## Who found it
 
-- TIC 164767175.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24, and again by Raj on 2026-11-22 in Zenodo record 24422473.
+- In the lists I searched, TIC 164767175.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24, and again by Raj on 2026-11-22 in Zenodo record 24422473.
 
 Other planets of this star are already known: HIP 8152 b, 10.75 days (Akana Murphy et al. 2023); HIP 8152 c, 19.61 days (Akana Murphy et al. 2023).
 
@@ -33,7 +33,7 @@ Earlier work was searched on 2026-12-07, before the first publication on 2026-12
 - Public TESS light curves show 20 repeating dips of TIC 164767175.91 every 5.83928 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.69 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.69 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -47,15 +47,15 @@ Earlier work was searched on 2026-12-07, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-164767175.json](TIC-164767175.json).
 - Public light-curve file list: [TIC-164767175_light-curve-files.csv](TIC-164767175_light-curve-files.csv).
-- Folded light and transit tables: [TIC-164767175.91_folded-light.csv](TIC-164767175.91_folded-light.csv), [TIC-164767175.91_transits.csv](TIC-164767175.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Folded light and transit tables: [TIC-164767175.91_transit_folded_light.csv](TIC-164767175.91_transit_folded_light.csv) (the numbers of the picture), [TIC-164767175.91_folded-light.csv](TIC-164767175.91_folded-light.csv), [TIC-164767175.91_transits.csv](TIC-164767175.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 164767175, TOI-266, HIP 8152, Gaia DR3 and DR4 5140454049422547200, 2MASS J01445032-1824032.
 - Alternate spellings: TIC-164767175, TIC164767175, TOI266, HIP-8152, HIP8152.
 
@@ -63,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 6, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 7, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

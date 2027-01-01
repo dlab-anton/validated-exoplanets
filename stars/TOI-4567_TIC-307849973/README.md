@@ -14,18 +14,18 @@ TOI-4567.01 is a statistically validated planet around TOI-4567 (TIC 307849973),
 
 ## Who found it
 
-- TOI-4567.01 was first listed by TESS project on 2021-10-28.
+- In the lists I searched, TOI-4567.01 was first listed by TESS project on 2021-10-28.
 
 Another planet of this star is already known: TOI-4567 b, 23.54 days (Collier et al. 2026).
 
-A search of 41 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28.
+A search of 41 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, ESO and Gemini did not answer on 2026-12-28.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 398 repeating dips of TOI-4567.01 every 0.84094 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.48 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.48 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -44,15 +44,15 @@ A search of 41 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-4567_TIC-307849973.json](TOI-4567_TIC-307849973.json).
 - Public light-curve file list: [TOI-4567_TIC-307849973_light-curve-files.csv](TOI-4567_TIC-307849973_light-curve-files.csv).
-- Folded light and transit tables: [TOI-4567.01_folded-light.csv](TOI-4567.01_folded-light.csv), [TOI-4567.01_transits.csv](TOI-4567.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Folded light and transit tables: [TOI-4567.01_transit_folded_light.csv](TOI-4567.01_transit_folded_light.csv) (the numbers of the picture), [TOI-4567.01_folded-light.csv](TOI-4567.01_folded-light.csv), [TOI-4567.01_transits.csv](TOI-4567.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-4567, TIC 307849973, Gaia DR3 and DR4 5272765533501031936, 2MASS J08340139-6646063, WISE J083401.53-664606.5.
 - Alternate spellings: TOI4567, TIC-307849973, TIC307849973.
 
@@ -60,4 +60,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

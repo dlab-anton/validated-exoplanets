@@ -17,17 +17,17 @@ TIC 440769121, 154 parsecs away, has 2 statistically validated planets, tested w
 
 ## Who found it
 
-- TIC 440769121.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09, and as a planet candidate by Edwards on 2026-11-14 in Zenodo record 24236098.
-- TIC 440769121.92 was first listed by Brown on 2026-10-12 in Zenodo record 23297362, set aside there as too weak, and again by Edwards on 2026-11-14 in Zenodo record 24236098.
+- In the lists I searched, TIC 440769121.91 was first listed by eumemic/exoplanets on GitHub on 2026-10-09, and as a planet candidate by Edwards on 2026-11-14 in Zenodo record 24236098.
+- In the lists I searched, TIC 440769121.92 was first listed by Brown on 2026-10-12 in Zenodo record 23297362, set aside there as too weak, and again by Edwards on 2026-11-14 in Zenodo record 24236098.
 
-A search of 49 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28. AI readers also checked 7 earlier works for this signal, notably [github:eumemic/exoplanets](https://github.com/eumemic/exoplanets/tree/e2eee928fd62), [zenodo:24680207](https://zenodo.org/records/25560509;zenodo:25648885), and found no prior validation.
+A search of 49 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28. AI readers also checked 7 earlier works for this signal, notably [github:eumemic/exoplanets](https://github.com/eumemic/exoplanets/tree/e2eee928fd62), [zenodo:24680207](https://zenodo.org/records/25560509;zenodo:25648885), and found no prior validation.
 
 ## Why these pass as planets
 
 - Public TESS light curves show 16 dips of TIC 440769121.91 (6.78273 days) and 9 dips of TIC 440769121.92 (10.17659 days).
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent and 0.79 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent and 0.79 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -51,15 +51,15 @@ A search of 49 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-440769121.json](TIC-440769121.json).
 - Public light-curve file list: [TIC-440769121_light-curve-files.csv](TIC-440769121_light-curve-files.csv).
-- Folded light and transit tables: [TIC-440769121.91_folded-light.csv](TIC-440769121.91_folded-light.csv), [TIC-440769121.91_transits.csv](TIC-440769121.91_transits.csv), [TIC-440769121.92_folded-light.csv](TIC-440769121.92_folded-light.csv), [TIC-440769121.92_transits.csv](TIC-440769121.92_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Folded light and transit tables: [TIC-440769121.91_transit_folded_light.csv](TIC-440769121.91_transit_folded_light.csv) (the numbers of the picture), [TIC-440769121.91_folded-light.csv](TIC-440769121.91_folded-light.csv), [TIC-440769121.91_transits.csv](TIC-440769121.91_transits.csv), [TIC-440769121.92_transit_folded_light.csv](TIC-440769121.92_transit_folded_light.csv) (the numbers of the picture), [TIC-440769121.92_folded-light.csv](TIC-440769121.92_folded-light.csv), [TIC-440769121.92_transits.csv](TIC-440769121.92_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 440769121, Gaia DR3 and DR4 3360738143057283712, 2MASS J07141392+1745337, WISE J071413.94+174533.6, TYC 1350-00918-1.
 - Alternate spellings: TIC-440769121, TIC440769121.
 
@@ -67,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: says in the noise rule that the signal came from my own search. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

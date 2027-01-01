@@ -16,7 +16,7 @@ I have withdrawn the earlier statistical validation for KOI-5336 (KIC 6934045, T
 
 ## Who found it
 
-- KOI-5336.01 was first listed by Kepler project.
+- In the lists I searched, KOI-5336.01 was first listed by Kepler project.
 
 Earlier work was searched on 2026-12-21, before the first publication on 2026-12-21 ([10.5281/zenodo.25510059](https://doi.org/10.5281/zenodo.25510059)).
 
@@ -43,15 +43,15 @@ Earlier work was searched on 2026-12-21, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-5336_TIC-158316820.json](KOI-5336_TIC-158316820.json).
 - Public light-curve file list: [KOI-5336_TIC-158316820_light-curve-files.csv](KOI-5336_TIC-158316820_light-curve-files.csv).
-- Folded light and transit tables: [KOI-5336.01_folded-light.csv](KOI-5336.01_folded-light.csv), [KOI-5336.01_transits.csv](KOI-5336.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
+- Folded light and transit tables: [KOI-5336.01_transit_folded_light.csv](KOI-5336.01_transit_folded_light.csv) (the numbers of the picture), [KOI-5336.01_folded-light.csv](KOI-5336.01_folded-light.csv), [KOI-5336.01_transits.csv](KOI-5336.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: KOI-5336, KIC 6934045, TIC 158316820, Gaia DR3 and DR4 2105474061782186112, 2MASS J19071141+4225152.
 - Alternate spellings: KOI5336, KIC-6934045, KIC6934045, TIC-158316820, TIC158316820.
 
@@ -59,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

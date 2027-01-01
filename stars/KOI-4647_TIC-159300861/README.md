@@ -16,16 +16,16 @@ KOI-4647.01 is a statistically validated planet around KOI-4647 (KIC 9947653, TI
 
 ## Who found it
 
-- KOI-4647.01 was first listed by Kepler project.
+- In the lists I searched, KOI-4647.01 was first listed by Kepler project.
 
-A search of 53 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 53 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Kepler recorded 31 usable dips for KOI-4647.01 (period 37.90536 days). TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in Kepler light, 2 of 1343 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.05 percent. All 25 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.05 percent. All 25 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -49,15 +49,15 @@ A search of 53 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-4647_TIC-159300861.json](KOI-4647_TIC-159300861.json).
 - Public light-curve file list: [KOI-4647_TIC-159300861_light-curve-files.csv](KOI-4647_TIC-159300861_light-curve-files.csv).
-- Folded light and transit tables: [KOI-4647.01_folded-light.csv](KOI-4647.01_folded-light.csv), [KOI-4647.01_transits.csv](KOI-4647.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
+- Folded light and transit tables: [KOI-4647.01_transit_folded_light.csv](KOI-4647.01_transit_folded_light.csv) (the numbers of the picture), [KOI-4647.01_folded-light.csv](KOI-4647.01_folded-light.csv), [KOI-4647.01_transits.csv](KOI-4647.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: KOI-4647, KIC 9947653, TIC 159300861, Gaia DR3 and DR4 2127819883269785088, 2MASS J19210223+4653064.
 - Alternate spellings: KOI4647, KIC-9947653, KIC9947653, TIC-159300861, TIC159300861.
 
@@ -65,4 +65,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: misread code in Petigura et al. (2022) corrected: their search for the lines of a second star saw none. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

@@ -82,11 +82,12 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 ## Files in this folder
 
 - [TIC-41860468.json](TIC-41860468.json): machine-readable summary
+- [TIC-41860468.91_transit_folded_light.csv](TIC-41860468.91_transit_folded_light.csv): the numbers that the folded light in TIC-41860468.91_transit.svg is drawn with
 - [TIC-41860468.91_folded-light.csv](TIC-41860468.91_folded-light.csv), [TIC-41860468.91_transits.csv](TIC-41860468.91_transits.csv): folded light curve and individual transits
 - [TIC-41860468_light-curve-files.csv](TIC-41860468_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: tells the older motion error of Gaia beside the newest one, which decides. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

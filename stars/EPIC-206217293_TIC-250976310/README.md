@@ -10,7 +10,7 @@ EPIC 206217293.91 is a statistically validated planet around EPIC 206217293 (TIC
 
 ## Who found it
 
-- EPIC 206217293.91 was first listed by Zink and co-authors on 2021-09-06 (UTC); newly validated here.
+- In the lists I searched, EPIC 206217293.91 was first listed by Zink and co-authors on 2021-09-06 (UTC); newly validated here.
 
 A search of 51 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -39,15 +39,15 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/b70e365ddd63/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-206217293_TIC-250976310.json](EPIC-206217293_TIC-250976310.json).
 - Public light-curve file list: [EPIC-206217293_TIC-250976310_light-curve-files.csv](EPIC-206217293_TIC-250976310_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-206217293.91_transit_folded_light.csv](EPIC-206217293.91_transit_folded_light.csv) (the numbers of the picture), [EPIC-206217293.91_folded-light.csv](EPIC-206217293.91_folded-light.csv), [EPIC-206217293.91_transits.csv](EPIC-206217293.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/b70e365ddd63/src/astronomy/again.py) (`python3 ../../programs/b70e365ddd63/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/b70e365ddd63/src/astronomy/twice.py --odds .` (or [twice](../../programs/b70e365ddd63/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: EPIC 206217293, TIC 250976310, Gaia DR3 and DR4 2609099414349812352, 2MASS J22331086-0929048, WISE J223310.86-092904.9.
 - Alternate spellings: EPIC-206217293, EPIC206217293, TIC-250976310, TIC250976310.
 
@@ -55,4 +55,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2027-01-01: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

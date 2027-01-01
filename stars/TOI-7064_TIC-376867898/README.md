@@ -10,7 +10,7 @@ TOI-7064.01 is a statistically validated planet around TOI-7064 (TIC 376867898),
 
 ## Who found it
 
-- TOI-7064.01 was first listed by the TESS project on 2024-10-24 (UTC); newly validated here. The TESS mission's own signal search detected the signal too.
+- In the lists I searched, TOI-7064.01 was first listed by the TESS project on 2024-10-24 (UTC); newly validated here. The TESS mission's own signal search detected the signal too.
 
 A search of 43 public lists and archives on 2026-12-31 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, HAL, NASA Technical Reports Server, DataCite, Europe PMC, Semantic Scholar, DACE and Gemini did not answer on 2026-12-31.
 
@@ -41,15 +41,15 @@ TOI-7064.01 — 5 more findings (3 works) could count against it: the chance of 
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/97cce6141658/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-7064_TIC-376867898.json](TOI-7064_TIC-376867898.json).
 - Public light-curve file list: [TOI-7064_TIC-376867898_light-curve-files.csv](TOI-7064_TIC-376867898_light-curve-files.csv).
-- Folded light and transit tables: [TOI-7064.01_folded-light.csv](TOI-7064.01_folded-light.csv), [TOI-7064.01_transits.csv](TOI-7064.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/97cce6141658/src/astronomy/again.py) (`python3 ../../programs/97cce6141658/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/97cce6141658/src/astronomy/twice.py --odds .` (or [twice](../../programs/97cce6141658/tools/twice)).
+- Folded light and transit tables: [TOI-7064.01_transit_folded_light.csv](TOI-7064.01_transit_folded_light.csv) (the numbers of the picture), [TOI-7064.01_folded-light.csv](TOI-7064.01_folded-light.csv), [TOI-7064.01_transits.csv](TOI-7064.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-7064, HD 170576, TIC 376867898, Gaia DR3 and DR4 2259834671000899072, 2MASS J18242519+6905524.
 - Alternate spellings: TOI7064, HD-170576, HD170576, TIC-376867898, TIC376867898.
 
@@ -57,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2027-01-01: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

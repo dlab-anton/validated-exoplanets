@@ -20,7 +20,7 @@ I first published TOI-4156.91 on 2026-12-10 ([10.5281/zenodo.25034353](https://d
 
 ## Who found it
 
-- TOI-4156.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24.
+- In the lists I searched, TOI-4156.91 was first listed by the Bayesian Exoplanets catalogue on 2026-09-24.
 
 Other planets of this star are already known: TOI-4156 b, 4.46 days (Lafarga et al. 2026); TOI-4156 c, 12.82 days (Lafarga et al. 2026).
 
@@ -47,15 +47,15 @@ Earlier work was searched on 2026-12-09, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-4156_TIC-462553953.json](TOI-4156_TIC-462553953.json).
 - Public light-curve file list: [TOI-4156_TIC-462553953_light-curve-files.csv](TOI-4156_TIC-462553953_light-curve-files.csv).
-- Folded light and transit tables: [TOI-4156.91_folded-light.csv](TOI-4156.91_folded-light.csv), [TOI-4156.91_transits.csv](TOI-4156.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
+- Folded light and transit tables: [TOI-4156.91_transit_folded_light.csv](TOI-4156.91_transit_folded_light.csv) (the numbers of the picture), [TOI-4156.91_folded-light.csv](TOI-4156.91_folded-light.csv), [TOI-4156.91_transits.csv](TOI-4156.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-4156, TIC 462553953, Gaia DR3 and DR4 1701162092688377984, 2MASS J15230753+7619542, WISE J152307.44+761954.6.
 - Alternate spellings: TOI4156, TIC-462553953, TIC462553953.
 
@@ -63,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 6, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.
+Version 7, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

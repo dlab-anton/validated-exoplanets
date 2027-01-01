@@ -81,11 +81,12 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 ## Files in this folder
 
 - [TOI-2289_TIC-82452140.json](TOI-2289_TIC-82452140.json): machine-readable summary
+- [TOI-2289.91_transit_folded_light.csv](TOI-2289.91_transit_folded_light.csv): the numbers that the folded light in TOI-2289.91_transit.svg is drawn with
 - [TOI-2289.91_folded-light.csv](TOI-2289.91_folded-light.csv), [TOI-2289.91_transits.csv](TOI-2289.91_transits.csv): folded light curve and individual transits
 - [TOI-2289_TIC-82452140_light-curve-files.csv](TOI-2289_TIC-82452140_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

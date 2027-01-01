@@ -136,10 +136,10 @@ Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables
 
 ## Use of AI
 
-Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
+Claude (Anthropic), Gemini (Google) and Codex (OpenAI) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
 The equations and published sources behind the rules are in [basis.json](programs/ee5be0c3caad/src/astronomy/basis.json).
 
 Written in the format that Askully suggests (askully.org).
 
-Version 15.0.0, updated 2027-01-01: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 15.0.0, updated 2027-01-01: updated earlier records and checks. Earlier versions remain in [log.jsonl](log.jsonl).

@@ -118,12 +118,14 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 ## Files in this folder
 
 - [TIC-404736082.json](TIC-404736082.json): machine-readable summary
+- [TIC-404736082.01_transit_folded_light.csv](TIC-404736082.01_transit_folded_light.csv): the numbers that the folded light in TIC-404736082.01_transit.svg is drawn with
+- [TIC-404736082.91_transit_folded_light.csv](TIC-404736082.91_transit_folded_light.csv): the numbers that the folded light in TIC-404736082.91_transit.svg is drawn with
 - [TIC-404736082.01_folded-light.csv](TIC-404736082.01_folded-light.csv), [TIC-404736082.01_transits.csv](TIC-404736082.01_transits.csv): folded light curve and individual transits
 - [TIC-404736082.91_folded-light.csv](TIC-404736082.91_folded-light.csv), [TIC-404736082.91_transits.csv](TIC-404736082.91_transits.csv): folded light curve and individual transits
 - [TIC-404736082_light-curve-files.csv](TIC-404736082_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

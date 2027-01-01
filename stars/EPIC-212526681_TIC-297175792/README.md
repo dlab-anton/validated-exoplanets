@@ -13,8 +13,8 @@ EPIC 212526681 (TIC 297175792), 293 parsecs away, has 2 statistically validated 
 
 ## Who found it
 
-- EPIC 212526681.91 was first listed by Vidar87 on Zooniverse on 2017-10-14 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=758840); newly validated here. Also listed by the Marion Survey (Jason Peyton) on GitHub, 2026-12-25 (UTC).
-- EPIC 212526681.92 was first listed by Vidar87 on Zooniverse on 2017-10-14 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=758840); newly validated here. Also listed by the Marion Survey (Jason Peyton) on GitHub, 2026-12-25 (UTC).
+- In the lists I searched, EPIC 212526681.91 was first listed by Vidar87 on Zooniverse on 2017-10-14 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=758840); newly validated here. Also listed by the Marion Survey (Jason Peyton) on GitHub, 2026-12-25 (UTC).
+- In the lists I searched, EPIC 212526681.92 was first listed by Vidar87 on Zooniverse on 2017-10-14 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=758840); newly validated here. Also listed by the Marion Survey (Jason Peyton) on GitHub, 2026-12-25 (UTC).
 
 A search of 45 public lists and archives on 2027-01-01 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). OpenAlex, HAL, NASA Technical Reports Server, DataCite, Europe PMC, Semantic Scholar, ESO, DACE and Gemini did not answer on 2027-01-01.
 
@@ -46,15 +46,15 @@ EPIC 212526681.91 — 2 more findings (1 work) could count against it: the chanc
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/97cce6141658/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-212526681_TIC-297175792.json](EPIC-212526681_TIC-297175792.json).
 - Public light-curve file list: [EPIC-212526681_TIC-297175792_light-curve-files.csv](EPIC-212526681_TIC-297175792_light-curve-files.csv).
-- Folded light and transit tables: [EPIC-212526681.91_folded-light.csv](EPIC-212526681.91_folded-light.csv), [EPIC-212526681.91_transits.csv](EPIC-212526681.91_transits.csv), [EPIC-212526681.92_folded-light.csv](EPIC-212526681.92_folded-light.csv), [EPIC-212526681.92_transits.csv](EPIC-212526681.92_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/97cce6141658/src/astronomy/again.py) (`python3 ../../programs/97cce6141658/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/97cce6141658/src/astronomy/twice.py --odds .` (or [twice](../../programs/97cce6141658/tools/twice)).
+- Folded light and transit tables: [EPIC-212526681.91_transit_folded_light.csv](EPIC-212526681.91_transit_folded_light.csv) (the numbers of the picture), [EPIC-212526681.91_folded-light.csv](EPIC-212526681.91_folded-light.csv), [EPIC-212526681.91_transits.csv](EPIC-212526681.91_transits.csv), [EPIC-212526681.92_transit_folded_light.csv](EPIC-212526681.92_transit_folded_light.csv) (the numbers of the picture), [EPIC-212526681.92_folded-light.csv](EPIC-212526681.92_folded-light.csv), [EPIC-212526681.92_transits.csv](EPIC-212526681.92_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: EPIC 212526681, TIC 297175792, Gaia DR3 and DR4 3610193107784549760, 2MASS J13302223-1210075, WISE J133022.22-121008.5.
 - Alternate spellings: EPIC-212526681, EPIC212526681, TIC-297175792, TIC297175792.
 
@@ -62,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2027-01-01: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

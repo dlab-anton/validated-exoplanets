@@ -12,7 +12,7 @@ I first published TOI-5069.01 on 2026-12-18 ([10.5281/zenodo.25385989](https://d
 
 ## Who found it
 
-- TOI-5069.01 was first listed by TESS project on 2022-01-06.
+- In the lists I searched, TOI-5069.01 was first listed by TESS project on 2022-01-06.
 
 Earlier work was searched on 2026-12-18, before the first publication on 2026-12-18 ([10.5281/zenodo.25385989](https://doi.org/10.5281/zenodo.25385989)).
 
@@ -40,15 +40,15 @@ Earlier work was searched on 2026-12-18, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-5069_TIC-381360757.json](TOI-5069_TIC-381360757.json).
 - Public light-curve file list: [TOI-5069_TIC-381360757_light-curve-files.csv](TOI-5069_TIC-381360757_light-curve-files.csv).
-- Folded light and transit tables: [TOI-5069.01_folded-light.csv](TOI-5069.01_folded-light.csv), [TOI-5069.01_transits.csv](TOI-5069.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
+- Folded light and transit tables: [TOI-5069.01_transit_folded_light.csv](TOI-5069.01_transit_folded_light.csv) (the numbers of the picture), [TOI-5069.01_folded-light.csv](TOI-5069.01_folded-light.csv), [TOI-5069.01_transits.csv](TOI-5069.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-5069, HD 19401, TIC 381360757, Gaia DR3 and DR4 31262585911461120, 2MASS J03074099+1519294.
 - Alternate spellings: TOI5069, HD-19401, HD19401, TIC-381360757, TIC381360757.
 
@@ -56,4 +56,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

@@ -17,8 +17,8 @@ TOI-761 (TIC 165317334), 67 parsecs away, has 2 statistically validated planets,
 
 ## Who found it
 
-- TOI-761.01 was first listed by the TESS project on 2019-06-11 (UTC); newly validated here. Also listed by Cacciapuoti et al. 2022; Martinho and Valizadegan in Zenodo record 17707413, 2025-12-10 (UTC); Zenodo record 25446210, 2026-12-20 (UTC); 1 more in the star's record. eumemic/exoplanets on GitHub (2026) and the TESS mission's own signal search detected the signal too.
-- TOI-761.02 was first listed by TESS project on 2024-02-01.
+- In the lists I searched, TOI-761.01 was first listed by the TESS project on 2019-06-11 (UTC); newly validated here. Also listed by Cacciapuoti et al. 2022; Martinho and Valizadegan in Zenodo record 17707413, 2025-12-10 (UTC); Zenodo record 25446210, 2026-12-20 (UTC); 1 more in the star's record. eumemic/exoplanets on GitHub (2026) and the TESS mission's own signal search detected the signal too.
+- In the lists I searched, TOI-761.02 was first listed by TESS project on 2024-02-01.
 
 A search of 47 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 18 earlier works for this signal, notably [zenodo:18355194](https://zenodo.org/records/18355195), [zenodo:25446285](https://zenodo.org/records/25446286), and found no prior validation.
 
@@ -54,15 +54,15 @@ TOI-761.01 — 4 more findings (4 works) could count against it: the chance of a
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/97cce6141658/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-761_TIC-165317334.json](TOI-761_TIC-165317334.json).
 - Public light-curve file list: [TOI-761_TIC-165317334_light-curve-files.csv](TOI-761_TIC-165317334_light-curve-files.csv).
-- Folded light and transit tables: [TOI-761.01_folded-light.csv](TOI-761.01_folded-light.csv), [TOI-761.01_transits.csv](TOI-761.01_transits.csv), [TOI-761.02_folded-light.csv](TOI-761.02_folded-light.csv), [TOI-761.02_transits.csv](TOI-761.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/97cce6141658/src/astronomy/again.py) (`python3 ../../programs/97cce6141658/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/97cce6141658/src/astronomy/twice.py --odds .` (or [twice](../../programs/97cce6141658/tools/twice)).
+- Folded light and transit tables: [TOI-761.01_transit_folded_light.csv](TOI-761.01_transit_folded_light.csv) (the numbers of the picture), [TOI-761.01_folded-light.csv](TOI-761.01_folded-light.csv), [TOI-761.01_transits.csv](TOI-761.01_transits.csv), [TOI-761.02_transit_folded_light.csv](TOI-761.02_transit_folded_light.csv) (the numbers of the picture), [TOI-761.02_folded-light.csv](TOI-761.02_folded-light.csv), [TOI-761.02_transits.csv](TOI-761.02_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TOI-761, TIC 165317334, Gaia DR3 and DR4 3460168250866990848, 2MASS J11570326-3806169, WISE J115703.16-380617.1.
 - Alternate spellings: TOI761, TIC-165317334, TIC165317334.
 
@@ -70,4 +70,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2027-01-01: added signal 01. The odds of signal 02 were worked out again, because a companion of the star was listed since. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

@@ -13,8 +13,8 @@ TIC 29778632, 402 parsecs away, has 2 statistically validated planets, tested wi
 
 ## Who found it
 
-- TIC 29778632.91 was first listed by Martinho and Valizadegan in Zenodo record 17707413 on 2025-12-10.
-- TIC 29778632.93 was first listed by eumemic/exoplanets on GitHub on 2026-10-14.
+- In the lists I searched, TIC 29778632.91 was first listed by Martinho and Valizadegan in Zenodo record 17707413 on 2025-12-10.
+- In the lists I searched, TIC 29778632.93 was first listed by eumemic/exoplanets on GitHub on 2026-10-14.
 
 A search of 43 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
@@ -50,15 +50,15 @@ TIC 29778632.91 — 2 more findings (2 works) could count against it: the chance
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-29778632.json](TIC-29778632.json).
 - Public light-curve file list: [TIC-29778632_light-curve-files.csv](TIC-29778632_light-curve-files.csv).
-- Folded light and transit tables: [TIC-29778632.91_folded-light.csv](TIC-29778632.91_folded-light.csv), [TIC-29778632.91_transits.csv](TIC-29778632.91_transits.csv), [TIC-29778632.93_folded-light.csv](TIC-29778632.93_folded-light.csv), [TIC-29778632.93_transits.csv](TIC-29778632.93_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
+- Folded light and transit tables: [TIC-29778632.91_transit_folded_light.csv](TIC-29778632.91_transit_folded_light.csv) (the numbers of the picture), [TIC-29778632.91_folded-light.csv](TIC-29778632.91_folded-light.csv), [TIC-29778632.91_transits.csv](TIC-29778632.91_transits.csv), [TIC-29778632.93_transit_folded_light.csv](TIC-29778632.93_transit_folded_light.csv) (the numbers of the picture), [TIC-29778632.93_folded-light.csv](TIC-29778632.93_folded-light.csv), [TIC-29778632.93_transits.csv](TIC-29778632.93_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 29778632, Gaia DR3 and DR4 4668621621028782976, 2MASS J04191719-6718011, WISE J041917.24-671801.1, APASS 32424953.
 - Alternate spellings: TIC-29778632, TIC29778632.
 
@@ -66,4 +66,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

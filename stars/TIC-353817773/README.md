@@ -12,7 +12,7 @@ TIC 353817773.01 is a statistically validated planet around TIC 353817773, 130 p
 
 ## Who found it
 
-- TIC 353817773.01 was first listed by Lafarga and co-authors in Zenodo record 19661443, posted on 2026-04-20. On 2026-08-27, the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro, from the same group, listed it again.
+- In the lists I searched, TIC 353817773.01 was first listed by Lafarga and co-authors in Zenodo record 19661443, posted on 2026-04-20. On 2026-08-27, the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro, from the same group, listed it again.
 
 A search of 46 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, GitHub, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28. AI readers also checked 4 earlier works for this signal, notably [Lafarga et al. 2026 (zenodo:19661442)](https://zenodo.org/records/19661443), [github:derek/transit-trials](https://github.com/derek/transit-trials/tree/82065dddd2d5), and found no prior validation.
 
@@ -36,15 +36,15 @@ A search of 46 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-353817773.json](TIC-353817773.json).
 - Public light-curve file list: [TIC-353817773_light-curve-files.csv](TIC-353817773_light-curve-files.csv).
-- Folded light and transit tables: [TIC-353817773.01_folded-light.csv](TIC-353817773.01_folded-light.csv), [TIC-353817773.01_transits.csv](TIC-353817773.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
+- Folded light and transit tables: [TIC-353817773.01_transit_folded_light.csv](TIC-353817773.01_transit_folded_light.csv) (the numbers of the picture), [TIC-353817773.01_folded-light.csv](TIC-353817773.01_folded-light.csv), [TIC-353817773.01_transits.csv](TIC-353817773.01_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 353817773, Gaia DR3 and DR4 2125690850798154496, 2MASS J18013918+5402056, WISE J180139.26+540205.9, APASS 56280022.
 - Alternate spellings: TIC-353817773, TIC353817773.
 
@@ -52,4 +52,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

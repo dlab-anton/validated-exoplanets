@@ -119,12 +119,14 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 ## Files in this folder
 
 - [TOI-761_TIC-165317334.json](TOI-761_TIC-165317334.json): machine-readable summary
+- [TOI-761.01_transit_folded_light.csv](TOI-761.01_transit_folded_light.csv): the numbers that the folded light in TOI-761.01_transit.svg is drawn with
+- [TOI-761.02_transit_folded_light.csv](TOI-761.02_transit_folded_light.csv): the numbers that the folded light in TOI-761.02_transit.svg is drawn with
 - [TOI-761.01_folded-light.csv](TOI-761.01_folded-light.csv), [TOI-761.01_transits.csv](TOI-761.01_transits.csv): folded light curve and individual transits
 - [TOI-761.02_folded-light.csv](TOI-761.02_folded-light.csv), [TOI-761.02_transits.csv](TOI-761.02_transits.csv): folded light curve and individual transits
 - [TOI-761_TIC-165317334_light-curve-files.csv](TOI-761_TIC-165317334_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/97cce6141658/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2027-01-01: added signal 01. The odds of signal 02 were worked out again, because a companion of the star was listed since. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.

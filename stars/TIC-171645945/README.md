@@ -10,7 +10,7 @@ TIC 171645945.91 is a statistically validated planet around TIC 171645945, 174 p
 
 ## Who found it
 
-- TIC 171645945.91 was first listed by AClaybrook/tess-planet-candidates on GitHub on 2026-12-13 (UTC); newly validated here. eumemic/exoplanets on GitHub (2026) detected the signal too.
+- In the lists I searched, TIC 171645945.91 was first listed by AClaybrook/tess-planet-candidates on GitHub on 2026-12-13 (UTC); newly validated here. eumemic/exoplanets on GitHub (2026) detected the signal too.
 
 A search of 45 public lists and archives on 2026-12-31 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). OpenAlex, HAL, NASA Technical Reports Server, DataCite, Europe PMC, Semantic Scholar, ESO, DACE and Gemini did not answer on 2026-12-31.
 
@@ -42,15 +42,15 @@ TIC 171645945.91 — 1 more finding (1 work) could count against it: the place o
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/97cce6141658/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-171645945.json](TIC-171645945.json).
 - Public light-curve file list: [TIC-171645945_light-curve-files.csv](TIC-171645945_light-curve-files.csv).
-- Folded light and transit tables: [TIC-171645945.91_folded-light.csv](TIC-171645945.91_folded-light.csv), [TIC-171645945.91_transits.csv](TIC-171645945.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/97cce6141658/src/astronomy/again.py) (`python3 ../../programs/97cce6141658/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/97cce6141658/src/astronomy/twice.py --odds .` (or [twice](../../programs/97cce6141658/tools/twice)).
+- Folded light and transit tables: [TIC-171645945.91_transit_folded_light.csv](TIC-171645945.91_transit_folded_light.csv) (the numbers of the picture), [TIC-171645945.91_folded-light.csv](TIC-171645945.91_folded-light.csv), [TIC-171645945.91_transits.csv](TIC-171645945.91_transits.csv).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
 - Star identifiers: TIC 171645945, Gaia DR3 and DR4 721471737413685888, 2MASS J10351054+2206428, WISE J103510.51+220643.1, APASS 45035847.
 - Alternate spellings: TIC-171645945, TIC171645945.
 
@@ -58,4 +58,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2027-01-01: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.
