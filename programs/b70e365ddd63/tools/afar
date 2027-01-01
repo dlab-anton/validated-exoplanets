@@ -1,0 +1,4 @@
+#!/bin/bash
+# Trials of tools/fpp on other computers that were proved to give the same numbers
+here="$(dirname -- "$(realpath -- "$0")")/../src/astronomy"
+exec "${FPP_PYTHON:-$(p=$(python3 -IBS "$here/own.py" python_fpp); echo "${p:-python3}")}" -IB "$here/afar.py" "$@"
