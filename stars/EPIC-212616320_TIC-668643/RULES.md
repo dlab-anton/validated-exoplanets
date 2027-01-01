@@ -38,13 +38,13 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 |---|---|---|
 | without what others wrote | 1.2 % | the same |
 | with larger errors of the light curve | 1.2 % | the same |
-| with a heavier star | 1.5 % | the same |
+| with a heavier star | 1.46 % | the same |
 | with a lighter star | 1.1 % | the same |
 | with circular orbits | 0.97 % | the same |
 | with half the background stars | 1.2 % | the same |
 | with twice the background stars | 1.2 % | the same |
 | with the colours that TRICERATOPS itself uses | 1.3 % | the same |
-| with heavier star and twice the background stars together | 1.5 % | the same |
+| with heavier star and twice the background stars together | 1.49 % | the same |
 | without any one of the 24 rules | | the same |
 
 ## All rules
@@ -93,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-212616320.01_folded-light.csv](EPIC-212616320.01_folded-light.csv), [EPIC-212616320.01_transits.csv](EPIC-212616320.01_transits.csv): folded light curve and individual transits
 - [EPIC-212616320_TIC-668643_light-curve-files.csv](EPIC-212616320_TIC-668643_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

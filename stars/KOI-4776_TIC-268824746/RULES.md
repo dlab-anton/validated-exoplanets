@@ -14,7 +14,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Size of the orbit (AU) | 0.0751 ± 0.0016 |
 | Equilibrium temperature, no reflection (K) | 1157 ± 22 |
 | Transits measured | 163 |
-| Public TRICERATOPS alone (FPP) | FPP 1.5 %, NFPP 0.094 %; without 34 pixel-excluded neighbours FPP 1.4 %, NFPP below 0.0001 % |
+| Public TRICERATOPS alone (FPP) | FPP 1.48 %, NFPP 0.094 %; without 34 pixel-excluded neighbours FPP 1.4 %, NFPP below 0.0001 % |
 | With Gaia published limits (FPP) | 0.89 % |
 | With all additions (FPP) | 0.74 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
@@ -45,7 +45,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with half the background stars | 0.72 % | the same |
 | with twice the background stars | 0.81 % | the same |
 | with the colours that TRICERATOPS itself uses | 0.77 % | the same |
-| with heavier star and larger errors together | 1.5 % | **candidate** |
+| with heavier star and larger errors together | 1.54 % | **candidate** |
 | without any one of the 25 rules | | the same |
 
 ## All rules
@@ -96,8 +96,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-4776.01_folded-light.csv](KOI-4776.01_folded-light.csv), [KOI-4776.01_transits.csv](KOI-4776.01_transits.csv): folded light curve and individual transits
 - [KOI-4776_TIC-268824746_light-curve-files.csv](KOI-4776_TIC-268824746_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/e180a0cab4ba/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

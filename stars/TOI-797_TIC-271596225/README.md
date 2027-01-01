@@ -11,7 +11,7 @@ I first published these 2 planets around TOI-797 (TIC 271596225), 56 parsecs awa
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | With the factor for several planets | Status |
 |---|---|---|---|---|---|---|---|
 | TOI-797.02 | 4.14001 | 1.37 | 22 % | 5.7 % | 4.6 % | 0.088 % | validated |
-| TOI-797.03 | 2.73097 | 1.06 | 9.5 % | 1.5 % | 1.2 % | same | validated |
+| TOI-797.03 | 2.73097 | 1.06 | 9.5 % | 1.54 % | 1.2 % | same | validated |
 
 - TOI-797.02: first published on 2026-12-21, [10.5281/zenodo.25479244](https://doi.org/10.5281/zenodo.25479244); measured again with the current program. Period 4.14001 days then, 4.14001 days now; radius 1.35 Earth radii then, 1.37 Earth radii now.
 - TOI-797.03: first published on 2026-12-21, [10.5281/zenodo.25479244](https://doi.org/10.5281/zenodo.25479244); measured again with the current program. Period 2.73097 days then, 2.73097 days now; radius 1.06 Earth radii then, 1.06 Earth radii now.
@@ -34,7 +34,7 @@ Earlier work was searched on 2026-12-21, before the first publication on 2026-12
 - Public TESS light curves show 206 dips of TOI-797.02 (4.14001 days) and 319 dips of TOI-797.03 (2.73097 days).
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.088 percent and 1.2 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.088 percent and 1.2 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 - Without the other planet around this star, TOI-797.02 would have a false-positive probability of 4.6 percent and would not pass validation.
 
 ## What is not established
@@ -56,15 +56,15 @@ Earlier work was searched on 2026-12-21, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/703a616ee960/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-797_TIC-271596225.json](TOI-797_TIC-271596225.json).
 - Public light-curve file list: [TOI-797_TIC-271596225_light-curve-files.csv](TOI-797_TIC-271596225_light-curve-files.csv).
 - Folded light and transit tables: [TOI-797.02_folded-light.csv](TOI-797.02_folded-light.csv), [TOI-797.02_transits.csv](TOI-797.02_transits.csv), [TOI-797.03_folded-light.csv](TOI-797.03_folded-light.csv), [TOI-797.03_transits.csv](TOI-797.03_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/703a616ee960/src/astronomy/again.py) (`python3 ../../programs/703a616ee960/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/703a616ee960/src/astronomy/twice.py --odds .` (or [twice](../../programs/703a616ee960/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-797, TIC 271596225, Gaia DR3 and DR4 5262540590756812032, 2MASS J07141480-7436089, WISE J071415.02-743610.4.
 - Alternate spellings: TOI797, TIC-271596225, TIC271596225.
 
@@ -72,4 +72,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: added known planets from NASA Exoplanet Archive. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

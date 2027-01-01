@@ -122,8 +122,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-5504.91_folded-light.csv](TOI-5504.91_folded-light.csv), [TOI-5504.91_transits.csv](TOI-5504.91_transits.csv): folded light curve and individual transits
 - [TOI-5504_TIC-95079513_light-curve-files.csv](TOI-5504_TIC-95079513_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

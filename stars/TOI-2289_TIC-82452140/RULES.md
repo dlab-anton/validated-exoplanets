@@ -84,8 +84,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-2289.91_folded-light.csv](TOI-2289.91_folded-light.csv), [TOI-2289.91_transits.csv](TOI-2289.91_transits.csv): folded light curve and individual transits
 - [TOI-2289_TIC-82452140_light-curve-files.csv](TOI-2289_TIC-82452140_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

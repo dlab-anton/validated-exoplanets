@@ -106,6 +106,8 @@ Validations use public light curves, pixel images, and TRICERATOPS (a statistica
 I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP). Signals still under review are omitted, and omission does not mean a signal is false.
 For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lists all planets, and `stars/STAR/STAR.json` holds each star's full record.
 
+[checks/half_orbit.csv](checks/half_orbit.csv) gives the half-orbit check (form MB) for earlier TESS signals. Depth and error are in parts per million.
+
 ## How to check
 
 Run [again.py](programs/eef725225b04/src/astronomy/again.py) (`python3 programs/eef725225b04/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
@@ -131,4 +133,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 13.0.0, updated 2027-01-01: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 13.0.0, updated 2027-01-01: replaced TOI-5981_TIC-120045750. Earlier versions remain in [log.jsonl](log.jsonl).

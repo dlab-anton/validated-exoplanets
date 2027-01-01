@@ -4,7 +4,7 @@ TIC 9569216.91 is a statistically validated planet around TIC 9569216, 117 parse
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| TIC 9569216.91 | 4.62760 | 2.45 | 7.1 % | 2.4 % | 1.5 % | validated |
+| TIC 9569216.91 | 4.62760 | 2.45 | 7.1 % | 2.4 % | 1.499 % | validated |
 
 ![Folded light and single transits of TIC 9569216.91, period 4.62760 days](TIC-9569216.91_transit.svg)
 
@@ -12,14 +12,14 @@ TIC 9569216.91 is a statistically validated planet around TIC 9569216, 117 parse
 
 - TIC 9569216.91 was first listed by Lafarga and co-authors in Zenodo record 19661443 on 2026-03-25.
 
-A search of 50 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 50 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 15 repeating dips of TIC 9569216.91 every 4.62760 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.5 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.499 percent. All 23 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -39,15 +39,15 @@ A search of 50 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/cdd655b225ab/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-9569216.json](TIC-9569216.json).
 - Public light-curve file list: [TIC-9569216_light-curve-files.csv](TIC-9569216_light-curve-files.csv).
 - Folded light and transit tables: [TIC-9569216.91_folded-light.csv](TIC-9569216.91_folded-light.csv), [TIC-9569216.91_transits.csv](TIC-9569216.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/cdd655b225ab/src/astronomy/again.py) (`python3 ../../programs/cdd655b225ab/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/cdd655b225ab/src/astronomy/twice.py --odds .` (or [twice](../../programs/cdd655b225ab/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TIC 9569216, Gaia DR3 and DR4 1335000084707745408, 2MASS J17162450+3430216, WISE J171624.47+343022.3, TYC 2600-01906-1.
 - Alternate spellings: TIC-9569216, TIC9569216.
 
@@ -55,4 +55,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

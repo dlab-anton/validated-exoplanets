@@ -42,7 +42,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with a heavier star | 0.12 % | the same |
 | with a lighter star | 0.11 % | the same |
 | with circular orbits | 0.081 % | the same |
-| with half the background stars | 0.1 % | the same |
+| with half the background stars | 0.105 % | the same |
 | with twice the background stars | 0.11 % | the same |
 | with heavier star and larger errors together | 0.13 % | the same |
 | without any one of the 23 rules | | the same |
@@ -137,8 +137,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-7753.02_folded-light.csv](TOI-7753.02_folded-light.csv), [TOI-7753.02_transits.csv](TOI-7753.02_transits.csv): folded light curve and individual transits
 - [TOI-7753_TIC-38579332_light-curve-files.csv](TOI-7753_TIC-38579332_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-7753.01, TOI-7753.02. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

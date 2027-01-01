@@ -1,5 +1,23 @@
 {
  "what_this_is": "Fixed rules, applied to the files of this record by tools/verdict. A test that was not done does not count as passed.",
+ "commit": "eef725225b04719b644c8cee411e05cb78fae6fb",
+ "inputs": {
+  "catalogues.json": "db7c7842d36b808449b2aa020e88911eb585453a4f3ab2ec2dc7e50190734b6f",
+  "data.json": "7ea68ffef4f88f88e8d5b31a8d6e563140394fa485e47922a562bf262f6b5408",
+  "explanation.json": "02ce25d336001e64b9966577c307851f160da18cc5da274a3f9ef0f6c639599a",
+  "followup.json": "e87210a739d9f3f82cfae8fc5ec04d075cc9d7f382a395735c2e4ed27da2c2fd",
+  "fpp_01.json": "cd903e709c47aa270097d8be95495aebdf05b2dae88e3345a1e0f916a286a4c7",
+  "fpp_01_trials.csv": "4ffa3e54169725c6b053ee63f6cfc4ea120d889c816fea4f258fa1afa58764cf",
+  "identity.json": "cba0995b2294633f9f657206eff435bdf380d0be68d05574334972793bc69e43",
+  "odds_explained_01.json": "08c60ce33b132f3a9eee83c0718573410ea65adb8a5ffd6260381df46d6cba0d",
+  "planet_01.json": "9261764ba252901b17fd7aec3c2524643b713d17d298e219f5b3b6e02468096e",
+  "planet_01_model.csv": "7504e7dd418b1dd1a886fd431d878fde992efb4c6014ad1b189982efba14c911",
+  "prior.json": "84a897fcfd82a499004ec57af27c59087572511fde507a9124e4119d77e5ad20",
+  "refereed_odds.json": "a3ac7b1a403ffbc381159b13b71ca40bcab43172c29307235caa15b698949fda",
+  "settle.json": "d3d7a63d69a92551727658eb17c8697470603e2b159db6c4750795b28ed96593",
+  "signals.json": "c4ba3e74f9e0f124ce44600acedf9aa9bf0c0750a590e87ddeca499ba3cba499",
+  "star.json": "7bacc014efff006d7da6fdf58b276e4d9eb0bea8287dc00916830a95c60afdf9"
+ },
  "signals": {
   "01": {
    "verdict": "VALIDATED",
@@ -54,6 +72,7 @@
      "another_cause": false,
      "room": 4.04,
      "value": 28.28,
+     "measured_noise_required": false,
      "decides": true,
      "source": {
       "paper": "Collier2026",
@@ -456,7 +475,7 @@
     {
      "rule": "the star shows no sign of a companion",
      "state": "HOLDS",
-     "why": "RUWE 1.05. El-Badry et al. (2021) list another star, 30 arcseconds away, that moves with this one. Gaia sees it as a star of its own, so it is not the unseen companion that this rule asks about. There is nothing else in the saved rows",
+     "why": "RUWE 1.05",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -535,7 +554,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "others reckoned: Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.77965 (limit 0.5)",
+     "why": "others reckoned: Kunimoto et al. 2025 (J/AJ/170/280/table4) FPP 0.0277 (limit 0.015), NFPP 0.0014 (limit 0.001); Valizadegan et al. 2025 (J/AJ/170/287/table14) EScore 0.77965 (limit 0.5). same 30 transits; public TRICERATOPS alone is 0.0282 (above 0.015), and Gaia companion limits bring it to 0.00408 (author)",
      "another_cause": false,
      "decides": true,
      "source": {

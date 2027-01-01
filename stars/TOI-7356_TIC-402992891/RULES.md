@@ -14,7 +14,7 @@ Back to summary: [README.md](README.md). I did not measure planet masses. Statis
 | Size of the orbit (AU) | 0.1304 ± 0.0034 | 0.0763 ± 0.0020 |
 | Equilibrium temperature, no reflection (K) | 672 ± 13 | 879 ± 17 |
 | Transits measured | 3 | 7 |
-| Public TRICERATOPS alone (FPP) | FPP 1.5 %, NFPP below 0.0001 %; without 19 pixel-excluded neighbours FPP 1.5 %, NFPP below 0.0001 % | FPP 2.7 %, NFPP below 0.0001 %; without 17 pixel-excluded neighbours FPP 2.7 %, NFPP below 0.0001 % |
+| Public TRICERATOPS alone (FPP) | FPP 1.53 %, NFPP below 0.0001 %; without 19 pixel-excluded neighbours FPP 1.53 %, NFPP below 0.0001 % | FPP 2.7 %, NFPP below 0.0001 %; without 17 pixel-excluded neighbours FPP 2.7 %, NFPP below 0.0001 % |
 | With Gaia published limits (FPP) | 0.51 % | 0.88 % |
 | With all additions (FPP) | 0.25 % | 0.45 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % | below 0.0001 % |
@@ -122,8 +122,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-7356.91_folded-light.csv](TOI-7356.91_folded-light.csv), [TOI-7356.91_transits.csv](TOI-7356.91_transits.csv): folded light curve and individual transits
 - [TOI-7356_TIC-402992891_light-curve-files.csv](TOI-7356_TIC-402992891_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

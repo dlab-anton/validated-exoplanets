@@ -1,6 +1,6 @@
 # WITHDRAWN: TIC 231080232.01: validation withdrawn, 2.1 Earth radii, 12.5542 days
 
-> **TIC 231080232.01 was withdrawn on 2026-12-31.** A more precise search now finds a dip outside the transits. Noise alone gives one that strong in only 0.231 percent of searches (554 of 240 thousand). My limit is 0.27 percent. The earlier search, still shown in RULES.md, gave 0.4 percent. Nothing shows that TIC 231080232.01 is a pair of stars. It stays a candidate. Four planets go back to candidate status today: 747 validated planets become 743. The earlier record stays below and nothing was deleted.
+> **TIC 231080232.01 was withdrawn on 2026-12-31.** A more precise search found a second dip outside the transits. Noise alone makes one this strong in only 1 of 433 searches (554 of 240000), so the dip is probably real. A planet passes only if noise makes such a dip in at least 1 of 370 searches (0.27 percent, 3 sigma). A real second dip can mean two stars instead of a planet, so I no longer call TIC 231080232.01 validated. The earlier, coarser search gave 1 in 250, which passed. I cannot tell whether the star is a pair. The signal stays a candidate. The earlier record stays below and nothing was deleted.
 
 I have withdrawn the earlier statistical validation for TIC 231080232, 124 parsecs away, from the Transiting Exoplanet Survey Satellite (TESS); this page keeps the record.
 
@@ -14,14 +14,14 @@ I have withdrawn the earlier statistical validation for TIC 231080232, 124 parse
 
 - TIC 231080232.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user eschen on 2023-08-30.
 
-A search of 40 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 14 earlier works for this signal, notably [github:antimatter543/oddball-worlds](https://github.com/Antimatter543/oddball-worlds/blob/8a265377164074493b6e8e7104b6ea4698488bc8/spikes/mdwarf_stack/vetting/analyze_all_frozen.txt), [Lafarga et al. 2026 (zenodo:19661442)](https://zenodo.org/records/19661443), and found no prior validation.
+A search of 40 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO and Gemini did not answer on 2026-12-28. AI readers also checked 14 earlier works for this signal, notably [github:antimatter543/oddball-worlds](https://github.com/Antimatter543/oddball-worlds/blob/8a265377164074493b6e8e7104b6ea4698488bc8/spikes/mdwarf_stack/vetting/analyze_all_frozen.txt), [Lafarga et al. 2026 (zenodo:19661442)](https://zenodo.org/records/19661443), and found no prior validation.
 
 ## Why it was previously validated
 
 - Public TESS light curves show 77 repeating dips of TIC 231080232.01 every 12.55422 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.53 percent. All 24 validation rules passed before withdrawal ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.53 percent. All 24 validation rules passed before withdrawal ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 - Kunimoto et al. (2025, doi:10.3847/1538-3881/ae070a, Table 4) computed a chance of 0.0373 for TIC 231080232.01 with public TRICERATOPS; this result adds Gaia's limits on companions.
 - The Extrasolar Planets Encyclopaedia lists TIC 231080232 b in its planet table. The paper it cites (Eschen & Kunimoto 2024, arXiv:2406.06688, Section 2.6) does not claim a validation.
 
@@ -41,15 +41,15 @@ A search of 40 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-231080232.json](TIC-231080232.json).
 - Public light-curve file list: [TIC-231080232_light-curve-files.csv](TIC-231080232_light-curve-files.csv).
 - Folded light and transit tables: [TIC-231080232.01_folded-light.csv](TIC-231080232.01_folded-light.csv), [TIC-231080232.01_transits.csv](TIC-231080232.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TIC 231080232, Gaia DR3 and DR4 4656056367787670912, 2MASS J04320443-6852580, WISE J043204.64-685256.1, APASS 33092562.
 - Alternate spellings: TIC-231080232, TIC231080232.
 
@@ -57,4 +57,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: withdrew TIC 231080232.01. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

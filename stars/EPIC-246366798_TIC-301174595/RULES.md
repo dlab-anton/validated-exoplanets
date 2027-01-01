@@ -14,7 +14,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Size of the orbit (AU) | 0.0758 ± 0.0019 |
 | Equilibrium temperature, no reflection (K) | 1056 ± 20 |
 | Transits measured | 12 |
-| Public TRICERATOPS alone (FPP) | FPP 1.5 %, NFPP below 0.0001 % |
+| Public TRICERATOPS alone (FPP) | FPP 1.45 %, NFPP below 0.0001 % |
 | With Gaia published limits (FPP) | 0.64 % |
 | With all additions (FPP) | 0.6 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
@@ -93,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-246366798.01_folded-light.csv](EPIC-246366798.01_folded-light.csv), [EPIC-246366798.01_transits.csv](EPIC-246366798.01_transits.csv): folded light curve and individual transits
 - [EPIC-246366798_TIC-301174595_light-curve-files.csv](EPIC-246366798_TIC-301174595_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

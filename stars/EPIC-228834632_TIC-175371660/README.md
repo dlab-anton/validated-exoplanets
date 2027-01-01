@@ -8,7 +8,7 @@ EPIC 228834632.01 is a statistically validated planet around EPIC 228834632 (TIC
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| EPIC 228834632.01 | 11.73233 | 2.54 | 3.8 % | 1.5 % | 0.76 % | validated |
+| EPIC 228834632.01 | 11.73233 | 2.54 | 3.8 % | 1.53 % | 0.76 % | validated |
 
 ![Folded light and single transits of EPIC 228834632.01, period 11.73233 days](EPIC-228834632.01_transit.svg)
 
@@ -16,14 +16,14 @@ EPIC 228834632.01 is a statistically validated planet around EPIC 228834632 (TIC
 
 - EPIC 228834632.01 was first listed by Livingston et al. 2018.
 
-A search of 52 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 52 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - K2 recorded three usable dips 11.7323 days apart. TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in K2 light, 1 of 1693 recovered periods was wrong.
 - Light curves measured in apertures of several sizes show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.76 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.76 percent. All 23 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -47,15 +47,15 @@ A search of 52 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-228834632_TIC-175371660.json](EPIC-228834632_TIC-175371660.json).
 - Public light-curve file list: [EPIC-228834632_TIC-175371660_light-curve-files.csv](EPIC-228834632_TIC-175371660_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-228834632.01_folded-light.csv](EPIC-228834632.01_folded-light.csv), [EPIC-228834632.01_transits.csv](EPIC-228834632.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/9e1af00c678a/src/astronomy/again.py) (`python3 ../../programs/9e1af00c678a/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/9e1af00c678a/src/astronomy/twice.py --odds .` (or [twice](../../programs/9e1af00c678a/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: EPIC 228834632, TIC 175371660, Gaia DR3 and DR4 3679911353395607168, 2MASS J12361236-0520069, WISE J123612.37-052007.2.
 - Alternate spellings: EPIC-228834632, EPIC228834632, TIC-175371660, TIC175371660.
 
@@ -63,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

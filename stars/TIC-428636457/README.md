@@ -18,14 +18,14 @@ TIC 428636457.91 is a statistically validated planet around TIC 428636457, 251 p
 
 - TIC 428636457.91 was first listed by Martinho and Valizadegan on 2025-12-10 in Zenodo record 17707413, and again by Lafarga and co-authors in Zenodo record 19661443 on 2026-03-25.
 
-A search of 50 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 50 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 27 repeating dips of TIC 428636457.91 every 3.13850 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.9 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.9 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 - Without the pixel-image check, false-positive probabilities rise to 49 percent, so TIC 428636457.91 would not pass validation.
 
 ## What is not established
@@ -46,15 +46,15 @@ A search of 50 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-428636457.json](TIC-428636457.json).
 - Public light-curve file list: [TIC-428636457_light-curve-files.csv](TIC-428636457_light-curve-files.csv).
 - Folded light and transit tables: [TIC-428636457.91_folded-light.csv](TIC-428636457.91_folded-light.csv), [TIC-428636457.91_transits.csv](TIC-428636457.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TIC 428636457, Gaia DR3 and DR4 1864979803285209600, 2MASS J21004761+3215165, WISE J210047.61+321516.4, APASS 48785516.
 - Alternate spellings: TIC-428636457, TIC428636457.
 
@@ -62,4 +62,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

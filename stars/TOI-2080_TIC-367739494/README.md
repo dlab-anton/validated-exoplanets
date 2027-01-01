@@ -7,7 +7,7 @@ I first published these 2 planets around TOI-2080 (TIC 367739494), 140 parsecs a
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
 | TOI-2080.01 | 63.58314 | 3.11 | 1.3 % | 0.43 % | 0.2 % | validated |
-| TOI-2080.02 | 29.33506 | 1.87 | 5 % | 1.5 % | 0.76 % | validated |
+| TOI-2080.02 | 29.33506 | 1.87 | 5 % | 1.52 % | 0.76 % | validated |
 
 - TOI-2080.01: first published on 2026-12-13, [10.5281/zenodo.25149969](https://doi.org/10.5281/zenodo.25149969); measured again with the current program. Period 63.58313 days then, 63.58314 days now; radius 3.20 Earth radii then, 3.11 Earth radii now.
 - TOI-2080.02: first published on 2026-12-13, [10.5281/zenodo.25149969](https://doi.org/10.5281/zenodo.25149969); measured again with the current program. Period 29.33533 days then, 29.33506 days now; radius 1.97 Earth radii then, 1.87 Earth radii now.
@@ -28,7 +28,7 @@ Earlier work was searched on 2026-12-12, before the first publication on 2026-12
 - Public TESS light curves show 6 dips of TOI-2080.01 (63.58314 days) and 13 dips of TOI-2080.02 (29.33506 days).
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.2 percent and 0.76 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.2 percent and 0.76 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -43,15 +43,15 @@ Earlier work was searched on 2026-12-12, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-2080_TIC-367739494.json](TOI-2080_TIC-367739494.json).
 - Public light-curve file list: [TOI-2080_TIC-367739494_light-curve-files.csv](TOI-2080_TIC-367739494_light-curve-files.csv).
 - Folded light and transit tables: [TOI-2080.01_folded-light.csv](TOI-2080.01_folded-light.csv), [TOI-2080.01_transits.csv](TOI-2080.01_transits.csv), [TOI-2080.02_folded-light.csv](TOI-2080.02_folded-light.csv), [TOI-2080.02_transits.csv](TOI-2080.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-2080, TIC 367739494, Gaia DR3 and DR4 1709557443786770944, 2MASS J16413207+8002443, WISE J164131.95+800244.8.
 - Alternate spellings: TOI2080, TIC-367739494, TIC367739494.
 
@@ -59,4 +59,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

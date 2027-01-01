@@ -15,7 +15,7 @@ Back to summary: [README.md](README.md). I did not measure planet masses. Statis
 | Equilibrium temperature, no reflection (K) | 370.1 ± 8.0 | 481 ± 10 |
 | Transits measured | 6 | 13 |
 | Public TRICERATOPS alone (FPP) | FPP 1.3 %, NFPP below 0.0001 %; without 29 pixel-excluded neighbours FPP 1.3 %, NFPP below 0.0001 % | FPP 5 %, NFPP 0.0079 %; without 29 pixel-excluded neighbours FPP 5 %, NFPP below 0.0001 % |
-| With Gaia published limits (FPP) | 0.43 % | 1.5 % |
+| With Gaia published limits (FPP) | 0.43 % | 1.52 % |
 | With all additions (FPP) | 0.2 % | 0.76 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % | below 0.0001 % |
 | The rules say | validated | validated |
@@ -123,8 +123,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-2080.02_folded-light.csv](TOI-2080.02_folded-light.csv), [TOI-2080.02_transits.csv](TOI-2080.02_transits.csv): folded light curve and individual transits
 - [TOI-2080_TIC-367739494_light-curve-files.csv](TOI-2080_TIC-367739494_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

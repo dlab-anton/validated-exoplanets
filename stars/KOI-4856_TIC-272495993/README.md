@@ -12,14 +12,14 @@ KOI-4856.01 is a statistically validated planet around KOI-4856 (KIC 9782748, TI
 
 - KOI-4856.01 was first listed by the Kepler project (reported in 2014). Thompson et al. 2015 and Coughlin et al. 2016 detected the signal too.
 
-A search of 52 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 52 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Public Kepler light curves show 7 repeating dips of KOI-4856.01 every 147.38781 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in Kepler light, 2 of 1343 recovered periods were wrong.
 - Telescope pixel images rule out 62 of 65 nearby stars as the source of the dip. The false-positive probability counts the others.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1 percent. All 25 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1 percent. All 25 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -38,15 +38,15 @@ KOI-4856.01 — 5 more findings (3 works) could count against it: the chance of 
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/e180a0cab4ba/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [KOI-4856_TIC-272495993.json](KOI-4856_TIC-272495993.json).
 - Public light-curve file list: [KOI-4856_TIC-272495993_light-curve-files.csv](KOI-4856_TIC-272495993_light-curve-files.csv).
 - Folded light and transit tables: [KOI-4856.01_folded-light.csv](KOI-4856.01_folded-light.csv), [KOI-4856.01_transits.csv](KOI-4856.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/e180a0cab4ba/src/astronomy/again.py) (`python3 ../../programs/e180a0cab4ba/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/e180a0cab4ba/src/astronomy/twice.py --odds .` (or [twice](../../programs/e180a0cab4ba/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: KOI-4856, KIC 9782748, TIC 272495993, Gaia DR3 and DR4 2080333797136551040, 2MASS J19460514+4632259.
 - Alternate spellings: KOI4856, KIC-9782748, KIC9782748, TIC-272495993, TIC272495993.
 
@@ -54,4 +54,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

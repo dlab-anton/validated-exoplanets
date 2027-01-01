@@ -6,7 +6,7 @@ TOI-6644.01 is a statistically validated planet around TOI-6644 (TIC 149450435),
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| TOI-6644.01 | 42.73094 | 4.39 | 19 % | 1.5 % | 0.69 % | validated |
+| TOI-6644.01 | 42.73094 | 4.39 | 19 % | 1.49 % | 0.69 % | validated |
 
 ![Folded light and single transits of TOI-6644.01, period 42.73094 days](TOI-6644.01_transit.svg)
 
@@ -14,14 +14,14 @@ TOI-6644.01 is a statistically validated planet around TOI-6644 (TIC 149450435),
 
 - TOI-6644.01 was first listed by TESS project on 2023-08-15.
 
-A search of 42 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 42 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 22 repeating dips of TOI-6644.01 every 42.73094 days. One dip of TOI-6644.01, on barycentric Julian day 2460192.75, reads −661 ± 734 parts per million where the others give 2,865. Something else may overlap it, or the dip may be missing.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.69 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.69 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -42,15 +42,15 @@ A search of 42 public lists and archives on 2026-12-30 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-6644_TIC-149450435.json](TOI-6644_TIC-149450435.json).
 - Public light-curve file list: [TOI-6644_TIC-149450435_light-curve-files.csv](TOI-6644_TIC-149450435_light-curve-files.csv).
 - Folded light and transit tables: [TOI-6644.01_folded-light.csv](TOI-6644.01_folded-light.csv), [TOI-6644.01_transits.csv](TOI-6644.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-6644, TIC 149450435, Gaia DR3 and DR4 4759326897913521536, 2MASS J05402013-6055039, WISE J054020.10-605503.4.
 - Alternate spellings: TOI6644, TIC-149450435, TIC149450435.
 
@@ -58,4 +58,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

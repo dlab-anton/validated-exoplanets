@@ -1,5 +1,23 @@
 {
  "what_this_is": "Fixed rules, applied to the files of this record by tools/verdict. A test that was not done does not count as passed.",
+ "commit": "eef725225b04719b644c8cee411e05cb78fae6fb",
+ "inputs": {
+  "catalogues.json": "4498cf62aa1251a3ee457800d5d8b89f961559761d7f235d7f489408195177af",
+  "data.json": "5d6aa5563a7e86ecaa3a6679744be82a45db9374bcb5080dcafb440cf7318fa6",
+  "explanation.json": "71a593681df2c0ed0f499b20a0bc1a21d80592417509cd238cd3cab4f0ba5ff0",
+  "followup.json": "fffc7fcf509da9f3c84dd4d3d4ea1a7b454d764c9531fcda9f79710f11c2c231",
+  "fpp_01.json": "9521897c0d7f6455f8713632c3f6869280fe3fe19d3e723c341f0dcc73ce9a10",
+  "fpp_01_trials.csv": "43af8af38f49d8d848fc03b5c0e80ccf5e816bcb79666a68e41b8c99fc7dbb33",
+  "identity.json": "ec5435032da86ed0680671adfbefd008be67fcba2f436c6530bd78182a680511",
+  "odds_explained_01.json": "6de4f3b79daee2f7bcd5a04b3b58980b03db9ef4d01bad8b0c032aa05e8f9af4",
+  "planet_01.json": "776c5b274ce6acae00fbfbd9ce8e3f3e69e248afa7ffe59dbb6a5d6e59832e21",
+  "planet_01_model.csv": "ffb4539391702177ccbf460f23ca1b659955f28761eb0b6ef335ccc6ef142ad7",
+  "prior.json": "17dba572be8709d55d8ec7d648ea00b12963c8673e26f17540cc1fa285c19051",
+  "refereed_odds.json": "3400e6c5c902b9d2ff5865a8029c2b402ac1f1999a8fd55437f3175bbbc5a17e",
+  "settle.json": "1b34c95d8fe15c7bb1705a1a10646f275defb49a53582aec15cb1fb7e7eb0e5f",
+  "signals.json": "0f4e2fd2ddbc1190b875f857c07a5db23547dced32cb6db7afccdb1719f5035b",
+  "star.json": "b69629df0f3cb75e51fb6db7f3ddb32b56c8db7fc554a0245eeccbc3f1bc9bd6"
+ },
  "signals": {
   "01": {
    "verdict": "VALIDATED",
@@ -55,6 +73,7 @@
      "another_cause": false,
      "room": 4.8,
      "value": 33.62,
+     "measured_noise_required": false,
      "decides": true,
      "source": {
       "paper": "Collier2026",
@@ -300,14 +319,14 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
      },
      "not_chosen": []
     },
@@ -457,7 +476,7 @@
     {
      "rule": "the star shows no sign of a companion",
      "state": "HOLDS",
-     "why": "RUWE 1.01, and nothing else in the saved rows",
+     "why": "RUWE 1.01",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -536,7 +555,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no refereed paper gives odds for this signal",
+     "why": "others reckoned: Kunimoto et al. 2025 (J/AJ/170/280/table4) FPP 0.0199 (limit 0.015), NFPP 0.0084 (limit 0.001). nearby stars carry 0.0084 of their 0.0199, and 0.0116 is left without them; the pixel test excludes all 6 neighbours; with their own pixel test the same table gives a reliability of 0.988 (author)",
      "another_cause": false,
      "decides": true,
      "source": {

@@ -44,7 +44,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | with circular orbits | 1 % | the same |
 | with half the background stars | 1.2 % | the same |
 | with twice the background stars | 1.2 % | the same |
-| with heavier star and larger errors together | 1.5 % | **candidate** |
+| with heavier star and larger errors together | 1.54 % | **candidate** |
 | without any one of the 24 rules | | the same |
 
 ## All rules
@@ -93,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-159629419.91_folded-light.csv](TIC-159629419.91_folded-light.csv), [TIC-159629419.91_transits.csv](TIC-159629419.91_transits.csv): folded light curve and individual transits
 - [TIC-159629419_light-curve-files.csv](TIC-159629419_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/703a616ee960/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

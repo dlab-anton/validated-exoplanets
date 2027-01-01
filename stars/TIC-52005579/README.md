@@ -8,11 +8,13 @@
 
 > Updated on 2026-12-31: corrected who listed the signal first.
 
+> Updated on 2027-01-01: corrected who first listed the signal.
+
 I first published Gliese 12.02 (TIC 52005579.91) on 2026-12-10 ([10.5281/zenodo.25051339](https://doi.org/10.5281/zenodo.25051339), December 2026). Here I measure it again with one program; it is not a new discovery. TIC 52005579.91 is a statistically validated planet around TIC 52005579, 12 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| TIC 52005579.91 | 9.64784 | 0.70 | 8.7 % | 1.5 % | 1.3 % | validated |
+| TIC 52005579.91 | 9.64784 | 0.70 | 8.7 % | 1.52 % | 1.3 % | validated |
 
 - TIC 52005579.91: first published on 2026-12-10, [10.5281/zenodo.25051339](https://doi.org/10.5281/zenodo.25051339); measured again with the current program. Period 9.64785 days then, 9.64784 days now; radius 0.65 Earth radii then, 0.70 Earth radii now.
 
@@ -20,7 +22,7 @@ I first published Gliese 12.02 (TIC 52005579.91) on 2026-12-10 ([10.5281/zenodo.
 
 ## Who found it
 
-- TIC 52005579.91 was not in any public candidate list I searched.
+- TIC 52005579.91 was first listed by me on 2026-12-10. AClaybrook put it on a watchlist on 2026-12-13. Daniel in Zenodo record 25210788 cited my paper on 2026-12-14.
 
 Another planet of this star is already known: Gliese 12 b, 12.76 days (Kuzuhara et al. 2024).
 
@@ -31,7 +33,7 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 - Public TESS light curves show 10 repeating dips of TIC 52005579.91 every 9.64784 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.3 percent. All 23 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -46,15 +48,15 @@ Earlier work was searched on 2026-12-10, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-52005579.json](TIC-52005579.json).
 - Public light-curve file list: [TIC-52005579_light-curve-files.csv](TIC-52005579_light-curve-files.csv).
 - Folded light and transit tables: [TIC-52005579.91_folded-light.csv](TIC-52005579.91_folded-light.csv), [TIC-52005579.91_transits.csv](TIC-52005579.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TIC 52005579, TOI-6251, GJ 12, Gaia DR3 and DR4 2768048564768256512, 2MASS J00154919+1333218.
 - Alternate spellings: TIC-52005579, TIC52005579, TOI6251.
 
@@ -62,4 +64,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

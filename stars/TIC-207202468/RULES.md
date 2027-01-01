@@ -15,7 +15,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Equilibrium temperature, no reflection (K) | 776 ± 15 |
 | Transits measured | 14 |
 | Public TRICERATOPS alone (FPP) | FPP 4.3 %, NFPP 0.17 %; without 24 pixel-excluded neighbours FPP 4.1 %, NFPP below 0.0001 % |
-| With Gaia published limits (FPP) | 1.5 % |
+| With Gaia published limits (FPP) | 1.52 % |
 | With all additions (FPP) | 0.83 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
 | The rules say | validated |
@@ -84,8 +84,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-207202468.01_folded-light.csv](TIC-207202468.01_folded-light.csv), [TIC-207202468.01_transits.csv](TIC-207202468.01_transits.csv): folded light curve and individual transits
 - [TIC-207202468_light-curve-files.csv](TIC-207202468_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/ec5abc8efd5e/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 1 planet. Earlier versions remain in the repository log and under their Zenodo DOIs.
+Version 2, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

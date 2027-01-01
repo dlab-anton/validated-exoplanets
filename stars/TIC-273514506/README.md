@@ -1,5 +1,7 @@
 # TIC 273514506.01: a statistically validated planet, 2.1 Earth radii, 4.7708 days
 
+> Updated on 2027-01-01: corrected who first listed the signal.
+
 TIC 273514506.01 is a statistically validated planet around TIC 273514506, 103 parsecs away, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -10,16 +12,16 @@ TIC 273514506.01 is a statistically validated planet around TIC 273514506, 103 p
 
 ## Who found it
 
-- TIC 273514506.01 was first listed by the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro on 2026-08-27.
+- TIC 273514506.01 was first listed by Lafarga and co-authors in Zenodo record 19661443, posted on 2026-04-20. On 2026-08-27, the Exoplanet Follow-up Observing Program (ExoFOP) user lafargamagro, from the same group, listed it again.
 
-A search of 40 public lists and archives on 2026-12-28 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, GitHub and Gemini did not answer on 2026-12-28. AI readers also checked 3 earlier works for this signal, notably [Lafarga et al. 2026 (zenodo:19661442)](https://zenodo.org/records/19661443), and found no prior validation.
+A search of 40 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, GitHub and Gemini did not answer on 2026-12-28. AI readers also checked 3 earlier works for this signal, notably [Lafarga et al. 2026 (zenodo:19661442)](https://zenodo.org/records/19661443), and found no prior validation.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 44 repeating dips of TIC 273514506.01 every 4.77079 days.
-- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets (exam 3 (TESS)), 0 of 941 recovered periods were wrong.
+- Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.44 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.44 percent. All 23 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -33,15 +35,15 @@ A search of 40 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/25932ac59c98/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TIC-273514506.json](TIC-273514506.json).
 - Public light-curve file list: [TIC-273514506_light-curve-files.csv](TIC-273514506_light-curve-files.csv).
 - Folded light and transit tables: [TIC-273514506.01_folded-light.csv](TIC-273514506.01_folded-light.csv), [TIC-273514506.01_transits.csv](TIC-273514506.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/25932ac59c98/src/astronomy/again.py) (`python3 ../../programs/25932ac59c98/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/25932ac59c98/src/astronomy/twice.py --odds .` (or [twice](../../programs/25932ac59c98/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TIC 273514506, Gaia DR3 and DR4 6379020225569475584, 2MASS J23113210-7352281, WISE J231132.05-735228.3, APASS 34531723.
 - Alternate spellings: TIC-273514506, TIC273514506.
 
@@ -49,4 +51,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-29: initial statistical validation of 1 planet. Earlier versions remain in the repository log and under their Zenodo DOIs.
+Version 2, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

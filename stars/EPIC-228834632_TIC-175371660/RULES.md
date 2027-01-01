@@ -15,7 +15,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Equilibrium temperature, no reflection (K) | 538.9 ± 8.1 |
 | Transits measured | 3 |
 | Public TRICERATOPS alone (FPP) | FPP 3.8 %, NFPP below 0.0001 %; without 2 pixel-excluded neighbours FPP 3.8 %, NFPP below 0.0001 % |
-| With Gaia published limits (FPP) | 1.5 % |
+| With Gaia published limits (FPP) | 1.53 % |
 | With all additions (FPP) | 0.76 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
 | The rules say | validated |
@@ -92,8 +92,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-228834632.01_folded-light.csv](EPIC-228834632.01_folded-light.csv), [EPIC-228834632.01_transits.csv](EPIC-228834632.01_transits.csv): folded light curve and individual transits
 - [EPIC-228834632_TIC-175371660_light-curve-files.csv](EPIC-228834632_TIC-175371660_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

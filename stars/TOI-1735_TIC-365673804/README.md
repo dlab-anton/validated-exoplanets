@@ -6,7 +6,7 @@ TOI-1735.01 is a statistically validated planet around TOI-1735 (TIC 365673804),
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
 |---|---|---|---|---|---|---|
-| TOI-1735.01 | 10.38576 | 2.64 | 1 % | 0.21 % | 0.1 % | validated |
+| TOI-1735.01 | 10.38576 | 2.64 | 1 % | 0.21 % | 0.102 % | validated |
 
 ![Folded light and single transits of TOI-1735.01, period 10.38576 days](TOI-1735.01_transit.svg)
 
@@ -14,14 +14,14 @@ TOI-1735.01 is a statistically validated planet around TOI-1735 (TIC 365673804),
 
 - TOI-1735.01 was first listed by TESS project on 2020-02-27.
 
-A search of 48 public lists and archives on 2026-12-29 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, DataCite, Semantic Scholar and Gemini did not answer on 2026-12-29.
+A search of 48 public lists and archives on 2026-12-29 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, DataCite, Semantic Scholar and Gemini did not answer on 2026-12-29.
 
 ## Why it passes as a planet
 
 - Public TESS light curves show 29 repeating dips of TOI-1735.01 every 10.38576 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS 2-minute light, 1 of 812 recovered periods was wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.1 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.102 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -51,15 +51,15 @@ A search of 48 public lists and archives on 2026-12-29 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1735_TIC-365673804.json](TOI-1735_TIC-365673804.json).
 - Public light-curve file list: [TOI-1735_TIC-365673804_light-curve-files.csv](TOI-1735_TIC-365673804_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1735.01_folded-light.csv](TOI-1735.01_folded-light.csv), [TOI-1735.01_transits.csv](TOI-1735.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-1735, TIC 365673804, Gaia DR3 and DR4 2197103787427997056, 2MASS J20532129+6413440, WISE J205321.36+641344.7.
 - Alternate spellings: TOI1735, TIC-365673804, TIC365673804.
 
@@ -67,4 +67,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

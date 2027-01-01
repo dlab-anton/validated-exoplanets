@@ -8,6 +8,8 @@
 
 > Updated on 2026-12-31: checked candidate listings, known planets and dip descriptions.
 
+> Updated on 2027-01-01: corrected who first listed the signal.
+
 TOI-5504 (TIC 95079513), 254 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -22,9 +24,9 @@ TOI-5504 (TIC 95079513), 254 parsecs away, has 2 statistically validated planets
 ## Who found it
 
 - TOI-5504.01 was first listed by TESS project on 2022-04-20.
-- TOI-5504.91 was first listed by the Bayesian Exoplanets catalogue on 2026-05-19, and by Brown on 2026-10-12 in Zenodo record 23297362, as too weak.
+- TOI-5504.91 was first listed by the Bayesian Exoplanets catalogue on 2026-05-20, and by Brown on 2026-10-12 in Zenodo record 23297362, as too weak.
 
-A search of 51 public lists and archives on 2026-12-29 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, DataCite, Semantic Scholar and Gemini did not answer on 2026-12-29.
+A search of 51 public lists and archives on 2026-12-29 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, DataCite, Semantic Scholar and Gemini did not answer on 2026-12-29.
 
 ## Why these pass as planets
 
@@ -53,15 +55,15 @@ A search of 51 public lists and archives on 2026-12-29 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-5504_TIC-95079513.json](TOI-5504_TIC-95079513.json).
 - Public light-curve file list: [TOI-5504_TIC-95079513_light-curve-files.csv](TOI-5504_TIC-95079513_light-curve-files.csv).
 - Folded light and transit tables: [TOI-5504.01_folded-light.csv](TOI-5504.01_folded-light.csv), [TOI-5504.01_transits.csv](TOI-5504.01_transits.csv), [TOI-5504.91_folded-light.csv](TOI-5504.91_folded-light.csv), [TOI-5504.91_transits.csv](TOI-5504.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-5504, TIC 95079513, Gaia DR3 and DR4 872158672130162176, 2MASS J07382911+2654346, WISE J073829.11+265434.3.
 - Alternate spellings: TOI5504, TIC-95079513, TIC95079513.
 
@@ -69,4 +71,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: checked candidate listings, known planets and dip descriptions. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

@@ -1,5 +1,23 @@
 {
  "what_this_is": "Fixed rules, applied to the files of this record by tools/verdict. A test that was not done does not count as passed.",
+ "commit": "eef725225b04719b644c8cee411e05cb78fae6fb",
+ "inputs": {
+  "catalogues.json": "b1125033b43d3c88609c139f3b5e5f0b8dd14054d3c5eef259bdf9ca45be6afa",
+  "data.json": "fb68b2457efd2a5954220e106ae2b807574f9a435c817af4f2abf93ce6bbdb49",
+  "explanation.json": "e4313d53f0dc776ab10f482bc58fcb38b0892f53c9c4503f6e7b88bd4b952a3c",
+  "followup.json": "5a841cb906ae7ff2d9dfccb3f70e9d18ba3df3c67bb3c93fa3efc061fb6fe5aa",
+  "fpp_01.json": "c7859fd160deb5ee3917088a0c4e1ad22a51ac2f28820bad2975b2f915732fad",
+  "fpp_01_trials.csv": "fb6a13590b640a4a641ae4ab8c2859a18b07a45fe9b4f72fd173bfe326ad46ce",
+  "identity.json": "5fdf8d49fde6f9a25a6601e6a75547b5d52e4130af75709621fe4212d9bc4d05",
+  "odds_explained_01.json": "78fa03e3f4dc8f02933b467451aed9c88e684469d8f5209d3620b3bf42b2021e",
+  "planet_01.json": "2d80c948d8f685d88d7c8405a7326ecd26341e6360244ebd8f741845da10ad79",
+  "planet_01_model.csv": "6f49b0b6ebe791290143871653eb49594bdaf348f33e675bda86e92f626510c9",
+  "prior.json": "d56623f2e631f72e5b3fa1b8b863e837c1e9dfd0c9144a9db3870f3ff0f9bd4b",
+  "refereed_odds.json": "4a1bc493784bf722b4c31cb2ab0d1d4d0467898919bcc3d7a825d29e56d4e327",
+  "settle.json": "0b21383fb9e208df22e1ebc0599a14cc69c7bf26e9a0c5fc2c4d32ea80e2df14",
+  "signals.json": "e90f7f2c84b25b9b9fe8475bfaae951db3974614adbec106e4ff8c53bcc52da0",
+  "star.json": "cb7cd794d83b19aa3b7d2b8af874615eee1142b4c6ad15aa05b08602e9475e60"
+ },
  "signals": {
   "01": {
    "verdict": "VALIDATED",
@@ -55,6 +73,7 @@
      "another_cause": false,
      "room": 3.4,
      "value": 23.77,
+     "measured_noise_required": false,
      "decides": true,
      "source": {
       "paper": "Collier2026",
@@ -155,6 +174,26 @@
       "authority": true,
       "looser": 0,
       "ours": ""
+     },
+     "not_chosen": []
+    },
+    {
+     "rule": "no waves beside the dip",
+     "state": "HOLDS",
+     "why": "folded points outside the transit show no clear wave (within-wing lag-1 -0.30, permutation p 0.94 over 2000 shuffles, 32 points)",
+     "another_cause": false,
+     "decides": true,
+     "source": {
+      "paper": "Thompson2018",
+      "place": "appendix A.3.1 and A.3.4",
+      "says": "quasi-sinusoidal waves beside the transit (LPP and Model-Shift) are flagged for review",
+      "limit": null,
+      "year": 2018,
+      "validation": false,
+      "refereed": true,
+      "authority": true,
+      "looser": 0,
+      "ours": "one-sided permutation test of within-wing lag-1 serial correlation of folded out-of-transit bins (fixed seed 145, p < 0.00135 = 3 sigma); asks for a look (TO BE EXPLAINED), never kills"
      },
      "not_chosen": []
     },
@@ -280,14 +319,14 @@
      "source": {
       "paper": "Burke2019",
       "place": "section 7",
-      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, and this is asked against false alarms of the light by itself",
+      "says": "by convention a planet is confirmed if that is favoured at the 99 per cent level, held separately from astrophysical false-positive odds",
       "limit": 0.01,
       "year": 2019,
       "validation": true,
       "refereed": true,
       "authority": true,
       "looser": 0,
-      "ours": "a false alarm is here a period that is not that of the planet, or a signal that is none, and the period has to be settled. Published work adds no chances of the two kinds, so neither do we"
+      "ours": "tested here only for wrong periods on planted planets, with the period settled; instrumental noise that mimics a planet is not measured by the period exams and is tested separately for Kepler by 'the dip is not instrumental noise'"
      },
      "not_chosen": []
     },
@@ -437,7 +476,7 @@
     {
      "rule": "the star shows no sign of a companion",
      "state": "HOLDS",
-     "why": "RUWE 1.05, and nothing else in the saved rows",
+     "why": "RUWE 1.05",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -516,7 +555,7 @@
     {
      "rule": "others' refereed odds agree, or the difference is explained",
      "state": "HOLDS",
-     "why": "no refereed paper gives odds for this signal",
+     "why": "others reckoned: Kunimoto et al. 2025 (J/AJ/170/280/table4) FPP 0.0773 (limit 0.015), NFPP 0 (limit 0.001). same 52 transits; public TRICERATOPS alone is 0.059 (above 0.015), and Gaia companion limits bring it to 0.00748 (author)",
      "another_cause": false,
      "decides": true,
      "source": {
@@ -644,6 +683,17 @@
     },
     {
      "off": "no second eclipse",
+     "kind": "rule",
+     "fpp": 0.00748251,
+     "range": null,
+     "nfpp": 0.0,
+     "verdict": "VALIDATED",
+     "changes": false,
+     "falls": [],
+     "holds": []
+    },
+    {
+     "off": "no waves beside the dip",
      "kind": "rule",
      "fpp": 0.00748251,
      "range": null,

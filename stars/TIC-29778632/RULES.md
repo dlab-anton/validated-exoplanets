@@ -50,14 +50,14 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
-| without the place of the lost light | 0.1 % | the same |
+| without the place of the lost light | 0.105 % | the same |
 | without what others wrote | 0.097 % | the same |
 | with larger errors of the light curve | 0.11 % | the same |
 | with a heavier star | 0.14 % | the same |
 | with a lighter star | 0.066 % | the same |
 | with circular orbits | 0.0002 % | the same |
-| with half the background stars | 0.1 % | the same |
-| with twice the background stars | 0.1 % | the same |
+| with half the background stars | 0.104 % | the same |
+| with twice the background stars | 0.104 % | the same |
 | with heavier star and larger errors together | 0.16 % | the same |
 | without any one of the 24 rules | | the same |
 
@@ -138,8 +138,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-29778632.93_folded-light.csv](TIC-29778632.93_folded-light.csv), [TIC-29778632.93_transits.csv](TIC-29778632.93_transits.csv): folded light curve and individual transits
 - [TIC-29778632_light-curve-files.csv](TIC-29778632_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/e180a0cab4ba/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

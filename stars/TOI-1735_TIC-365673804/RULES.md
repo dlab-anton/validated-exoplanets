@@ -16,7 +16,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Transits measured | 29 |
 | Public TRICERATOPS alone (FPP) | FPP 1 %, NFPP below 0.0001 %; without 148 pixel-excluded neighbours FPP 1 %, NFPP below 0.0001 % |
 | With Gaia published limits (FPP) | 0.21 % |
-| With all additions (FPP) | 0.1 % |
+| With all additions (FPP) | 0.102 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
 | The rules say | validated |
 
@@ -36,7 +36,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 
 | Without, or with | Chance of another cause | Verdict then |
 |---|---|---|
-| without what others wrote | 0.1 % | the same |
+| without what others wrote | 0.102 % | the same |
 | without any one of the 24 rules | | the same |
 
 ## All rules
@@ -85,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-1735.01_folded-light.csv](TOI-1735.01_folded-light.csv), [TOI-1735.01_transits.csv](TOI-1735.01_transits.csv): folded light curve and individual transits
 - [TOI-1735_TIC-365673804_light-curve-files.csv](TOI-1735_TIC-365673804_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected what other works say about the signal. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

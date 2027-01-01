@@ -40,7 +40,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | without what others wrote | 0.17 % | the same |
 | with larger errors of the light curve | 0.23 % | the same |
 | with a heavier star | 0.25 % | the same |
-| with a lighter star | 0.1 % | the same |
+| with a lighter star | 0.102 % | the same |
 | with circular orbits | 0.02 % | the same |
 | with half the background stars | 0.17 % | the same |
 | with twice the background stars | 0.18 % | the same |
@@ -95,8 +95,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-7236.01_folded-light.csv](KOI-7236.01_folded-light.csv), [KOI-7236.01_transits.csv](KOI-7236.01_transits.csv): folded light curve and individual transits
 - [KOI-7236_TIC-270958153_light-curve-files.csv](KOI-7236_TIC-270958153_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2026-12-31: named refereed odds from published vetting tables. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

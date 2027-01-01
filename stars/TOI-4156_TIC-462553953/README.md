@@ -31,7 +31,7 @@ Earlier work was searched on 2026-12-09, before the first publication on 2026-12
 - Public TESS light curves show 298 repeating dips of TOI-4156.91 every 1.17733 days.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1.1 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -41,20 +41,21 @@ Earlier work was searched on 2026-12-09, before the first publication on 2026-12
 - An unseen companion star could still change the planet radius or refute the validation.
 - With public TRICERATOPS alone it would not pass (6.7 % and 0.28 % for a neighbouring star); pixel images and Gaia's limits on unseen companions bring it down.
 - TOI-4156.91 passes below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
+- El-Badry et al. (2021) list a possible companion 59.969 arcseconds away. Gaia sees two separate stars. This pair alone cannot tell me whether another star is hidden.
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-4156_TIC-462553953.json](TOI-4156_TIC-462553953.json).
 - Public light-curve file list: [TOI-4156_TIC-462553953_light-curve-files.csv](TOI-4156_TIC-462553953_light-curve-files.csv).
 - Folded light and transit tables: [TOI-4156.91_folded-light.csv](TOI-4156.91_folded-light.csv), [TOI-4156.91_transits.csv](TOI-4156.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4aa1e73853d4/src/astronomy/again.py) (`python3 ../../programs/4aa1e73853d4/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4aa1e73853d4/src/astronomy/twice.py --odds .` (or [twice](../../programs/4aa1e73853d4/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-4156, TIC 462553953, Gaia DR3 and DR4 1701162092688377984, 2MASS J15230753+7619542, WISE J152307.44+761954.6.
 - Alternate spellings: TOI4156, TIC-462553953, TIC462553953.
 
@@ -62,4 +63,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2026-12-31: corrected who listed the signal first. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

@@ -14,7 +14,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Size of the orbit (AU) | 0.1022 ± 0.0026 |
 | Equilibrium temperature, no reflection (K) | 852 ± 16 |
 | Transits measured | 7 |
-| Public TRICERATOPS alone (FPP) | FPP 5.9 %, NFPP 4.4 %; without 165 pixel-excluded neighbours FPP 1.5 %, NFPP below 0.0001 % |
+| Public TRICERATOPS alone (FPP) | FPP 5.9 %, NFPP 4.4 %; without 165 pixel-excluded neighbours FPP 1.51 %, NFPP below 0.0001 % |
 | With Gaia published limits (FPP) | 0.71 % |
 | With all additions (FPP) | 0.47 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
@@ -84,8 +84,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TOI-7570.01_folded-light.csv](TOI-7570.01_folded-light.csv), [TOI-7570.01_transits.csv](TOI-7570.01_transits.csv): folded light curve and individual transits
 - [TOI-7570_TIC-172463434_light-curve-files.csv](TOI-7570_TIC-172463434_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/290daa199ebe/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-30: added earlier doubt notes and measurements for TOI-7570.01. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

@@ -26,7 +26,7 @@ Earlier work was searched on 2026-12-12, before the first publication on 2026-12
 - Public TESS light curves show 84 dips of TOI-4093.01 (10.47220 days) and 42 dips of TOI-4093.02 (17.70333 days).
 - Two independent programs found each period from the light curves without using any target list. In a blind test with planted planets in TESS light, 0 of 941 recovered periods were wrong.
 - Telescope pixel images show that each dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent and 0.23 percent. All 23 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 0.16 percent and 0.23 percent. All 23 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -48,15 +48,15 @@ Earlier work was searched on 2026-12-12, before the first publication on 2026-12
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/33e14eeeccda/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-4093_TIC-284454822.json](TOI-4093_TIC-284454822.json).
 - Public light-curve file list: [TOI-4093_TIC-284454822_light-curve-files.csv](TOI-4093_TIC-284454822_light-curve-files.csv).
 - Folded light and transit tables: [TOI-4093.01_folded-light.csv](TOI-4093.01_folded-light.csv), [TOI-4093.01_transits.csv](TOI-4093.01_transits.csv), [TOI-4093.02_folded-light.csv](TOI-4093.02_folded-light.csv), [TOI-4093.02_transits.csv](TOI-4093.02_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/33e14eeeccda/src/astronomy/again.py) (`python3 ../../programs/33e14eeeccda/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/33e14eeeccda/src/astronomy/twice.py --odds .` (or [twice](../../programs/33e14eeeccda/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: TOI-4093, TIC 284454822, Gaia DR3 and DR4 2239441032408799360, 2MASS J19225730+5925531, WISE J192257.25+592552.5.
 - Alternate spellings: TOI4093, TIC-284454822, TIC284454822.
 
@@ -64,4 +64,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-30: initial statistical validation of 2 planets. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

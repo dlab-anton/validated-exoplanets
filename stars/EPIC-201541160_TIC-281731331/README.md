@@ -12,14 +12,14 @@ EPIC 201541160.01 is a statistically validated planet around EPIC 201541160 (TIC
 
 - EPIC 201541160.01 was first listed by Dattilo and co-authors on 2019-03-25.
 
-A search of 51 public lists and archives on 2026-12-30 found no earlier validation. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
+A search of 51 public lists and archives on 2026-12-30 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, OpenAlex, Semantic Scholar and Gemini did not answer on 2026-12-30.
 
 ## Why it passes as a planet
 
 - K2 recorded 5 usable dips 15.6945 days apart. TESS could not show their recurrence.
 - Two independent programs found the period from the light curves without using any target list. In a blind test with planted planets in K2 light, 1 of 1693 recovered periods was wrong.
 - Light curves measured in apertures of several sizes show that the dip comes from this star, not from a nearby star.
-- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1 percent. All 24 validation rules pass ([RULES.md](RULES.md)).
+- TRICERATOPS (a statistical validation program) estimates a false-positive probability of 1 percent. All 24 validation rules pass ([RULES.md](RULES.md)). I count only the rules that apply to this mission and the available data.
 
 ## What is not established
 
@@ -30,24 +30,24 @@ A search of 51 public lists and archives on 2026-12-30 found no earlier validati
 - With public TRICERATOPS alone it would not pass (6.9 %); Gaia's limits on unseen companions bring it down.
 - EPIC 201541160.01 passes below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
 
-## What others doubted, and what I found
+## Other listings
 
 
-EPIC 201541160.01 — 4 more list it or say less than my own data. ([record](record/doubts.json))
+EPIC 201541160.01 — I found 4 other entries. None raises a further objection. ([record](record/doubts.json))
 
 ## Use of AI
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/e180a0cab4ba/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/eef725225b04/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [EPIC-201541160_TIC-281731331.json](EPIC-201541160_TIC-281731331.json).
 - Public light-curve file list: [EPIC-201541160_TIC-281731331_light-curve-files.csv](EPIC-201541160_TIC-281731331_light-curve-files.csv).
 - Folded light and transit tables: [EPIC-201541160.01_folded-light.csv](EPIC-201541160.01_folded-light.csv), [EPIC-201541160.01_transits.csv](EPIC-201541160.01_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/e180a0cab4ba/src/astronomy/again.py) (`python3 ../../programs/e180a0cab4ba/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/e180a0cab4ba/src/astronomy/twice.py --odds .` (or [twice](../../programs/e180a0cab4ba/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/eef725225b04/src/astronomy/again.py) (`python3 ../../programs/eef725225b04/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/eef725225b04/src/astronomy/twice.py --odds .` (or [twice](../../programs/eef725225b04/tools/twice)).
 - Star identifiers: EPIC 201541160, TIC 281731331, Gaia DR3 and DR4 3808121281141293952, 2MASS J10521416+0109196, WISE J105214.16+010918.0.
 - Alternate spellings: EPIC-201541160, EPIC201541160, TIC-281731331, TIC281731331.
 
@@ -55,4 +55,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 1, updated 2026-12-31: initial statistical validation of 1 planet. Earlier versions remain in the repository log.
+Version 2, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

@@ -15,7 +15,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Equilibrium temperature, no reflection (K) | 1385 ± 36 |
 | Transits measured | 36 |
 | Public TRICERATOPS alone (FPP) | FPP 4.9 %, NFPP 2.2 %; without 17 pixel-excluded neighbours FPP 2.8 %, NFPP below 0.0001 % |
-| With Gaia published limits (FPP) | 1.5 % |
+| With Gaia published limits (FPP) | 1.48 % |
 | With all additions (FPP) | 0.82 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
 | The rules say | validated |
@@ -85,8 +85,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-253041428.01_folded-light.csv](TIC-253041428.01_folded-light.csv), [TIC-253041428.01_transits.csv](TIC-253041428.01_transits.csv): folded light curve and individual transits
 - [TIC-253041428_light-curve-files.csv](TIC-253041428_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: wrote down that the star is listed in a wide pair. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: corrected who first listed the signal. Earlier versions remain in the repository log.

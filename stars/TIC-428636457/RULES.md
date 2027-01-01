@@ -39,7 +39,7 @@ Each line is a new judgement by the same rules. For evidence, the rules that ask
 | without the place of the lost light | 49 % | **candidate** |
 | without what others wrote | 0.9 % | the same |
 | with larger errors of the light curve | 1 % | the same |
-| with a heavier star | 1.5 % | the same |
+| with a heavier star | 1.47 % | the same |
 | with a lighter star | 0.86 % | the same |
 | with circular orbits | 1.3 % | the same |
 | with half the background stars | 0.72 % | the same |
@@ -93,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [TIC-428636457.91_folded-light.csv](TIC-428636457.91_folded-light.csv), [TIC-428636457.91_transits.csv](TIC-428636457.91_transits.csv): folded light curve and individual transits
 - [TIC-428636457_light-curve-files.csv](TIC-428636457_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/4aa1e73853d4/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 4, updated 2026-12-31: corrected what a score of Lafarga et al. (2026) means; I had misread it. Earlier versions remain in the repository log.
+Version 5, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.

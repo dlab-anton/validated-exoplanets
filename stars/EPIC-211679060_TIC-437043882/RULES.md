@@ -15,7 +15,7 @@ Back to summary: [README.md](README.md). I did not measure a mass. Statistical v
 | Equilibrium temperature, no reflection (K) | 863 ± 15 |
 | Transits measured | 4 |
 | Public TRICERATOPS alone (FPP) | FPP 3 %, NFPP below 0.0001 %; without 1 pixel-excluded neighbours FPP 3 %, NFPP below 0.0001 % |
-| With Gaia published limits (FPP) | 1.5 % |
+| With Gaia published limits (FPP) | 1.46 % |
 | With all additions (FPP) | 0.99 % |
 | Part of known neighbours in it (NFPP) | below 0.0001 % |
 | The rules say | validated |
@@ -93,8 +93,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [EPIC-211679060.01_folded-light.csv](EPIC-211679060.01_folded-light.csv), [EPIC-211679060.01_transits.csv](EPIC-211679060.01_transits.csv): folded light curve and individual transits
 - [EPIC-211679060_TIC-437043882_light-curve-files.csv](EPIC-211679060_TIC-437043882_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/9e1af00c678a/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/eef725225b04/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 2, updated 2026-12-31: corrected which telescope recorded the dips. Earlier versions remain in the repository log.
+Version 3, updated 2027-01-01: clarified the record and sources. Earlier versions remain in the repository log.
