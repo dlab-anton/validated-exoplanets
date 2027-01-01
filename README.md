@@ -4,6 +4,8 @@ Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Keple
 
 ![Catalogue overview: all validated planets](overview.svg)
 
+For scale: on 1 January 2027, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 847 planets here are not among them; their number equals 13.1 % of that total.
+
 ## At a glance
 
 | Item | Value |
