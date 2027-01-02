@@ -6,7 +6,7 @@ For the exact change of one star, open its folder and click History. Each batch 
 
 ## Batch 16 (2027-01-02)
 
-[23 planets](batches/batch-016/README.md) around 21 stars added.
+[23 planets](batches/batch-016/README.md) around 21 stars added. DOI [10.5281/zenodo.25887610](https://doi.org/10.5281/zenodo.25887610).
 
 <details><summary>First listings said to be the first in the lists I searched (756 stars)</summary>
 
