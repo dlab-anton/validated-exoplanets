@@ -1,0 +1,124 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-29T08:08:50Z",
+   "seconds": 3.2,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-29T08:08:49Z",
+   "seconds": 2.2,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 1 CTOIs, 1 sets of values of a planet, 1 of the star, 2 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 0"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, TIC 405253778.01",
+   "state": "OK",
+   "why": "in 1 lists: PC"
+  }
+ ],
+ "archive": {
+  "listings": [],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": []
+  }
+ },
+ "signals": [
+  {
+   "number": "01",
+   "name": "TIC 405253778.01",
+   "names": [
+    "TIC 405253778.01"
+   ],
+   "period": 5.0163,
+   "epoch": 2458592.3516,
+   "duration_hours": 0.349,
+   "depth_ppm": 748.0,
+   "values": {
+    "period": {
+     "value": 5.0163,
+     "err_plus": 0.00336,
+     "err_minus": 0.00336,
+     "unit": "d",
+     "source": "ExoFOP (montalto)"
+    },
+    "epoch": {
+     "value": 2458592.3516,
+     "err_plus": 0.0345,
+     "err_minus": 0.0345,
+     "unit": "BJD",
+     "source": "ExoFOP (montalto)"
+    },
+    "duration": {
+     "value": 0.349,
+     "err_plus": 0.038,
+     "err_minus": 0.038,
+     "unit": "h",
+     "source": "ExoFOP (montalto)"
+    },
+    "depth": {
+     "value": 748.0,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "ppm",
+     "source": "ExoFOP (montalto)"
+    }
+   },
+   "listings": [
+    {
+     "name": "TIC 405253778.01",
+     "by": "ExoFOP (montalto)",
+     "source": "exofop",
+     "says": "PC",
+     "period": {
+      "value": 5.0163,
+      "err_plus": 0.00336,
+      "err_minus": 0.00336,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2458592.3516,
+      "err_plus": 0.0345,
+      "err_minus": 0.0345,
+      "unit": "BJD"
+     },
+     "duration": {
+      "value": 0.349,
+      "err_plus": 0.038,
+      "err_minus": 0.038,
+      "unit": "h"
+     },
+     "depth": {
+      "value": 748.0,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "ppm"
+     }
+    }
+   ]
+  }
+ ]
+}

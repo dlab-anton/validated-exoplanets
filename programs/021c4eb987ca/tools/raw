@@ -1,0 +1,3 @@
+#!/bin/bash
+# Takes the raw files of a finished star out, and brings the very same ones back.
+exec python3 -IBS "$(dirname -- "$(realpath -- "$0")")/../src/astronomy/raw.py" "$@"

@@ -1,0 +1,349 @@
+{
+ "what_this_is": "What was tested on cases whose truth was known to nobody at the time of the answer, or that the program had never seen. volume.py prints these numbers and no others. A result that is not in says so.",
+ "period": {
+  "name": "exam 2",
+  "light": "the two-minute light of TESS",
+  "stars": 1478,
+  "asked": "one planet planted into the light of each star, drawn from the list of open candidates by a public random number that was fixed only after the programs were frozen",
+  "limit": "fewer than 1 in 100 released periods wrong",
+  "state": "passed",
+  "stars_released": 812,
+  "stars_wrong": 1,
+  "date": "28 December 2026",
+  "most_wrong": 0.0068,
+  "chance": 0.00263
+ },
+ "period_exam3": {
+  "name": "exam 3",
+  "state": "passed",
+  "date": "29 December 2026",
+  "limit": "fewer than 1 in 100 released periods wrong in each part, Holm step-down at 0.025 for C and 0.025 for C2 (0.05 combined across all six tests)",
+  "asked": "one planet planted into the real light files of each star before reading, drawn from the open candidate lists of the same light kind by a drand beacon round fixed after the freeze (round 35210212)",
+  "right_period_rule": "same as exam 2, plus a period counts as the star's own if it matches any clock B or A holds (>0.5) in untouched light (including A's second dips): over the light the two clocks part by at most max(h1, h2) and dips lie within half of it (PLAN_LIGHT.md:68, judge3.py:17-29)",
+  "programs": {
+   "dev_sha256": "360e4dba216a45b84ab70f0602d08a31b2f8c6d61ca2578489d25a94d8794540",
+   "A_sha256": "3326cbef565a6d8f7aaada9824db7255a591533c7e0d5c2f0d8ba45d50d3e8dd",
+   "B_sha256": "e7fb4d1fb10e8f9a18dda5539baf1516022c2aac71dc36c5305b0f168356691f",
+   "C_sums_sha256": "8d6f8d1617c5970bb12c63c6d2416b3a850756a808042ed6873b854878c65408",
+   "C2_sums_sha256": "c040c2afd7eb433322e72d846f319c9344c01cf69daff6392ed8228ba7b2a1ef"
+  },
+  "parts": {
+   "tess": {
+    "name": "exam 3 (TESS)",
+    "light": "mixed two-minute and full-image light of TESS, or full images only (TESS-SPOC and QLP)",
+    "stars": 2197,
+    "curves_in_exam": {
+     "SPOC 120": 1416,
+     "TESS-SPOC 200": 693,
+     "TESS-SPOC 600": 706,
+     "TESS-SPOC 1800": 786,
+     "QLP 200": 1408,
+     "QLP 600": 421,
+     "QLP 1800": 570
+    },
+    "signal_ranges": {
+     "planted_period_days": [0.275, 904.53],
+     "planted_source": "at_home/tess/truth.json",
+     "planted_stars": 2197,
+     "released_C_tested_count": 941,
+     "released_C_period_days": [0.486, 71.73],
+     "released_C_sigma": [7.93, 487.9],
+     "below_10_sigma_C": {"wrong": 0, "released": 98, "most_wrong_95": 0.0301},
+     "below_15_sigma_C": {"wrong": 0, "released": 341, "most_wrong_95": 0.0087},
+     "script": ".local/experiments/board/85_exam3_in_the_program/exam3_signal_ranges.py"
+    },
+    "C": {
+     "stars_released": 941,
+     "stars_wrong": 0,
+     "most_wrong": 0.0039,
+     "chance": 7.81e-05,
+     "mixed": {"stars_released": 671, "stars_wrong": 0, "most_wrong": 0.004},
+     "full_images": {"stars_released": 270, "stars_wrong": 0, "most_wrong": 0.011}
+    },
+    "C2": {
+     "stars_released": 981,
+     "stars_wrong": 0,
+     "most_wrong": 0.0038,
+     "chance": 5.23e-05,
+     "mixed": {"stars_released": 704, "stars_wrong": 0, "most_wrong": 0.004},
+     "full_images": {"stars_released": 277, "stars_wrong": 0, "most_wrong": 0.011}
+    },
+    "calibration_1_to_50": {
+     "C": {"periods": 168, "stated_wrong": 22.6, "actual_wrong": 33, "p_ge": 0.013, "direction": "understated"},
+     "C2": {"periods": 112, "stated_wrong": 10.3, "actual_wrong": 16, "p_ge": 0.035, "direction": "understated"}
+    }
+   },
+   "k2": {
+    "name": "exam 3 (K2)",
+    "light": "K2 long cadence (EVEREST with K2SFF beside it)",
+    "stars": 2788,
+    "curves_in_exam": {
+     "EVEREST 1765": 2787,
+     "K2SFF 1765": 4
+    },
+    "signal_ranges": {
+     "planted_period_days": "not given",
+     "planted_source": "not given (main K2 truth.json not on local disk)",
+     "released_C_tested_count": 1693,
+     "released_C_period_days": [0.5303, 44.39],
+     "released_C_sigma": [7.1, 1260.6],
+     "below_10_sigma_C": {"wrong": 1, "released": 148, "most_wrong_95": 0.0317},
+     "below_15_sigma_C": {"wrong": 1, "released": 552, "most_wrong_95": 0.0086},
+     "script": ".local/experiments/board/85_exam3_in_the_program/exam3_signal_ranges.py"
+    },
+    "C": {
+     "stars_released": 1693,
+     "stars_wrong": 1,
+     "most_wrong": 0.0033,
+     "chance": 7.38e-07
+    },
+    "C2": {
+     "stars_released": 1759,
+     "stars_wrong": 5,
+     "most_wrong": 0.0066,
+     "chance": 0.000418
+    },
+    "calibration_1_to_50": {
+     "C": {"periods": 248, "stated_wrong": 31.7, "actual_wrong": 73, "p_ge": 1.4e-13, "direction": "understated"},
+     "C2": {"periods": 158, "stated_wrong": 20.4, "actual_wrong": 45, "p_ge": 1.9e-09, "direction": "understated"}
+    }
+   },
+   "kepler": {
+    "name": "exam 3 (Kepler)",
+    "light": "Kepler long cadence (30 minutes)",
+    "stars": 2600,
+    "curves_in_exam": {
+     "Kepler 1765": 2580,
+     "Kepler 1766": 2512
+    },
+    "signal_ranges": {
+     "planted_period_days": [0.3067, 2190.7],
+     "planted_source": "at_home/kepler/truth.json",
+     "planted_stars": 2600,
+     "released_C_tested_count": 1343,
+     "released_C_period_days": [0.5657, 631.57],
+     "released_C_sigma": [7.69, 566.7],
+     "below_10_sigma_C": {"wrong": 1, "released": 276, "most_wrong_95": 0.0171},
+     "below_15_sigma_C": {"wrong": 1, "released": 845, "most_wrong_95": 0.0056},
+     "script": ".local/experiments/board/85_exam3_in_the_program/exam3_signal_ranges.py"
+    },
+    "C": {
+     "stars_released": 1343,
+     "stars_wrong": 2,
+     "most_wrong": 0.0054,
+     "chance": 0.000146
+    },
+    "C2": {
+     "stars_released": 1379,
+     "stars_wrong": 1,
+     "most_wrong": 0.004,
+     "chance": 1.43e-05
+    },
+    "calibration_1_to_50": {
+     "C": {"periods": 233, "stated_wrong": 33.0, "actual_wrong": 27, "p_le": 0.15, "direction": "slightly overstated"},
+     "C2": {"periods": 188, "stated_wrong": 14.3, "actual_wrong": 15, "p_ge": 0.47, "direction": "fits closely"}
+    }
+   }
+  },
+  "weakness": "Stated chances of error between 1 and 50 per cent (which are held back and not released) do not fit well: they understate the true error rate on TESS (33 wrong vs 22.6 stated for C, p=0.013; 16 vs 10.3 for C2, p=0.035) and strongly on K2 (73 wrong vs 31.7 stated for C, p=1.4e-13; 45 vs 20.4 for C2, p=1.9e-9), while on Kepler they slightly overstate for C (27 vs 33.0, p=0.15) and fit closely for C2 (15 vs 14.3, p=0.47). Below 1 per cent, every part stayed well below 1 per cent.",
+  "not_covered": [
+   "giants (TIC lumclass GIANT for TESS; log g <= 3.5 for K2 and Kepler)",
+   "stars without log g, or without TESS mag (TESS) or without both Kp and Gaia G (K2/Kepler)",
+   "stars fainter, larger, or with lower log g than each part's star list",
+   "planets of 8 Earth radii and more",
+   "periods below 0.5 days",
+   "signals with 1 or 2 transits alone",
+   "any telescope, maker, or cadence not listed positively in covers.exams (including 20-second-only TESS, 59-second Kepler/K2, raw K2, K2SC, TASOC)",
+   "multi-telescope mixtures unless an examined kind alone settles the same period"
+  ]
+ },
+ "place": {
+  "date": "28 December 2026",
+  "planets": 120,
+  "planets_right": 107,
+  "planets_wrong": 0,
+  "false": 120,
+  "false_right": 108,
+  "false_wrong": 0,
+  "note": "this is after a numerical fault was mended; before that, one planet was called wrong"
+ },
+ "odds": {
+  "date": "28 December 2026",
+  "false": 63,
+  "false_pass": 4,
+  "planets": 41,
+  "planets_pass": 36
+ },
+ "covers": {
+  "what_this_is": "Positive table of what each passed exam covers: (telescope, maker, cadence_s) taken from the exam's own files, plus star and planet edges. What is not in this table is not covered; there is no fallback. Both bulk.py and ready.py read this table through the single function bulk.exam_cover().",
+  "exams": [
+   {
+    "name": "exam 2",
+    "state": "passed",
+    "telescope": "TESS",
+    "curves": {
+     "SPOC": [120]
+    },
+    "light": [
+     "two-minute"
+    ],
+    "mag_band": "TESS",
+    "tess_mag_below": 12.78,
+    "mag_below": 12.78,
+    "star_radius_most": 4.65,
+    "logg_least": 3.05,
+    "giants": false,
+    "giants_by": "tic",
+    "planet_radius_below": 8.0,
+    "stars": 1478,
+    "stars_released": 812,
+    "stars_wrong": 1,
+    "most_wrong": 0.0068,
+    "chance": 0.00263,
+    "date": "28 December 2026"
+   },
+   {
+    "name": "exam 3 (TESS)",
+    "state": "passed",
+    "telescope": "TESS",
+    "curves": {
+     "SPOC": [120],
+     "TESS-SPOC": [200, 600, 1800],
+     "QLP": [200, 600, 1800]
+    },
+    "require_any_maker": [
+     "TESS-SPOC",
+     "QLP"
+    ],
+    "light": [
+     "mixed",
+     "full images"
+    ],
+    "mag_band": "TESS",
+    "tess_mag_below": 13.5,
+    "mag_below": 13.5,
+    "star_radius_most": 4.97,
+    "logg_least": 3.2,
+    "giants": false,
+    "giants_by": "tic",
+    "planet_radius_below": 8.0,
+    "stars": 2197,
+    "stars_released": 941,
+    "stars_wrong": 0,
+    "most_wrong": 0.0039,
+    "chance": 7.81e-05,
+    "c2": {
+     "stars_released": 981,
+     "stars_wrong": 0,
+     "most_wrong": 0.0038,
+     "chance": 5.23e-05
+    },
+    "mixed_split": {
+     "mixed": {"stars_released": 671, "stars_wrong": 0},
+     "full_images": {"stars_released": 270, "stars_wrong": 0}
+    },
+    "calibration_1_to_50": {
+     "C": {"periods": 168, "stated_wrong": 22.6, "actual_wrong": 33, "p_ge": 0.013, "direction": "understated"},
+     "C2": {"periods": 112, "stated_wrong": 10.3, "actual_wrong": 16, "p_ge": 0.035, "direction": "understated"}
+    },
+    "date": "29 December 2026"
+   },
+   {
+    "name": "exam 3 (K2)",
+    "state": "passed",
+    "telescope": "K2",
+    "curves": {
+     "EVEREST": [1765, 1766],
+     "K2SFF": [1765, 1766]
+    },
+    "light": [
+     "K2"
+    ],
+    "mag_band": "Kp",
+    "mag_below": 19.15,
+    "star_radius_most": 7.25,
+    "logg_least": 3.51,
+    "giants": false,
+    "giants_by": "logg",
+    "planet_radius_below": 8.0,
+    "stars": 2788,
+    "stars_released": 1693,
+    "stars_wrong": 1,
+    "most_wrong": 0.0033,
+    "chance": 7.38e-07,
+    "c2": {
+     "stars_released": 1759,
+     "stars_wrong": 5,
+     "most_wrong": 0.0066,
+     "chance": 0.000418
+    },
+    "calibration_1_to_50": {
+     "C": {"periods": 248, "stated_wrong": 31.7, "actual_wrong": 73, "p_ge": 1.4e-13, "direction": "understated"},
+     "C2": {"periods": 158, "stated_wrong": 20.4, "actual_wrong": 45, "p_ge": 1.9e-09, "direction": "understated"}
+    },
+    "date": "29 December 2026"
+   },
+   {
+    "name": "exam 3 (Kepler)",
+    "state": "passed",
+    "telescope": "Kepler",
+    "curves": {
+     "Kepler": [1765, 1766]
+    },
+    "light": [
+     "Kepler"
+    ],
+    "mag_band": "Kp",
+    "mag_below": 17.48,
+    "star_radius_most": 4.38,
+    "logg_least": 3.54,
+    "giants": false,
+    "giants_by": "logg",
+    "planet_radius_below": 8.0,
+    "stars": 2600,
+    "stars_released": 1343,
+    "stars_wrong": 2,
+    "most_wrong": 0.0054,
+    "chance": 0.000146,
+    "c2": {
+     "stars_released": 1379,
+     "stars_wrong": 1,
+     "most_wrong": 0.004,
+     "chance": 1.43e-05
+    },
+    "calibration_1_to_50": {
+     "C": {"periods": 233, "stated_wrong": 33.0, "actual_wrong": 27, "p_le": 0.15, "direction": "slightly overstated"},
+     "C2": {"periods": 188, "stated_wrong": 14.3, "actual_wrong": 15, "p_ge": 0.47, "direction": "fits closely"}
+    },
+    "date": "29 December 2026"
+   },
+   {
+    "name": "exam 4 (TESS giants)",
+    "state": "not passed",
+    "plan": "PLAN_EXAM4_v2.md, 30 December 2026. Both 4A (false positives) and 4B (planted periods) must pass.",
+    "telescope": "TESS",
+    "curves": {
+     "SPOC": [120],
+     "TESS-SPOC": [200, 600, 1800],
+     "QLP": [200, 600, 1800]
+    },
+    "light": ["two-minute", "mixed", "full images"],
+    "mag_band": "TESS",
+    "tess_mag_below": 13.5,
+    "mag_below": 13.5,
+    "star_radius_most": 4.97,
+    "logg_least": 3.2,
+    "giants": false,
+    "giants_by": "logg",
+    "planet_radius_least": 8.0,
+    "planet_radius_below": 25.0,
+    "period_least": 0.5,
+    "date": null,
+    "stars": null,
+    "stars_released": null,
+    "stars_wrong": null,
+    "most_wrong": null
+   }
+  ]
+ }
+}

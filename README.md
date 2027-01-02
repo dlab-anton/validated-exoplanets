@@ -1,79 +1,79 @@
 # Statistically validated exoplanets from the public light of TESS, Kepler and K2
 
-Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 847 statistically validated planets around 758 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
+Public light curves from the Transiting Exoplanet Survey Satellite (TESS), Kepler, and K2 show repeating dips that can come from planets or from eclipsing stars. This catalogue lists 870 statistically validated planets around 779 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
 
 ![Catalogue overview: all validated planets](overview.svg)
-
-For scale: on 1 January 2027, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 847 planets here are not among them; their number equals 13.1 % of that total.
 
 ## At a glance
 
 | Item | Value |
 |---|---|
-| Validated planets | 847 around 758 stars |
+| Validated planets | 870 around 779 stars |
 | Periods | 0.53032 to 355.85498 days |
-| Radii | 0.70 to 7.57 Earth radii |
+| Radii | 0.70 to 14.22 Earth radii |
 | Interactive table | [planets.html](planets.html) (searchable by planet and star name) |
 | Machine table | `planets.csv` |
 
-## Batch 15 (10 lowest false-positive probability)
+## Batch 16 (10 lowest false-positive probability)
 
 | Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
 |---|---|---|---|---|---|
-| [KOI-4773.01](stars/KOI-4773_TIC-272717129/README.md) | TIC 272717129 | 8.84937 | 1.35 | 0.07 % | validated |
-| [KOI-4520.01](stars/KOI-4520_TIC-271544848/README.md) | TIC 271544848 | 9.33352 | 1.65 | 0.086 % | validated |
-| [EPIC 206217293.91](stars/EPIC-206217293_TIC-250976310/README.md) | TIC 250976310 | 9.89101 | 2.33 | 0.1003 % | validated |
-| [KOI-4773.02](stars/KOI-4773_TIC-272717129/README.md) | TIC 272717129 | 11.14371 | 1.39 | 0.11 % | validated |
-| [TIC 38739952.91](stars/TIC-38739952/README.md) | TIC 38739952 | 12.88962 | 2.31 | 0.35 % | validated |
-| [TOI-215.01](stars/TOI-215_TIC-231912935/README.md) | TIC 231912935 | 26.28519 | 3.16 | 0.37 % | validated |
-| [TOI-5990.01](stars/TOI-5990_TIC-29385858/README.md) | TIC 29385858 | 38.94489 | 2.35 | 0.4 % | validated |
-| [EPIC 212393193.01](stars/EPIC-212393193_TIC-189677517/README.md) | TIC 189677517 | 14.45512 | 2.95 | 0.55 % | validated |
-| [TOI-5187.91](stars/TOI-5187_TIC-441590110/README.md) | TIC 441590110 | 6.46250 | 4.15 | 0.59 % | validated |
-| [TOI-7253.01](stars/TOI-7253_TIC-383358873/README.md) | TIC 383358873 | 5.42410 | 5.12 | 0.62 % | validated |
+| [TOI-6120.01](stars/TOI-6120_TIC-435851868/README.md) | TIC 435851868 | 2.13504 | 11.27 | 0.00042 % | validated |
+| [TOI-3214.01](stars/TOI-3214_TIC-312508092/README.md) | TIC 312508092 | 5.77603 | 13.75 | 0.0024 % | validated |
+| [TIC 405253778.01](stars/TIC-405253778/README.md) | TIC 405253778 | 5.01199 | 11.73 | 0.004 % | validated |
+| [TOI-3939.01](stars/TOI-3939_TIC-366115856/README.md) | TIC 366115856 | 2.34665 | 10.96 | 0.022 % | validated |
+| [TOI-6197.01](stars/TOI-6197_TIC-196261799/README.md) | TIC 196261799 | 3.72950 | 11.89 | 0.12 % | validated |
+| [TIC 408855775.01](stars/TIC-408855775/README.md) | TIC 408855775 | 1.58987 | 4.46 | 0.17 % | validated |
+| [TOI-6372.01](stars/TOI-6372_TIC-115899725/README.md) | TIC 115899725 | 6.55871 | 2.70 | 0.18 % | validated |
+| [TIC 35228717.01](stars/TIC-35228717/README.md) | TIC 35228717 | 11.67590 | 2.55 | 0.22 % | validated |
+| [TIC 97797589.91](stars/TIC-97797589/README.md) | TIC 97797589 | 14.84129 | 2.77 | 0.25 % | validated |
+| [TIC 346744851.91](stars/TIC-346744851/README.md) | TIC 346744851 | 23.23248 | 2.99 | 0.3 % | validated |
 
-<details><summary>All 32 planets in Batch 15 (all planet and star names)</summary>
+<details><summary>All 23 planets in Batch 16 (all planet and star names)</summary>
 
 | Planet | Also | Period (days) | Earth radii | Chance of another cause | Status |
 |---|---|---|---|---|---|
-| [EPIC 206217293.91](stars/EPIC-206217293_TIC-250976310/README.md) | TIC 250976310 | 9.89101 | 2.33 | 0.1003 % | validated |
-| [EPIC 211797214.92](stars/EPIC-211797214_TIC-330687351/README.md) | TIC 330687351 | 15.56478 | 2.17 | 1.2 % | validated |
-| [EPIC 212393193.01](stars/EPIC-212393193_TIC-189677517/README.md) | TIC 189677517 | 14.45512 | 2.95 | 0.55 % | validated |
-| [EPIC 220651921.91](stars/EPIC-220651921_TIC-266013123/README.md) | TIC 266013123 | 7.02694 | 2.07 | 1.1 % | validated |
-| [EPIC 220651921.93](stars/EPIC-220651921_TIC-266013123/README.md) | TIC 266013123 | 15.89064 | 1.90 | 1.1 % | validated |
-| [EPIC 246331347.01](stars/EPIC-246331347_TIC-38333081/README.md) | TIC 38333081 | 1.08230 | 1.97 | 1.2 % | validated |
-| [KOI-4037.01](stars/KOI-4037_TIC-185058067/README.md) | TIC 185058067 | 215.95550 | 2.61 | 0.76 % | validated |
-| [KOI-4520.01](stars/KOI-4520_TIC-271544848/README.md) | TIC 271544848 | 9.33352 | 1.65 | 0.086 % | validated |
-| [KOI-4773.01](stars/KOI-4773_TIC-272717129/README.md) | TIC 272717129 | 8.84937 | 1.35 | 0.07 % | validated |
-| [KOI-4773.02](stars/KOI-4773_TIC-272717129/README.md) | TIC 272717129 | 11.14371 | 1.39 | 0.11 % | validated |
-| [KOI-5605.01](stars/KOI-5605_TIC-268610964/README.md) | TIC 268610964 | 9.01165 | 2.63 | 1 % | validated |
-| [TIC 142738417.91](stars/TIC-142738417/README.md) | TIC 142738417 | 11.51632 | 2.43 | 1.2 % | validated |
-| [TIC 156923693.91](stars/TIC-156923693/README.md) | TIC 156923693 | 13.48250 | 2.49 | 0.78 % | validated |
-| [TIC 17569149.91](stars/TIC-17569149/README.md) | TIC 17569149 | 6.54946 | 2.39 | 1 % | validated |
-| [TIC 233409999.91](stars/TIC-233409999/README.md) | TIC 233409999 | 9.57884 | 2.37 | 1 % | validated |
-| [TIC 235986481.91](stars/TIC-235986481/README.md) | TIC 235986481 | 6.32717 | 2.92 | 1.3 % | validated |
-| [TIC 321011164.91](stars/TIC-321011164/README.md) | TIC 321011164 | 22.57841 | 3.67 | 1.3 % | validated |
-| [TIC 329172636.91](stars/TIC-329172636/README.md) | TIC 329172636 | 11.76582 | 2.01 | 1 % | validated |
-| [TIC 350433689.91](stars/TIC-350433689/README.md) | TIC 350433689 | 26.49775 | 3.07 | 1 % | validated |
-| [TIC 382032234.91](stars/TIC-382032234/README.md) | TIC 382032234 | 5.43186 | 2.39 | 0.9 % | validated |
-| [TIC 382040288.91](stars/TIC-382040288/README.md) | TIC 382040288 | 11.34174 | 2.31 | 1.1 % | validated |
-| [TIC 38739952.91](stars/TIC-38739952/README.md) | TIC 38739952 | 12.88962 | 2.31 | 0.35 % | validated |
-| [TIC 456443762.91](stars/TIC-456443762/README.md) | TIC 456443762 | 14.58614 | 6.86 | 1.2 % | validated |
-| [TIC 47480947.91](stars/TIC-47480947/README.md) | TIC 47480947 | 11.12303 | 3.06 | 1.4 % | validated |
-| [TIC 86894087.91](stars/TIC-86894087/README.md) | TIC 86894087 | 4.98196 | 2.04 | 1.3 % | validated |
-| [TOI-215.01](stars/TOI-215_TIC-231912935/README.md) | TIC 231912935 | 26.28519 | 3.16 | 0.37 % | validated |
-| [TOI-2160.01](stars/TOI-2160_TIC-284477310/README.md) | TIC 284477310 | 2.23905 | 2.95 | 0.79 % | validated |
-| [TOI-2264.01](stars/TOI-2264_TIC-235943205/README.md) | TIC 235943205 | 121.33455 | 4.59 | 0.92 % | validated |
-| [TOI-5187.91](stars/TOI-5187_TIC-441590110/README.md) | TIC 441590110 | 6.46250 | 4.15 | 0.59 % | validated |
-| [TOI-5990.01](stars/TOI-5990_TIC-29385858/README.md) | TIC 29385858 | 38.94489 | 2.35 | 0.4 % | validated |
-| [TOI-6819.01](stars/TOI-6819_TIC-327917279/README.md) | TIC 327917279 | 8.54684 | 6.55 | 1.4 % | validated |
-| [TOI-7253.01](stars/TOI-7253_TIC-383358873/README.md) | TIC 383358873 | 5.42410 | 5.12 | 0.62 % | validated |
+| [EPIC 212717592.92](stars/EPIC-212717592_TIC-772944/README.md) | TIC 772944 | 21.12382 | 2.09 | 1.2 % | validated |
+| [EPIC 246313886.01](stars/EPIC-246313886_TIC-313885044/README.md) | TIC 313885044 | 1.82850 | 1.06 | 1 % | validated |
+| [EPIC 249361250.91](stars/EPIC-249361250_TIC-371223580/README.md) | TIC 371223580 | 12.27601 | 1.87 | 0.92 % | validated |
+| [EPIC 249361250.92](stars/EPIC-249361250_TIC-371223580/README.md) | TIC 371223580 | 17.86742 | 1.90 | 0.87 % | validated |
+| [KOI-7849.01](stars/KOI-7849_TIC-268604182/README.md) | TIC 268604182 | 5.02626 | 1.48 | 1.4 % | validated |
+| [TIC 153209241.01](stars/TIC-153209241/README.md) | TIC 153209241 | 7.66876 | 2.45 | 0.38 % | validated |
+| [TIC 224299081.02](stars/TIC-224299081/README.md) | TIC 224299081 | 21.05885 | 4.56 | 1.4 % | validated |
+| [TIC 224299081.91](stars/TIC-224299081/README.md) | TIC 224299081 | 5.22086 | 2.30 | 0.48 % | validated |
+| [TIC 302515524.91](stars/TIC-302515524/README.md) | TIC 302515524 | 10.48855 | 2.62 | 0.31 % | validated |
+| [TIC 32396415.91](stars/TIC-32396415/README.md) | TIC 32396415 | 1.60924 | 1.46 | 1.3 % | validated |
+| [TIC 346744851.91](stars/TIC-346744851/README.md) | TIC 346744851 | 23.23248 | 2.99 | 0.3 % | validated |
+| [TIC 35228717.01](stars/TIC-35228717/README.md) | TIC 35228717 | 11.67590 | 2.55 | 0.22 % | validated |
+| [TIC 405253778.01](stars/TIC-405253778/README.md) | TIC 405253778 | 5.01199 | 11.73 | 0.004 % | validated |
+| [TIC 408855775.01](stars/TIC-408855775/README.md) | TIC 408855775 | 1.58987 | 4.46 | 0.17 % | validated |
+| [TIC 97797589.91](stars/TIC-97797589/README.md) | TIC 97797589 | 14.84129 | 2.77 | 0.25 % | validated |
+| [TOI-2450.01](stars/TOI-2450_TIC-408114363/README.md) | TIC 408114363 | 17.88524 | 6.90 | 0.37 % | validated |
+| [TOI-3214.01](stars/TOI-3214_TIC-312508092/README.md) | TIC 312508092 | 5.77603 | 13.75 | 0.0024 % | validated |
+| [TOI-3939.01](stars/TOI-3939_TIC-366115856/README.md) | TIC 366115856 | 2.34665 | 10.96 | 0.022 % | validated |
+| [TOI-6120.01](stars/TOI-6120_TIC-435851868/README.md) | TIC 435851868 | 2.13504 | 11.27 | 0.00042 % | validated |
+| [TOI-6154.01](stars/TOI-6154_TIC-301986302/README.md) | TIC 301986302 | 2.30193 | 11.24 | 0.72 % | validated |
+| [TOI-6197.01](stars/TOI-6197_TIC-196261799/README.md) | TIC 196261799 | 3.72950 | 11.89 | 0.12 % | validated |
+| [TOI-6306.01](stars/TOI-6306_TIC-445370101/README.md) | TIC 445370101 | 3.66222 | 14.22 | 0.43 % | validated |
+| [TOI-6372.01](stars/TOI-6372_TIC-115899725/README.md) | TIC 115899725 | 6.55871 | 2.70 | 0.18 % | validated |
 
 </details>
+
+| Gaia mass limits |
+|---|
+| TIC 405253778.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 13.76 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 5.39e-11. |
+| TOI-3214.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 20.14 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 4.89e-08. |
+| TOI-3939.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 29.09 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 1.2e-05. |
+| TOI-6120.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 16.68 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 5.2e-13. |
+| TOI-6154.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 29.11 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 0.0005. |
+| TOI-6197.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 26.63 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 8.74e-06. |
+| TOI-6306.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 28.24 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 0.000141. |
 
 ## All batches
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
+| [batch-016](batches/batch-016/README.md) | 2027-01-02 | 23 | not yet |
 | [batch-015](batches/batch-015/README.md) | 2027-01-01 | 32 | [10.5281/zenodo.25872728](https://doi.org/10.5281/zenodo.25872728) |
 | [batch-014](batches/batch-014/README.md) | 2027-01-01 | 47 | [10.5281/zenodo.25868905](https://doi.org/10.5281/zenodo.25868905) |
 | [batch-013](batches/batch-013/README.md) | 2026-12-31 | 25 | [10.5281/zenodo.25844260](https://doi.org/10.5281/zenodo.25844260) |
@@ -111,7 +111,7 @@ Planets whose validation I withdrew stay listed and say WITHDRAWN in their first
 
 Each star has a folder under `stars/` with a short summary (`README.md`), a transit plot, and the full rules table (`RULES.md`).
 
-Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 200 of the 847 planets pass both limits. Another 60 pass once pixel images exclude neighbouring stars. The other 587 also need Gaia's limits on unseen companions. 140 of these 847 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
+Validations use public light curves, pixel images, and TRICERATOPS (a statistical validation program) with Gaia limits. Each star's page shows how individual checks affect the odds. With public TRICERATOPS alone, 207 of the 870 planets pass both limits. Another 62 pass once pixel images exclude neighbouring stars. The other 601 also need Gaia's limits on unseen companions. 148 of these 870 planets pass below 1.5 percent only through an unpublished step that checks Gaia epoch positions for orbits of unseen companions.
 I used no observer uploads from the Exoplanet Follow-up Observing Program (ExoFOP). Signals still under review are omitted, and omission does not mean a signal is false.
 For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lists all planets, and `stars/STAR/STAR.json` holds each star's full record.
 
@@ -142,4 +142,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 15.0.0, updated 2027-01-02: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 16.0.0, updated 2027-01-02: froze batch-016 (23 validated). Earlier versions remain in [log.jsonl](log.jsonl).

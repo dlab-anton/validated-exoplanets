@@ -1,0 +1,12 @@
+#!/bin/bash
+# One command for all tools: autolab pipe TOI-1694 stars/toi1694. Without a word it says what there is
+here="$(dirname -- "$(realpath -- "$0")")"
+main="setup pipe todo ask search pick many ready findings zenodo again twice afar basis"
+if [ $# -eq 0 ] || [ "$1" = "-h" ] || [ "$1" = "--help" ]; then
+  echo "autolab TOOL ... · each tool explains itself with -h"
+  for t in $main; do [ -f "$here/tools/$t" ] && printf '  %-9s %s\n' "$t" "$(sed -n '2s/^# *//p' "$here/tools/$t")"; done
+  echo "the steps of pipe, one by one: fetch prior star measure followup fpp verdict words short"
+  exit 0
+fi
+[ -f "$here/tools/$1" ] || { echo "HOLD there is no tool $1. autolab lists them" >&2; exit 2; }
+exec "$here/tools/$1" "${@:2}"

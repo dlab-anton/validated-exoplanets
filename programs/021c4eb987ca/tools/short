@@ -1,0 +1,3 @@
+#!/bin/bash
+# One record, and everything that people read is drawn from it: a short paper, the page on GitHub, a post
+exec python3 -IBS "$(dirname -- "$(realpath -- "$0")")/../src/astronomy/short.py" "$@"

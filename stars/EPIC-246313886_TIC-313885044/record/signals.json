@@ -1,0 +1,364 @@
+{
+ "what_this_is": "Each signal of the star that somebody lists. The values are those of the first list that has them.",
+ "parts": {
+  "exofop": {
+   "state": "OK",
+   "at": "2026-12-31T07:29:42Z",
+   "seconds": 4.2,
+   "holds": [
+    "exofop"
+   ]
+  },
+  "archive": {
+   "state": "OK",
+   "at": "2026-12-31T07:29:44Z",
+   "seconds": 5.6,
+   "holds": [
+    "archive"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "exofop",
+   "what": "page of ExoFOP",
+   "state": "OK",
+   "why": "0 TOIs, 0 CTOIs, 1 sets of values of a planet, 3 of the star, 0 files"
+  },
+  {
+   "part": "archive",
+   "what": "tables of the NASA Exoplanet Archive",
+   "state": "OK",
+   "why": "toi: 0, ps: 0, k2pandc: 1"
+  },
+  {
+   "part": "signals",
+   "what": "signal 01, EPIC 246313886.01",
+   "state": "NOT DONE",
+   "why": "no list gives its duration"
+  }
+ ],
+ "signals": [
+  {
+   "number": "01",
+   "name": "EPIC 246313886.01",
+   "names": [
+    "EPIC 246313886.01"
+   ],
+   "period": 1.827,
+   "epoch": 2457739.474,
+   "duration_hours": 1.6,
+   "depth_ppm": 350.0,
+   "values": {
+    "period": {
+     "value": 1.827,
+     "err_plus": 0.002,
+     "err_minus": 0.002,
+     "unit": "d",
+     "source": "NASA Exoplanet Archive, k2pandc: Castro Gonz&aacute;lez et al. 2020"
+    },
+    "epoch": {
+     "value": 2457739.474,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "BJD",
+     "source": "NASA Exoplanet Archive, k2pandc: Castro Gonz&aacute;lez et al. 2020"
+    },
+    "depth": {
+     "value": 350.0,
+     "err_plus": 20.0,
+     "err_minus": 20.0,
+     "unit": "ppm",
+     "source": "NASA Exoplanet Archive, k2pandc: Castro Gonz&aacute;lez et al. 2020"
+    }
+   },
+   "listings": [
+    {
+     "name": "EPIC 246313886.01",
+     "by": "NASA Exoplanet Archive, k2pandc: Castro Gonz&aacute;lez et al. 2020",
+     "source": "k2pandc",
+     "says": "CANDIDATE",
+     "period": {
+      "value": 1.827,
+      "err_plus": 0.002,
+      "err_minus": 0.002,
+      "unit": "d"
+     },
+     "epoch": {
+      "value": 2457739.474,
+      "err_plus": null,
+      "err_minus": null,
+      "unit": "BJD"
+     },
+     "depth": {
+      "value": 350.0,
+      "err_plus": 20.0,
+      "err_minus": 20.0,
+      "unit": "ppm"
+     }
+    },
+    {
+     "name": "EPIC 246313886.01",
+     "by": "ExoFOP (Castro)",
+     "source": "exofop",
+     "period": {
+      "value": 1.827,
+      "err_plus": 0.002,
+      "err_minus": 0.002,
+      "unit": "d"
+     }
+    }
+   ],
+   "from_the_light": {
+    "what": [
+     "duration_hours"
+    ],
+    "by": "tools/explain, told nothing"
+   }
+  },
+  {
+   "number": "91",
+   "name": "EPIC 246313886.91",
+   "names": [
+    "EPIC 246313886.91"
+   ],
+   "period": 3.7069079455977585,
+   "epoch": 2457740.835717928,
+   "duration_hours": 1.0,
+   "depth_ppm": 849.0,
+   "length_from": "the search",
+   "listed_by": "this project",
+   "found_by": "tools/explain, told nothing"
+  }
+ ],
+ "archive": {
+  "listings": [
+   {
+    "name": "EPIC 246313886.01",
+    "by": "NASA Exoplanet Archive, k2pandc: Castro Gonz&aacute;lez et al. 2020",
+    "source": "k2pandc",
+    "says": "CANDIDATE",
+    "period": {
+     "value": 1.827,
+     "err_plus": 0.002,
+     "err_minus": 0.002,
+     "unit": "d"
+    },
+    "epoch": {
+     "value": 2457739.474,
+     "err_plus": null,
+     "err_minus": null,
+     "unit": "BJD"
+    },
+    "duration": null,
+    "depth": {
+     "value": 350.0,
+     "err_plus": 20.0,
+     "err_minus": 20.0,
+     "unit": "ppm"
+    },
+    "first": 2,
+    "also": []
+   }
+  ],
+  "rows": {
+   "toi": [],
+   "ps": [],
+   "k2pandc": [
+    {
+     "pl_name": "EPIC 246313886.01",
+     "epic_hostname": "EPIC 246313886",
+     "epic_candname": "EPIC 246313886.01",
+     "hostname": "EPIC 246313886",
+     "tic_id": "TIC 313885044",
+     "gaia_dr2_id": "Gaia DR2 2640380112138907136",
+     "gaia_dr3_id": "Gaia DR3 2640380112138907136",
+     "gaia_dr4_id": "Gaia DR4 2640380112138907136",
+     "default_flag": "1",
+     "k2_campaigns": "12",
+     "k2_campaigns_num": "1",
+     "pl_refname": "<a refstr=CASTRO_GONZ_AACUTE_LEZ_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5416C/abstract target=ref>Castro Gonz&aacute;lez et al. 2020</a>",
+     "sy_refname": "<a refstr=STASSUN_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019AJ....158..138S/abstract target=ref>TICv8</a>",
+     "disposition": "CANDIDATE",
+     "disp_refname": "Castro Gonz&aacute;lez et al. 2020",
+     "disc_pubdate": "2020-12",
+     "disc_year": "2020",
+     "discoverymethod": "Transit",
+     "disc_locale": "Space",
+     "disc_facility": "K2",
+     "disc_instrument": "Kepler CCD Array",
+     "disc_telescope": "0.95 m Kepler Telescope",
+     "disc_refname": "<a refstr=CASTRO_GONZ_AACUTE_LEZ_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5416C/abstract target=ref>Castro Gonz&aacute;lez et al. 2020</a>",
+     "ra": "353.7831638",
+     "rastr": "23h35m07.96s",
+     "dec": "-2.7844255",
+     "decstr": "-02d47m03.93s",
+     "glon": "82.79830",
+     "glat": "-59.57258",
+     "elon": "353.18703",
+     "elat": "-0.08851",
+     "pl_orbper": "1.82700000000",
+     "pl_orbpererr1": "0.00200000000",
+     "pl_orbpererr2": "-0.00200000000",
+     "pl_orbperlim": "0",
+     "pl_orbperstr": "1.827&plusmn;0.002",
+     "pl_orbsmax": "0.0187000000",
+     "pl_orbsmaxerr1": "0.0038000000",
+     "pl_orbsmaxerr2": "-0.0043000000",
+     "pl_orbsmaxlim": "0",
+     "pl_orbsmaxstr": "<div><span class=supersubNumber\">0.0187</span><span class=\"superscript\">+0.0038</span><span class=\"subscript\">-0.0043</span></div>\"",
+     "pl_orbincl": "87.19000",
+     "pl_orbinclerr1": "2.07000",
+     "pl_orbinclerr2": "-3.88000",
+     "pl_orbincllim": "0",
+     "pl_orbinclstr": "<div><span class=supersubNumber\">87.19</span><span class=\"superscript\">+2.07</span><span class=\"subscript\">-3.88</span></div>\"",
+     "pl_eqt": "986.00",
+     "pl_eqterr1": "138.00",
+     "pl_eqterr2": "-88.00",
+     "pl_eqtlim": "0",
+     "pl_eqtstr": "<div><span class=supersubNumber\">986.0</span><span class=\"superscript\">+138.0</span><span class=\"subscript\">-88.0</span></div>\"",
+     "pl_trandep": "0.03500000",
+     "pl_trandeperr1": "0.00200000",
+     "pl_trandeperr2": "-0.00200000",
+     "pl_trandeplim": "0",
+     "pl_trandepstr": "0.035&plusmn;0.002",
+     "pl_tranmid": "2457739.47400000",
+     "pl_tranmidlim": "0",
+     "pl_tranmidstr": "2457739.474",
+     "sy_kmagstr": "11.427&plusmn;0.023",
+     "sy_w1mag": "11.3020000",
+     "sy_w1magerr1": "0.0230000",
+     "sy_w1magerr2": "-0.0230000",
+     "sy_w1magstr": "11.302&plusmn;0.023",
+     "sy_w2mag": "11.2570000",
+     "sy_w2magerr1": "0.0210000",
+     "sy_w2magerr2": "-0.0210000",
+     "sy_w2magstr": "11.257&plusmn;0.021",
+     "sy_w3mag": "11.5020000",
+     "sy_w3magerr1": "0.2030000",
+     "sy_w3magerr2": "-0.2030000",
+     "sy_w3magstr": "11.502&plusmn;0.203",
+     "sy_w4mag": "8.8180000",
+     "sy_w4magstr": "8.818",
+     "sy_gaiamag": "14.5153000",
+     "sy_gaiamagerr1": "0.0003730",
+     "sy_gaiamagerr2": "-0.0003730",
+     "sy_gaiamagstr": "14.515300&plusmn;0.000373",
+     "sy_tmag": "13.5130000",
+     "sy_tmagerr1": "0.0073891",
+     "sy_tmagerr2": "-0.0073891",
+     "sy_tmagstr": "13.5130000&plusmn;0.0073891",
+     "pl_controv_flag": "0",
+     "pl_tsystemref": "BJD",
+     "sy_kepmag": "14.481",
+     "sy_kepmagstr": "14.481",
+     "x": "0.99294550785746161",
+     "y": "-0.10816362825559032",
+     "z": "-0.04857826621313583",
+     "htm20": "-1025366701",
+     "pl_radj": "0.08832204",
+     "pl_radjerr1": "0.00981356",
+     "pl_radjerr2": "-0.00802928",
+     "pl_radjlim": "0",
+     "pl_radjstr": "<div><span class=supersubNumber\">0.0883</span><span class=\"superscript\">+0.0098</span><span class=\"subscript\">-0.0080</span></div>\"",
+     "pl_rade": "0.99000000",
+     "pl_radeerr1": "0.11000000",
+     "pl_radeerr2": "-0.09000000",
+     "pl_radelim": "0",
+     "pl_radestr": "<div><span class=supersubNumber\">0.990</span><span class=\"superscript\">+0.110</span><span class=\"subscript\">-0.090</span></div>\"",
+     "rowupdate": "2022-03-28",
+     "pl_pubdate": "2020-12",
+     "st_refname": "<a refstr=CASTRO_GONZ_AACUTE_LEZ_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5416C/abstract target=ref>Castro Gonz&aacute;lez et al. 2020</a>",
+     "releasedate": "2022-03-28",
+     "dkin_flag": "0",
+     "pl_imppar": "0.430000",
+     "pl_impparerr1": "0.320000",
+     "pl_impparerr2": "-0.310000",
+     "pl_impparlim": "0",
+     "pl_impparstr": "<div><span class=supersubNumber\">0.43</span><span class=\"superscript\">+0.32</span><span class=\"subscript\">-0.31</span></div>\"",
+     "st_teff": "3949.00",
+     "st_tefferr1": "54.00",
+     "st_tefferr2": "-54.00",
+     "st_tefflim": "0",
+     "st_teffstr": "3949&plusmn;54",
+     "st_logg": "4.753000",
+     "st_loggerr1": "0.012000",
+     "st_loggerr2": "-0.012000",
+     "st_logglim": "0",
+     "st_loggstr": "4.753&plusmn;0.012",
+     "st_mass": "0.523000",
+     "st_masserr1": "0.015000",
+     "st_masserr2": "-0.015000",
+     "st_masslim": "0",
+     "st_massstr": "0.523&plusmn;0.015",
+     "st_rad": "0.503000",
+     "st_raderr1": "0.005000",
+     "st_raderr2": "-0.005000",
+     "st_radlim": "0",
+     "st_radstr": "0.503&plusmn;0.005",
+     "ttv_flag": "0",
+     "ptv_flag": "0",
+     "tran_flag": "1",
+     "rv_flag": "0",
+     "ast_flag": "0",
+     "obm_flag": "0",
+     "micro_flag": "0",
+     "etv_flag": "0",
+     "ima_flag": "0",
+     "pul_flag": "0",
+     "soltype": "Published Candidate",
+     "sy_snum": "1",
+     "sy_pnum": "0",
+     "sy_mnum": "0",
+     "cb_flag": "0",
+     "st_nphot": "0",
+     "st_nrvc": "0",
+     "st_nspec": "0",
+     "pl_nespec": "0",
+     "pl_ntranspec": "0",
+     "pl_ndispec": "0",
+     "pl_nnotes": "0",
+     "sy_pm": "20.5782587",
+     "sy_pmerr1": "0.0517388",
+     "sy_pmerr2": "-0.0517388",
+     "sy_pmstr": "20.5782587&plusmn;0.0517388",
+     "sy_pmra": "16.2812000",
+     "sy_pmraerr1": "0.0561865",
+     "sy_pmraerr2": "-0.0561865",
+     "sy_pmrastr": "16.2812000&plusmn;0.0561865",
+     "sy_pmdec": "12.5852000",
+     "sy_pmdecerr1": "0.0432843",
+     "sy_pmdecerr2": "-0.0432843",
+     "sy_pmdecstr": "12.5852000&plusmn;0.0432843",
+     "sy_plx": "6.3913400",
+     "sy_plxerr1": "0.0387024",
+     "sy_plxerr2": "-0.0387024",
+     "sy_plxstr": "6.3913400&plusmn;0.0387024",
+     "sy_dist": "155.76400000",
+     "sy_disterr1": "0.94600000",
+     "sy_disterr2": "-0.94600000",
+     "sy_diststr": "155.764&plusmn;0.946",
+     "sy_bmag": "16.7890000",
+     "sy_bmagerr1": "0.1500000",
+     "sy_bmagerr2": "-0.1500000",
+     "sy_bmagstr": "16.789&plusmn;0.150",
+     "sy_vmag": "15.2520000",
+     "sy_vmagerr1": "0.0800000",
+     "sy_vmagerr2": "-0.0800000",
+     "sy_vmagstr": "15.252&plusmn;0.080",
+     "sy_jmag": "12.3120000",
+     "sy_jmagerr1": "0.0310000",
+     "sy_jmagerr2": "-0.0310000",
+     "sy_jmagstr": "12.312&plusmn;0.031",
+     "sy_hmag": "11.6250000",
+     "sy_hmagerr1": "0.0230000",
+     "sy_hmagerr2": "-0.0230000",
+     "sy_hmagstr": "11.625&plusmn;0.023",
+     "sy_kmag": "11.4270000",
+     "sy_kmagerr1": "0.0230000",
+     "sy_kmagerr2": "-0.0230000"
+    }
+   ]
+  }
+ }
+}

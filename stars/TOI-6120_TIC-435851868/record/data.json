@@ -1,0 +1,115 @@
+{
+ "what_this_is": "Light curves and pixel files of the star: where each came from, its size and checksum. The files are not copied to GitHub.",
+ "parts": {
+  "data": {
+   "state": "OK",
+   "at": "2026-12-29T09:00:05Z",
+   "seconds": 5.2,
+   "holds": [
+    "chosen_for",
+    "files",
+    "full_images",
+    "left_out",
+    "not_found"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "part": "data",
+   "what": "files",
+   "state": "OK",
+   "why": "1 of 1 files, 1 MB, each read from end to end"
+  },
+  {
+   "part": "data",
+   "what": "sectors of TESS",
+   "state": "NOT DONE",
+   "why": "2 sectors saw the star, and there is no light curve here for 83. QLP light curve: 56"
+  },
+  {
+   "part": "data",
+   "what": "light curves from the full images",
+   "state": "OK",
+   "why": "1 by QLP, for sectors of which the mission has none. 56: the light curves of the mission cover none of the transits of TOI-6120.01"
+  }
+ ],
+ "files": [
+  {
+   "name": "hlsp_qlp_tess_ffi_s0056-0000000435851868_tess_v01_llc.fits",
+   "mission": "TESS",
+   "maker": "QLP",
+   "no": 56,
+   "cadence_s": null,
+   "what": "light curve",
+   "uri": "mast:HLSP/qlp/s0056/0000/0004/3585/1868/hlsp_qlp_tess_ffi_s0056-0000000435851868_tess_v01_llc.fits",
+   "size": null,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0056/0000/0004/3585/1868/hlsp_qlp_tess_ffi_s0056-0000000435851868_tess_v01_llc.fits",
+   "at": "2026-12-29T09:00:04Z",
+   "status": 200,
+   "tries": 1,
+   "error": null,
+   "bytes": 717120,
+   "seconds": 0.9,
+   "sha256": "bda4246cfe9b0c411eb80802ced41235d6df6185cded3884e13adfb90f434ca9",
+   "parts": 2,
+   "rows": 11775
+  }
+ ],
+ "left_out": [],
+ "not_found": [
+  {
+   "mission": "TESS",
+   "no": 83,
+   "why": "no light curve at MAST"
+  }
+ ],
+ "full_images": [
+  {
+   "mission": "TESS",
+   "no": 56,
+   "maker": "QLP",
+   "from_to_bjd": [
+    2459825.258,
+    2459853.143
+   ],
+   "fetched": true,
+   "why": "the light curves of the mission cover none of the transits of TOI-6120.01"
+  }
+ ],
+ "chosen_for": [
+  {
+   "name": "TOI-6120.01",
+   "period": 2.1350899,
+   "period_err": 7.46e-05,
+   "epoch": 2459852.217468,
+   "epoch_err": 0.000535,
+   "hours": 1.997
+  }
+ ],
+ "requests": [
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "at": "2026-12-29T08:59:50Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 0.9,
+   "bytes": 2211,
+   "sha256": "237533fdc53003bd26ace23aeef57778c401d0eb1d3e4492580302e9f4a38d4a",
+   "together_with": 21,
+   "file": "answers/observations_d757991c"
+  },
+  {
+   "part": "data",
+   "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=343.88313&dec=22.56397",
+   "at": "2026-12-29T09:00:04Z",
+   "status": 200,
+   "tries": 1,
+   "seconds": 0.7,
+   "bytes": 155,
+   "sha256": "e2b32d7d3b21af9a874ab169adcff2a3f47125a520627ec1a83ca01597ea6eb6",
+   "file": "answers/sectors_cd2d18ed"
+  }
+ ]
+}
