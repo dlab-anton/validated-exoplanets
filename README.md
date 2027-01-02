@@ -61,7 +61,7 @@ For scale: on 2 January 2027, the [NASA Exoplanet Archive](https://exoplanetarch
 
 </details>
 
-Planets above 8 Earth radii also passed a mass test: Gaia DR4 velocities keep each of them below 30 Jupiter masses, the NASA Exoplanet Archive's limit for planets. Each planet's page gives its own limit.
+Planets above 8 Earth radii also passed a mass test: Gaia velocities keep each of them below 30 Jupiter masses, the NASA Exoplanet Archive's limit for planets. Each planet's page gives its own limit.
 
 ## All batches
 
