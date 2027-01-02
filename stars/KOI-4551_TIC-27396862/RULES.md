@@ -127,8 +127,8 @@ Fixed rules decide, and no AI model takes part. A test that was not done does no
 - [KOI-4551.91_folded-light.csv](KOI-4551.91_folded-light.csv), [KOI-4551.91_transits.csv](KOI-4551.91_transits.csv): folded light curve and individual transits
 - [KOI-4551_TIC-27396862_light-curve-files.csv](KOI-4551_TIC-27396862_light-curve-files.csv): public input files with address, size, and SHA-256
 - [record/](record/): measurements, trials, fit samples, and prior-work search
-- Program equations and published sources: [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json)
+- Program equations and published sources: [basis.json](../../programs/ce31ddf8fef5/src/astronomy/basis.json)
 
 Written in the format that Askully suggests (askully.org).
 
-Version 3, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.
+Version 4, updated 2027-01-02: corrected who first listed the signal. Earlier versions remain in the repository log.
