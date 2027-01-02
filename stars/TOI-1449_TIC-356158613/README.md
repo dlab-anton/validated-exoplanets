@@ -4,6 +4,8 @@
 
 > Updated on 2026-12-31: checked candidate listings, known planets and dip descriptions.
 
+> Updated on 2027-01-02: corrected who first listed the signal.
+
 TOI-1449 (KIC 4605317, TIC 356158613), 56 parsecs away, has 2 statistically validated planets, tested with public data from the Transiting Exoplanet Survey Satellite (TESS) and Gaia.
 
 | Planet | Period (days) | Radius (Earth radii) | Public FPP | Gaia-limits FPP | Full FPP | Status |
@@ -18,7 +20,7 @@ TOI-1449 (KIC 4605317, TIC 356158613), 56 parsecs away, has 2 statistically vali
 ## Who found it
 
 - In the lists I searched, TOI-1449.01 was first listed by TESS project on 2019-11-14.
-- TOI-1449.91 was not in any public candidate list I searched.
+- In the lists I searched, TOI-1449.91 was first listed by theosteige/astra-exoplanets on GitHub on 2026-12-13 (UTC); newly validated here.
 
 A search of 50 public lists and archives on 2026-12-28 found no earlier validation. I count separate searches within one archive here. Full results are in [record/prior.json](record/prior.json). SIMBAD, Semantic Scholar, ESO, SOPHIE, ELODIE and Gemini did not answer on 2026-12-28. AI readers also checked 17 earlier works for this signal, notably [zenodo:25446285](https://zenodo.org/records/25446286), [github:mariyaholic/ad_astra](https://github.com/mariyaholic/ad_astra/blob/f22b96861b596d63ea79453c6cdeea85bc05b2b2/reports/handback-cloud-e883ab42112673d8/REPORT.md), and found no prior validation.
 
@@ -48,15 +50,15 @@ A search of 50 public lists and archives on 2026-12-28 found no earlier validati
 
 Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/ee5be0c3caad/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [RULES.md](RULES.md) and [basis.json](../../programs/4a8a563e39dd/src/astronomy/basis.json).
 
 ## Check it
 
 - Full rules table, all measurements, and star details: [RULES.md](RULES.md) and [TOI-1449_TIC-356158613.json](TOI-1449_TIC-356158613.json).
 - Public light-curve file list: [TOI-1449_TIC-356158613_light-curve-files.csv](TOI-1449_TIC-356158613_light-curve-files.csv).
 - Folded light and transit tables: [TOI-1449.01_transit_folded_light.csv](TOI-1449.01_transit_folded_light.csv) (the numbers of the picture), [TOI-1449.01_folded-light.csv](TOI-1449.01_folded-light.csv), [TOI-1449.01_transits.csv](TOI-1449.01_transits.csv), [TOI-1449.91_transit_folded_light.csv](TOI-1449.91_transit_folded_light.csv) (the numbers of the picture), [TOI-1449.91_folded-light.csv](TOI-1449.91_folded-light.csv), [TOI-1449.91_transits.csv](TOI-1449.91_transits.csv).
-- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/ee5be0c3caad/src/astronomy/again.py) (`python3 ../../programs/ee5be0c3caad/src/astronomy/again.py .`).
-- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/ee5be0c3caad/src/astronomy/twice.py --odds .` (or [twice](../../programs/ee5be0c3caad/tools/twice)).
+- Recheck all values from local files (Python 3.12+ only): run [again.py](../../programs/4a8a563e39dd/src/astronomy/again.py) (`python3 ../../programs/4a8a563e39dd/src/astronomy/again.py .`).
+- Repeat the published false-positive probability and verdict from the package and public archives in one command: `python3 ../../programs/4a8a563e39dd/src/astronomy/twice.py --odds .` (or [twice](../../programs/4a8a563e39dd/tools/twice)).
 - Star identifiers: TOI-1449, KIC 4605317, TIC 356158613, Gaia DR3 and DR4 2074007615247380096, 2MASS J20024988+3940053.
 - Alternate spellings: TOI1449, KIC-4605317, KIC4605317, TIC-356158613, TIC356158613.
 
@@ -64,4 +66,4 @@ Author: Anton Wilhelm Doos. Licence: CC-BY-4.0 (results); MIT (programs in `../.
 
 Written in the format that Askully suggests (askully.org).
 
-Version 5, updated 2027-01-01: said that a first listing is the first in the lists I searched. Earlier versions remain in the repository log.
+Version 6, updated 2027-01-02: corrected who first listed the signal. Earlier versions remain in the repository log.

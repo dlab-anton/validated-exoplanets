@@ -1,0 +1,5569 @@
+{
+ "what_this_is": "The chance that signal 01 is no planet, by fpp.py with TRICERATOPS 1.1.0. No number was typed.",
+ "listed_companions": {
+  "input_sha256": "a669f68bc76ba97dd55c8dd351d9d152af5a4353acd93dbcb9779ae852cb70cd",
+  "components": [
+   {
+    "id": "397763982",
+    "catalogued": true,
+    "verified": true,
+    "gaia": "531047215524702208",
+    "published": [],
+    "stellar_ratios": [],
+    "radii_solar": [],
+    "photometry": [
+     {
+      "row": "25446210/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:2136",
+      "band": "T",
+      "dmag": 5.673
+     }
+    ],
+    "sep_arcsec": 19.6796,
+    "pa_deg": null,
+    "method": "T",
+    "contrasts": [
+     5.673
+    ],
+    "replace": false,
+    "rows": [
+     "25446210/toi_hybrid_v5_gaia_dr4_catalog_v4_mrt.csv:2136"
+    ],
+    "old_ratio": 0.00422058,
+    "cases": [
+     {
+      "dm": 5.673,
+      "ratio": 0.00418073,
+      "share": 0.00394525,
+      "stellar": [
+       1.03,
+       1.35981,
+       5764.0
+      ],
+      "required_depth": 1.27448,
+      "possible_host": false,
+      "earth_per_solar_radius": 113.488,
+      "radius_earth": 154.322
+     }
+    ],
+    "host_exclusion": "excluded in the original field (see neighbour check)",
+    "pixel_factor": null
+   }
+  ],
+  "missing": [],
+  "incomplete": 0,
+  "radius_factor": 1.0,
+  "radius_earth": 10.7096,
+  "original_radius_earth": 10.7096,
+  "draws": 1000000,
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120
+  ],
+  "outside_field": [],
+  "max_radius_earth": 10.7096,
+  "unknown_hosts": [],
+  "unverified": [],
+  "aperture_primary_share": 0.94364,
+  "mission_corrected": true
+ },
+ "at": "2027-01-01T15:46:38Z",
+ "version": "1.1.0",
+ "commit": "3645e4175b9a",
+ "light_sum": "fe7b992e6a4ffdc8",
+ "values": {
+  "planet_radius_diluted": {
+   "value": 10.7096,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "Earth radii",
+   "how": "Ciardi et al. 2015 eq. 5, Furlan et al. 2017 eqs. 5–7, primary host with aperture dilution",
+   "source": "companions.json"
+  },
+  "fpp": {
+   "value": 0.00273233,
+   "err_plus": 0.00119252,
+   "err_minus": 0.00107935,
+   "unit": null,
+   "how": "mean of 20 trials with TRICERATOPS 1.1.0, range of the mean from drawing its trials again",
+   "source": "fpp.py"
+  },
+  "fpp_upper_95": {
+   "value": 0.00392485,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "upper end of the 95 per cent range of that mean",
+   "source": "fpp.py"
+  },
+  "fpp_lower_95": {
+   "value": 0.00165298,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "lower end of the 95 per cent range of that mean",
+   "source": "fpp.py"
+  },
+  "fpp_median": {
+   "value": 0.0015677,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "median of the trials",
+   "source": "fpp.py"
+  },
+  "fpp_smallest_trial": {
+   "value": 8.6653e-05,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "smallest of the trials",
+   "source": "fpp.py"
+  },
+  "fpp_largest_trial": {
+   "value": 0.00798127,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "largest of the trials",
+   "source": "fpp.py"
+  },
+  "fpp_trials_above_the_limit": {
+   "value": 0,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "of 20 trials",
+   "how": "trials with 0.015 or more",
+   "source": "fpp.py"
+  },
+  "fpp_all_trials_as_one": {
+   "value": 0.00261511,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "evidence of all trials put together, as one long trial would give it",
+   "source": "fpp.py"
+  },
+  "nfpp": {
+   "value": 0.0,
+   "err_plus": 0.0,
+   "err_minus": 0.0,
+   "unit": null,
+   "how": "mean of 20 trials with TRICERATOPS 1.1.0, share of the known neighbours, corrected for their light",
+   "source": "fpp.py"
+  },
+  "nfpp_upper_95": {
+   "value": 0.0,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "upper end of the 95 per cent range of that mean",
+   "source": "fpp.py"
+  },
+  "fpp_plain": {
+   "value": 0.00273233,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "as TRICERATOPS prints it, without the correction for the light of neighbours",
+   "source": "fpp.py"
+  },
+  "nfpp_plain": {
+   "value": 0.0,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "as TRICERATOPS prints it, without the correction for the light of neighbours",
+   "source": "fpp.py"
+  },
+  "share_TP": {
+   "value": 0.88669,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of TP",
+   "source": "fpp.py"
+  },
+  "share_EB": {
+   "value": 0.0,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of EB",
+   "source": "fpp.py"
+  },
+  "share_EBx2P": {
+   "value": 1.2296e-65,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of EBx2P",
+   "source": "fpp.py"
+  },
+  "share_PTP": {
+   "value": 0.0940466,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of PTP",
+   "source": "fpp.py"
+  },
+  "share_PEB": {
+   "value": 0.0,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of PEB",
+   "source": "fpp.py"
+  },
+  "share_PEBx2P": {
+   "value": 1.1214e-78,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of PEBx2P",
+   "source": "fpp.py"
+  },
+  "share_STP": {
+   "value": 0.00271303,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of STP",
+   "source": "fpp.py"
+  },
+  "share_SEB": {
+   "value": 1.93044e-05,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of SEB",
+   "source": "fpp.py"
+  },
+  "share_SEBx2P": {
+   "value": 5.61655e-61,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of SEBx2P",
+   "source": "fpp.py"
+  },
+  "share_DTP": {
+   "value": 0.0165309,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of DTP",
+   "source": "fpp.py"
+  },
+  "share_DEB": {
+   "value": 3.16753e-63,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of DEB",
+   "source": "fpp.py"
+  },
+  "share_DEBx2P": {
+   "value": 3.95989e-62,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of DEBx2P",
+   "source": "fpp.py"
+  },
+  "share_BTP": {
+   "value": 1.61665e-25,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of BTP",
+   "source": "fpp.py"
+  },
+  "share_BEB": {
+   "value": 2.86539e-101,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of BEB",
+   "source": "fpp.py"
+  },
+  "share_BEBx2P": {
+   "value": 1.4278e-68,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of BEBx2P",
+   "source": "fpp.py"
+  },
+  "share_neighbours": {
+   "value": 0.0,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "mean share of neighbours",
+   "source": "fpp.py"
+  },
+  "companion_chance_planet": {
+   "value": 0.107441,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "the chance of an unseen bound companion that the scenarios with a planet count with, mean of its draws",
+   "source": "fpp.py"
+  },
+  "companion_chance_pair": {
+   "value": 0.180583,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "the chance of an unseen bound companion that the scenarios with a pair of stars that eclipse each other count with, mean of its draws",
+   "source": "fpp.py"
+  },
+  "fpp_with_a_pair_of_stars": {
+   "value": 0.00273233,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "with the scenarios EB, PEB, EBx2P, PEBx2P left in whole, as if Gaia had no speeds",
+   "source": "fpp.py"
+  },
+  "fpp_if_no_background_star_is_blended": {
+   "value": 0.00277826,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "upper limit: planets of the target with a background star beside it counted as nothing",
+   "source": "fpp.py"
+  },
+  "trials": {
+   "value": 20,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "The first 8 trials scatter by 72 per cent of their mean. All the same, the mean of 20 trials lies far below both limits, so 20 are run, and 4 for each other run.",
+   "source": "fpp.py"
+  },
+  "systems_per_trial": {
+   "value": 1000000,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "systems drawn for each scenario",
+   "source": "fpp.py"
+  },
+  "light_curve_points": {
+   "value": 60,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "points of the folded light curve",
+   "source": "fpp.py"
+  },
+  "light_curve_error": {
+   "value": 278.477,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "ppm",
+   "how": "error of one point, with the noise factor of each sector",
+   "source": "fpp.py"
+  },
+  "light_curve_exposure": {
+   "value": 10.2882,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "min",
+   "how": "one measurement and one bin together",
+   "source": "fpp.py"
+  },
+  "transits_folded": {
+   "value": 27,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "transits in the folded light curve",
+   "source": "fpp.py"
+  },
+  "cadence": {
+   "value": 600.008,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "s",
+   "how": "one measurement of the light curves",
+   "source": "fpp.py"
+  },
+  "background_stars": {
+   "value": 4481,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": "in a tenth of a square degree",
+   "how": "Gaia, background.csv",
+   "source": "fpp.py"
+  },
+  "fpp_with_all_neighbours": {
+   "value": 0.00359922,
+   "err_plus": 0.00284326,
+   "err_minus": 0.00284326,
+   "unit": null,
+   "how": "the run in which no neighbour is excluded",
+   "source": "fpp.py"
+  },
+  "nfpp_with_all_neighbours": {
+   "value": 1.36946e-74,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "the run in which no neighbour is excluded",
+   "source": "fpp.py"
+  },
+  "signal_to_noise": {
+   "value": 77.7939,
+   "err_plus": null,
+   "err_minus": null,
+   "unit": null,
+   "how": "depth over its error, with the measured noise",
+   "source": "fpp.py"
+  }
+ },
+ "checks": [
+  {
+   "what": "companions that Gaia would have shown",
+   "state": "OK",
+   "why": "in Gaia DR3 it looks like a single star (five parameters solved, RUWE 0.86). Of 293 pairs that images have seen twice, 85 look like that too, most of them wide and faint. Each bound companion that is drawn counts with the chance that a pair of its distance and contrast does (principle: Wood et al. 2021; numbers measured on published surveys). Also, 80 passages of Gaia DR4 follow the path of a single star; each bound companion closer than .06 arcsec counts by how well that path fits it"
+  },
+  {
+   "what": "a pair of stars ruled out by speeds",
+   "state": "OK",
+   "why": "A star in front of the target is weighed with the single speeds of Gaia on the clock of the dips, so it is not counted here again. Gaia measured the speed of the star 42 times across 34 visibility periods. It scatters by 2.6 km/s. The lightest star in this period would swing it by 9, a twin in twice the period by 73, on a round orbit. Stretched orbits can hide: of all that such pairs have, 0.0014 and 0.00013 would look as quiet. So these scenarios keep this share: EB 0, PEB 0, EBx2P 0.000131100429, PEBx2P 0.000131100429. The table of the trials has them whole"
+  },
+  {
+   "what": "listed companions",
+   "state": "OK",
+   "why": "See listed_companions for the host hypotheses, exclusions and missing measurements. First trials and other runs retain the original field. Solar defaults apply only to the odds."
+  },
+  {
+   "what": "limit of published validations: high cadence",
+   "state": "OK",
+   "why": "one measurement every 600 s. The authors used 2 minutes; with 30 minutes they found no region where planets can be confidently validated"
+  },
+  {
+   "what": "limit of published validations: signal over noise of 7 or more",
+   "state": "OK",
+   "why": "77.8, and 113.7 with the formal error"
+  },
+  {
+   "what": "limit of published validations: NFPP below 0.001",
+   "state": "OK",
+   "why": "0"
+  },
+  {
+   "what": "limit of published validations: FPP below 0.015",
+   "state": "OK",
+   "why": "0.0027, sure within 0.0017 to 0.0039"
+  },
+  {
+   "what": "number of trials settled before the result",
+   "state": "OK",
+   "why": "The first 8 trials scatter by 72 per cent of their mean. All the same, the mean of 20 trials lies far below both limits, so 20 are run, and 4 for each other run."
+  },
+  {
+   "what": "how sure the mean is",
+   "state": "OK",
+   "why": "0.00273, with other trials between 0.00165 and 0.00392, that is 42 per cent to both sides"
+  },
+  {
+   "what": "mean of the trials against all trials as one",
+   "state": "OK",
+   "why": "0.00273 and 0.00262. The two part when few of the drawn systems fit the light curve"
+  },
+  {
+   "what": "correction for the light of neighbours",
+   "state": "OK",
+   "why": "TRICERATOPS divides the light curve by the share of the light that a neighbour has. Curve and error are stretched alike, so the fit is as good as before. But its likelihood also has one factor 1/error, and that one now has the stretched error. So a neighbour with a tenth of the target's light gets a tenth of the probability, though the data are the same. A likelihood of the same data must not change with the unit they are written in. The correction gives the factor back: times the light of the target over that of the neighbour. NFPP 0 with it, 0 without."
+  },
+  {
+   "what": "runs beside the main one",
+   "state": "OK",
+   "why": "each was run, none was worked out from another one. They have the first 4 random numbers of the main run and are compared with the same trials of it"
+  },
+  {
+   "what": "priors",
+   "state": "OK",
+   "why": "those of TRICERATOPS for one planet. That a star has more planets makes each likelier, but is not counted"
+  },
+  {
+   "what": "light curve and apertures of the same sectors",
+   "state": "OK",
+   "why": "5 light curves and as many apertures: TESS S52, TESS S58, TESS S78, TESS S85, TESS S86"
+  },
+  {
+   "what": "scatter outside of the transit",
+   "state": "OK",
+   "why": "1.10 times the error of a point"
+  },
+  {
+   "what": "light of neighbours in the light curve",
+   "state": "OK",
+   "why": "taken out by the mission, so the depth is that of the target"
+  },
+  {
+   "what": "mission and colours",
+   "state": "OK",
+   "why": "TESS: its limb darkening, and all companions, neighbours and background stars as bright as in the light of TESS"
+  },
+  {
+   "what": "neighbour 608630315 at 11.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630313 at 13.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630314 at 16.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763982 at 19.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763983 at 22.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630320 at 27.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763998 at 29.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630295 at 31.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763986 at 32.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630321 at 33.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630306 at 35.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630318 at 35.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630322 at 38.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630326 at 39.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630317 at 41.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630297 at 43.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763970 at 45.7 arcsec",
+   "state": "OK",
+   "why": "left out, by the images of the mission: the image of the lost light is that of the target and not its. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763981 at 45.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630308 at 46.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630290 at 47.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630319 at 47.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630291 at 47.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630289 at 48.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630310 at 48.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763969 at 49.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630293 at 49.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630316 at 50.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630307 at 50.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630309 at 52.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763967 at 53.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630323 at 54.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527449 at 55.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527450 at 56.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630325 at 56.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527448 at 56.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630324 at 57.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630304 at 58.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531048727352198656 at 60.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630305 at 60.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763989 at 61.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 530298104507783936 at 62.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630327 at 63.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527452 at 64.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763997 at 64.8 arcsec",
+   "state": "OK",
+   "why": "left out, by the images of the mission: the image of the lost light is that of the target and not its. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764011 at 65.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630585 at 65.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527441 at 66.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630294 at 66.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527447 at 66.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763968 at 67.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763959 at 68.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630287 at 68.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630299 at 68.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763991 at 69.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764007 at 71.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630589 at 72.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527446 at 72.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630328 at 73.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763980 at 73.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211732 at 73.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630311 at 73.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630296 at 74.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630587 at 74.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764009 at 75.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630292 at 76.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630312 at 76.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630300 at 77.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630302 at 77.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630342 at 79.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763953 at 81.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630330 at 81.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531047146802779392 at 81.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763977 at 82.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527736 at 82.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630329 at 82.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764021 at 83.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531047146803794432 at 83.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630346 at 83.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630588 at 83.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763966 at 84.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630345 at 84.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527734 at 85.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764023 at 86.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630303 at 87.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630301 at 87.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764026 at 87.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527444 at 88.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531048727354862208 at 88.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630298 at 88.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763963 at 88.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763976 at 89.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764024 at 90.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764014 at 90.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 520747799 at 91.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763964 at 91.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527424 at 91.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763979 at 92.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630586 at 93.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764015 at 95.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630286 at 96.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763996 at 97.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763956 at 98.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630331 at 98.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630604 at 98.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763949 at 98.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630234 at 99.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630593 at 99.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630347 at 99.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527733 at 99.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630603 at 100.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527731 at 100.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630229 at 101.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763960 at 101.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527421 at 102.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630602 at 102.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527738 at 102.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764001 at 102.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763948 at 103.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527739 at 103.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630599 at 104.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630365 at 104.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531047490400439296 at 104.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630228 at 104.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764020 at 105.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527422 at 105.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764018 at 105.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630591 at 106.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764035 at 106.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763957 at 106.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527454 at 107.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527732 at 108.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527451 at 108.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764006 at 108.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527440 at 108.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630334 at 108.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630288 at 108.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630340 at 109.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 530296592681060864 at 109.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211688 at 110.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527735 at 110.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630266 at 111.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527737 at 111.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527442 at 112.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630332 at 112.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630368 at 112.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630371 at 114.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764037 at 114.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764030 at 115.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630233 at 115.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527453 at 115.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527436 at 116.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764013 at 116.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630262 at 116.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211729 at 117.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764028 at 117.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763965 at 117.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630338 at 118.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630344 at 118.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630218 at 118.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763947 at 118.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527740 at 119.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 530298035787288704 at 119.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764038 at 119.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630216 at 120.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630232 at 121.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630364 at 121.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527430 at 121.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527724 at 122.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527428 at 123.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764017 at 124.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630337 at 124.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630230 at 124.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764033 at 124.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763946 at 125.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527741 at 125.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 530296592679505920 at 125.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527438 at 125.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763995 at 125.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763941 at 125.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211663 at 125.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527443 at 126.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211716 at 126.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630235 at 126.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527742 at 126.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630267 at 126.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211734 at 127.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630263 at 127.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630592 at 127.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630336 at 127.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527722 at 127.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630366 at 128.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764039 at 128.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630219 at 128.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630268 at 128.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527425 at 128.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763961 at 128.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630333 at 129.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764010 at 129.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527437 at 129.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630594 at 129.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764042 at 130.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630595 at 130.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527419 at 130.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630597 at 130.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630609 at 130.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764008 at 131.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211747 at 131.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527423 at 132.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764041 at 132.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764036 at 133.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630600 at 133.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531047490400438784 at 133.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630215 at 134.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763939 at 134.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763942 at 134.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211736 at 134.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527415 at 134.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763950 at 134.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763951 at 135.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630231 at 135.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527445 at 135.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211748 at 135.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397763954 at 135.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630598 at 135.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630339 at 136.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531047352961207296 at 136.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527434 at 136.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630637 at 136.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630335 at 136.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211679 at 136.6 arcsec",
+   "state": "OK",
+   "why": "left out, by the images of the mission: the image of the lost light is that of the target and not its. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527729 at 136.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764044 at 136.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527723 at 137.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630343 at 137.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630257 at 138.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630348 at 138.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531046734487017728 at 138.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630214 at 139.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211689 at 139.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630221 at 140.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211740 at 140.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630265 at 141.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527418 at 142.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527417 at 142.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630369 at 142.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527727 at 143.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630341 at 143.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630226 at 144.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527433 at 144.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630614 at 145.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764046 at 145.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527758 at 145.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630611 at 146.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630610 at 146.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 530296558319277440 at 147.0 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630222 at 147.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764022 at 147.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630349 at 147.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531046700129090432 at 147.7 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211670 at 147.8 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630261 at 148.2 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630282 at 148.5 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608527409 at 148.6 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211775 at 148.9 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 407211685 at 149.1 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 608630259 at 149.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 531046940648468736 at 149.3 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "neighbour 397764051 at 149.4 arcsec",
+   "state": "OK",
+   "why": "left out, by flux budget: its whole light is less than the signal takes. The run with all neighbours has it in"
+  },
+  {
+   "what": "entries of the TESS catalogue that are no star of their own",
+   "state": "OK",
+   "why": "1 left out, marked so there, without a brightness, or seen by an old survey where Gaia has no star: 608630590"
+  },
+  {
+   "what": "stars that only Gaia has",
+   "state": "OK",
+   "why": "15 added: 531048727352198656, 530298104507783936, 531047146802779392, 531047146803794432, 531048727354862208, 531047490400439296, 530296592681060864, 530298035787288704, 530296592679505920, 531047490400438784, 531047352961207296, 531046734487017728, 530296558319277440, 531046700129090432, 531046940648468736"
+  },
+  {
+   "what": "images",
+   "state": "NOT DONE",
+   "why": "no image with a contrast curve: unseen stars are counted out to 2.2 arcsec"
+  },
+  {
+   "what": "number of background stars",
+   "state": "OK",
+   "why": "background.csv of Gaia: 4481 stars in a tenth of a square degree, 0.93 times what Gaia has around the star, brighter than magnitude 19 (158 stars). Gaia sees no star fainter than about 21, so faint ones are missing"
+  },
+  {
+   "what": "effective number of draws per scenario",
+   "state": "OK",
+   "why": "smallest median effective draws across scenarios with finite support: EB 1 (largest draw up to 1e+02%), EBx2P 1 (largest draw up to 1e+02%), PEB 1 (largest draw up to 1e+02%), PEBx2P 1 (largest draw up to 1e+02%). Told and does not decide"
+  },
+  {
+   "what": "fast scoring",
+   "state": "OK",
+   "why": "fpp_fast (fpp_kernels.c) scored 84 trials"
+  }
+ ],
+ "depends_on": [
+  {
+   "what": "without what Gaia excludes",
+   "kind": "without evidence",
+   "fpp": 0.0133686,
+   "range": [
+    0.00350243,
+    0.0232347
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.0133686,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With every companion that TRICERATOPS draws, also where Gaia would have shown it the chance of another cause is 0.013 (0.0035 to 0.023), not told apart from that of the main run by this many trials."
+  },
+  {
+   "what": "all neighbours left in",
+   "kind": "without evidence",
+   "fpp": 0.00359922,
+   "range": [
+    0.000755961,
+    0.00644248
+   ],
+   "nfpp": 1.36946e-74,
+   "fpp_plain": 0.00359922,
+   "nfpp_plain": 2.76399e-76,
+   "trials": 4,
+   "sentence": "With every neighbour left in as a possible source, and in full the chance of another cause is 0.0036 (0.00076 to 0.0064), about that of the main run."
+  },
+  {
+   "what": "larger errors",
+   "kind": "assumption",
+   "fpp": 0.00495694,
+   "range": [
+    0.00166039,
+    0.00825349
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00495694,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With all errors of the light curve larger by another factor of 1.20 the chance of another cause is 0.005 (0.0017 to 0.0083), not told apart from that of the main run by this many trials."
+  },
+  {
+   "what": "heavier star",
+   "kind": "assumption",
+   "fpp": 0.00180034,
+   "range": [
+    0.00132387,
+    0.00244445
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00180034,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With a star of 1.33 solar masses, one error heavier, the chance of another cause is 0.0018 (0.0013 to 0.0024), 2 times less than in the main run."
+  },
+  {
+   "what": "lighter star",
+   "kind": "assumption",
+   "fpp": 0.00259427,
+   "range": [
+    0.000139129,
+    0.00711884
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00259427,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With a star of 1.12 solar masses, one error lighter, the chance of another cause is 0.0026 (0.00014 to 0.0071), not told apart from that of the main run by this many trials."
+  },
+  {
+   "what": "circular orbits",
+   "kind": "assumption",
+   "fpp": 0.0064791,
+   "range": [
+    0.00557115,
+    0.00770154
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.0064791,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With circular orbits for all planets and pairs the chance of another cause is 0.0065 (0.0056 to 0.0077), 1.8 times that of the main run."
+  },
+  {
+   "what": "half the background stars",
+   "kind": "assumption",
+   "fpp": 0.00363975,
+   "range": [
+    0.000760285,
+    0.00651921
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00363975,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With half as many background stars the chance of another cause is 0.0036 (0.00076 to 0.0065), about that of the main run."
+  },
+  {
+   "what": "twice the background stars",
+   "kind": "assumption",
+   "fpp": 0.00354204,
+   "range": [
+    0.00075,
+    0.00633408
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00354204,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With twice as many background stars the chance of another cause is 0.0035 (0.00075 to 0.0063), about that of the main run."
+  },
+  {
+   "what": "circular orbits and larger errors together",
+   "kind": "assumption",
+   "fpp": 0.0082778,
+   "range": [
+    0.00755188,
+    0.00921492
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.0082778,
+   "nfpp_plain": 0.0,
+   "trials": 4,
+   "sentence": "With the two worst changes together, circular orbits and larger errors, the chance of another cause is 0.0083 (0.0076 to 0.0092), 2.3 times that of the main run."
+  },
+  {
+   "what": "without listed companions",
+   "kind": "without evidence",
+   "fpp": 0.00273233,
+   "range": [
+    0.00165298,
+    0.00392485
+   ],
+   "nfpp": 0.0,
+   "fpp_plain": 0.00273233,
+   "nfpp_plain": 0.0,
+   "trials": 20,
+   "sentence": "The original field, before adding the listed stars."
+  }
+ ],
+ "runs": [
+  {
+   "what": "first trials",
+   "trials": 8,
+   "inputs": "88b1bb06d1ea726c"
+  },
+  {
+   "what": "main",
+   "trials": 20,
+   "inputs": "90d28ee116e3e7aa"
+  },
+  {
+   "what": "without what Gaia excludes",
+   "trials": 4,
+   "inputs": "448092f3da872310"
+  },
+  {
+   "what": "all neighbours left in",
+   "trials": 4,
+   "inputs": "58517e81277b4872"
+  },
+  {
+   "what": "larger errors",
+   "trials": 4,
+   "inputs": "ff3968b6ee42514a"
+  },
+  {
+   "what": "heavier star",
+   "trials": 4,
+   "inputs": "baa6234e091eb0bc"
+  },
+  {
+   "what": "lighter star",
+   "trials": 4,
+   "inputs": "18553436cd3b3895"
+  },
+  {
+   "what": "circular orbits",
+   "trials": 4,
+   "inputs": "1ed2bed37a129bfc"
+  },
+  {
+   "what": "half the background stars",
+   "trials": 4,
+   "inputs": "69ef8ded5a817a19"
+  },
+  {
+   "what": "twice the background stars",
+   "trials": 4,
+   "inputs": "4dc9a52d6848815f"
+  },
+  {
+   "what": "circular orbits and larger errors together",
+   "trials": 4,
+   "inputs": "66265a193c56c2cb"
+  },
+  {
+   "what": "without listed companions",
+   "trials": 20,
+   "inputs": "88b1bb06d1ea726c"
+  }
+ ],
+ "evidence": {
+  "main": {
+   "ln_evidence": -40.1188,
+   "ln_evidence_plain": -40.1188,
+   "scenarios": {
+    "TP": {
+     "ln_z_mean": -40.2402,
+     "ln_z_used_mean": -40.2402,
+     "n_finite": 20,
+     "ess_median": 9.43273,
+     "ess_min": 6.82228,
+     "largest_draw_median": 0.181905,
+     "largest_draw_max": 0.3189
+    },
+    "EB": {
+     "ln_z_mean": -1159.14,
+     "ln_z_used_mean": null,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "EBx2P": {
+     "ln_z_mean": -231.429,
+     "ln_z_used_mean": -240.368,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "PTP": {
+     "ln_z_mean": -42.5678,
+     "ln_z_used_mean": -42.5678,
+     "n_finite": 20,
+     "ess_median": 8.19112,
+     "ess_min": 4.8847,
+     "largest_draw_median": 0.238491,
+     "largest_draw_max": 0.385091
+    },
+    "PEB": {
+     "ln_z_mean": -156.309,
+     "ln_z_used_mean": null,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "PEBx2P": {
+     "ln_z_mean": -278.337,
+     "ln_z_used_mean": -287.277,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "STP": {
+     "ln_z_mean": -46.6453,
+     "ln_z_used_mean": -46.6453,
+     "n_finite": 20,
+     "ess_median": 2.1379,
+     "ess_min": 1.02075,
+     "largest_draw_median": 0.614072,
+     "largest_draw_max": 0.989764
+    },
+    "SEB": {
+     "ln_z_mean": -65.3247,
+     "ln_z_used_mean": -65.3247,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.999998,
+     "largest_draw_max": 1.0
+    },
+    "SEBx2P": {
+     "ln_z_mean": -203.322,
+     "ln_z_used_mean": -203.322,
+     "n_finite": 20,
+     "ess_median": 1.00009,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.999954,
+     "largest_draw_max": 1.0
+    },
+    "DTP": {
+     "ln_z_mean": -44.3306,
+     "ln_z_used_mean": -44.3306,
+     "n_finite": 20,
+     "ess_median": 9.17089,
+     "ess_min": 5.52201,
+     "largest_draw_median": 0.194494,
+     "largest_draw_max": 0.29164
+    },
+    "DEB": {
+     "ln_z_mean": -553.943,
+     "ln_z_used_mean": -553.943,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "DEBx2P": {
+     "ln_z_mean": -259.881,
+     "ln_z_used_mean": -259.881,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "BTP": {
+     "ln_z_mean": -268.38,
+     "ln_z_used_mean": -268.38,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "BEB": {
+     "ln_z_mean": -542.774,
+     "ln_z_used_mean": -542.774,
+     "n_finite": 20,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "BEBx2P": {
+     "ln_z_mean": -216.378,
+     "ln_z_used_mean": -216.378,
+     "n_finite": 20,
+     "ess_median": 1.0009,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.999549,
+     "largest_draw_max": 1.0
+    }
+   },
+   "rivals": [],
+   "trials": [
+    {
+     "seed": 101,
+     "ln_evidence": -40.2182,
+     "ln_evidence_plain": -40.2182,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.3962,
+       "ln_z_used": -40.3962,
+       "ess": 6.82228,
+       "largest": 0.247062,
+       "finite": 204
+      },
+      "EB": {
+       "ln_z": -755.65,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -194.896,
+       "ln_z_used": -203.835,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.1419,
+       "ln_z_used": -42.1419,
+       "ess": 8.65849,
+       "largest": 0.221909,
+       "finite": 221
+      },
+      "PEB": {
+       "ln_z": -186.766,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -335.646,
+       "ln_z_used": -344.585,
+       "ess": 1.00001,
+       "largest": 0.999995,
+       "finite": 2
+      },
+      "STP": {
+       "ln_z": -46.8961,
+       "ln_z_used": -46.8961,
+       "ess": 2.42598,
+       "largest": 0.474266,
+       "finite": 27
+      },
+      "SEB": {
+       "ln_z": -52.2055,
+       "ln_z_used": -52.2055,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "SEBx2P": {
+       "ln_z": -180.491,
+       "ln_z_used": -180.491,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      },
+      "DTP": {
+       "ln_z": -44.3695,
+       "ln_z_used": -44.3695,
+       "ess": 9.15076,
+       "largest": 0.201607,
+       "finite": 203
+      },
+      "DEB": {
+       "ln_z": -402.796,
+       "ln_z_used": -402.796,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -319.397,
+       "ln_z_used": -319.397,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BTP": {
+       "ln_z": -111.436,
+       "ln_z_used": -111.436,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -481.135,
+       "ln_z_used": -481.135,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -248.024,
+       "ln_z_used": -248.024,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 102,
+     "ln_evidence": -40.1437,
+     "ln_evidence_plain": -40.1437,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.2528,
+       "ln_z_used": -40.2528,
+       "ess": 9.41482,
+       "largest": 0.182101,
+       "finite": 208
+      },
+      "EB": {
+       "ln_z": -362.134,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -195.173,
+       "ln_z_used": -204.112,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.8057,
+       "ln_z_used": -42.8057,
+       "ess": 4.8847,
+       "largest": 0.385091,
+       "finite": 209
+      },
+      "PEB": {
+       "ln_z": -187.291,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 6
+      },
+      "PEBx2P": {
+       "ln_z": -236.007,
+       "ln_z_used": -244.947,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.3476,
+       "ln_z_used": -45.3476,
+       "ess": 2.55713,
+       "largest": 0.471515,
+       "finite": 30
+      },
+      "SEB": {
+       "ln_z": -59.3373,
+       "ln_z_used": -59.3373,
+       "ess": 1.00003,
+       "largest": 0.999987,
+       "finite": 2
+      },
+      "SEBx2P": {
+       "ln_z": -217.324,
+       "ln_z_used": -217.324,
+       "ess": 1.49664,
+       "largest": 0.79018,
+       "finite": 5
+      },
+      "DTP": {
+       "ln_z": -43.7168,
+       "ln_z_used": -43.7168,
+       "ess": 14.6904,
+       "largest": 0.101584,
+       "finite": 192
+      },
+      "DEB": {
+       "ln_z": -351.572,
+       "ln_z_used": -351.572,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -291.425,
+       "ln_z_used": -291.425,
+       "ess": 1.00041,
+       "largest": 0.999795,
+       "finite": 3
+      },
+      "BTP": {
+       "ln_z": -103.381,
+       "ln_z_used": -103.381,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -430.366,
+       "ln_z_used": -430.366,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -209.005,
+       "ln_z_used": -209.005,
+       "ess": 1.02779,
+       "largest": 0.986331,
+       "finite": 11
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 103,
+     "ln_evidence": -39.8557,
+     "ln_evidence_plain": -39.8557,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.9084,
+       "ln_z_used": -39.9084,
+       "ess": 12.405,
+       "largest": 0.144178,
+       "finite": 192
+      },
+      "EB": {
+       "ln_z": -1417.85,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -217.739,
+       "ln_z_used": -226.679,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -43.239,
+       "ln_z_used": -43.239,
+       "ess": 8.12726,
+       "largest": 0.262236,
+       "finite": 222
+      },
+      "PEB": {
+       "ln_z": -117.695,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PEBx2P": {
+       "ln_z": -249.941,
+       "ln_z_used": -258.881,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -44.7634,
+       "ln_z_used": -44.7634,
+       "ess": 3.97318,
+       "largest": 0.33673,
+       "finite": 38
+      },
+      "SEB": {
+       "ln_z": -67.2334,
+       "ln_z_used": -67.2334,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "SEBx2P": {
+       "ln_z": -208.146,
+       "ln_z_used": -208.146,
+       "ess": 1.02703,
+       "largest": 0.986681,
+       "finite": 5
+      },
+      "DTP": {
+       "ln_z": -44.4665,
+       "ln_z_used": -44.4665,
+       "ess": 7.33595,
+       "largest": 0.23096,
+       "finite": 219
+      },
+      "DEB": {
+       "ln_z": -797.14,
+       "ln_z_used": -797.14,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -362.383,
+       "ln_z_used": -362.383,
+       "ess": 1.00342,
+       "largest": 0.998293,
+       "finite": 4
+      },
+      "BTP": {
+       "ln_z": -156.787,
+       "ln_z_used": -156.787,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -604.745,
+       "ln_z_used": -604.745,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -207.816,
+       "ln_z_used": -207.816,
+       "ess": 1.65918,
+       "largest": 0.726613,
+       "finite": 6
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 104,
+     "ln_evidence": -40.0178,
+     "ln_evidence_plain": -40.0178,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.1219,
+       "ln_z_used": -40.1219,
+       "ess": 8.39913,
+       "largest": 0.195585,
+       "finite": 215
+      },
+      "EB": {
+       "ln_z": -1209.64,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -177.551,
+       "ln_z_used": -186.49,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.4779,
+       "ln_z_used": -42.4779,
+       "ess": 10.2648,
+       "largest": 0.205037,
+       "finite": 212
+      },
+      "PEB": {
+       "ln_z": -230.08,
+       "ln_z_used": null,
+       "ess": 1.00011,
+       "largest": 0.999947,
+       "finite": 6
+      },
+      "PEBx2P": {
+       "ln_z": -227.841,
+       "ln_z_used": -236.78,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -48.3223,
+       "ln_z_used": -48.3223,
+       "ess": 1.88438,
+       "largest": 0.720345,
+       "finite": 39
+      },
+      "SEB": {
+       "ln_z": -70.791,
+       "ln_z_used": -70.791,
+       "ess": 1.00005,
+       "largest": 0.999973,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -211.456,
+       "ln_z_used": -211.456,
+       "ess": 1.00018,
+       "largest": 0.999911,
+       "finite": 3
+      },
+      "DTP": {
+       "ln_z": -44.3466,
+       "ln_z_used": -44.3466,
+       "ess": 8.84403,
+       "largest": 0.211109,
+       "finite": 195
+      },
+      "DEB": {
+       "ln_z": -491.853,
+       "ln_z_used": -491.853,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -278.658,
+       "ln_z_used": -278.658,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -146.907,
+       "ln_z_used": -146.907,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -351.828,
+       "ln_z_used": -351.828,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -218.061,
+       "ln_z_used": -218.061,
+       "ess": 1.65588,
+       "largest": 0.727934,
+       "finite": 3
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 105,
+     "ln_evidence": -40.1645,
+     "ln_evidence_plain": -40.1645,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.289,
+       "ln_z_used": -40.289,
+       "ess": 9.34768,
+       "largest": 0.248698,
+       "finite": 193
+      },
+      "EB": {
+       "ln_z": -1587.08,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "EBx2P": {
+       "ln_z": -305.062,
+       "ln_z_used": -314.001,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.4398,
+       "ln_z_used": -42.4398,
+       "ess": 9.46211,
+       "largest": 0.186564,
+       "finite": 230
+      },
+      "PEB": {
+       "ln_z": -235.656,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -214.651,
+       "ln_z_used": -223.59,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.0436,
+       "ln_z_used": -45.0436,
+       "ess": 1.74614,
+       "largest": 0.703748,
+       "finite": 26
+      },
+      "SEB": {
+       "ln_z": -48.0457,
+       "ln_z_used": -48.0457,
+       "ess": 1.0,
+       "largest": 0.999999,
+       "finite": 5
+      },
+      "SEBx2P": {
+       "ln_z": -178.329,
+       "ln_z_used": -178.329,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "DTP": {
+       "ln_z": -45.2223,
+       "ln_z_used": -45.2223,
+       "ess": 9.19102,
+       "largest": 0.166888,
+       "finite": 212
+      },
+      "DEB": {
+       "ln_z": -727.297,
+       "ln_z_used": -727.297,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -220.427,
+       "ln_z_used": -220.427,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -300.755,
+       "ln_z_used": -300.755,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -922.364,
+       "ln_z_used": -922.364,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -227.627,
+       "ln_z_used": -227.627,
+       "ess": 1.01536,
+       "largest": 0.992383,
+       "finite": 12
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 106,
+     "ln_evidence": -40.3594,
+     "ln_evidence_plain": -40.3594,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.5367,
+       "ln_z_used": -40.5367,
+       "ess": 7.9072,
+       "largest": 0.217716,
+       "finite": 196
+      },
+      "EB": {
+       "ln_z": -1222.81,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -259.211,
+       "ln_z_used": -268.15,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -42.4421,
+       "ln_z_used": -42.4421,
+       "ess": 6.45053,
+       "largest": 0.312874,
+       "finite": 211
+      },
+      "PEB": {
+       "ln_z": -185.184,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      },
+      "PEBx2P": {
+       "ln_z": -235.911,
+       "ln_z_used": -244.85,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -46.7452,
+       "ln_z_used": -46.7452,
+       "ess": 1.02075,
+       "largest": 0.989764,
+       "finite": 24
+      },
+      "SEB": {
+       "ln_z": -99.7763,
+       "ln_z_used": -99.7763,
+       "ess": 1.00896,
+       "largest": 0.995544,
+       "finite": 9
+      },
+      "SEBx2P": {
+       "ln_z": -176.2,
+       "ln_z_used": -176.2,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DTP": {
+       "ln_z": -43.6798,
+       "ln_z_used": -43.6798,
+       "ess": 14.6365,
+       "largest": 0.108019,
+       "finite": 204
+      },
+      "DEB": {
+       "ln_z": -507.573,
+       "ln_z_used": -507.573,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -191.599,
+       "ln_z_used": -191.599,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -94.4481,
+       "ln_z_used": -94.4481,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -524.824,
+       "ln_z_used": -524.824,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -193.587,
+       "ln_z_used": -193.587,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 107,
+     "ln_evidence": -40.394,
+     "ln_evidence_plain": -40.394,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.5686,
+       "ln_z_used": -40.5686,
+       "ess": 7.33353,
+       "largest": 0.292031,
+       "finite": 196
+      },
+      "EB": {
+       "ln_z": -636.275,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -293.295,
+       "ln_z_used": -302.235,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.3505,
+       "ln_z_used": -42.3505,
+       "ess": 5.31355,
+       "largest": 0.259326,
+       "finite": 186
+      },
+      "PEB": {
+       "ln_z": -123.309,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -216.484,
+       "ln_z_used": -225.424,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -46.1154,
+       "ln_z_used": -46.1154,
+       "ess": 2.89663,
+       "largest": 0.518467,
+       "finite": 37
+      },
+      "SEB": {
+       "ln_z": -78.486,
+       "ln_z_used": -78.486,
+       "ess": 1.01248,
+       "largest": 0.993799,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -192.617,
+       "ln_z_used": -192.617,
+       "ess": 1.49686,
+       "largest": 0.789884,
+       "finite": 4
+      },
+      "DTP": {
+       "ln_z": -44.5603,
+       "ln_z_used": -44.5603,
+       "ess": 8.08797,
+       "largest": 0.27271,
+       "finite": 189
+      },
+      "DEB": {
+       "ln_z": -407.784,
+       "ln_z_used": -407.784,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -274.719,
+       "ln_z_used": -274.719,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -309.824,
+       "ln_z_used": -309.824,
+       "ess": 1.0,
+       "largest": 0.999998,
+       "finite": 3
+      },
+      "BEB": {
+       "ln_z": -425.841,
+       "ln_z_used": -425.841,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -253.044,
+       "ln_z_used": -253.044,
+       "ess": 1.40135,
+       "largest": 0.827602,
+       "finite": 7
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 108,
+     "ln_evidence": -40.2135,
+     "ln_evidence_plain": -40.2135,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.2862,
+       "ln_z_used": -40.2862,
+       "ess": 14.7958,
+       "largest": 0.166952,
+       "finite": 194
+      },
+      "EB": {
+       "ln_z": -1202.4,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -216.496,
+       "ln_z_used": -225.436,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -43.1576,
+       "ln_z_used": -43.1576,
+       "ess": 10.8859,
+       "largest": 0.178197,
+       "finite": 213
+      },
+      "PEB": {
+       "ln_z": -159.421,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -319.369,
+       "ln_z_used": -328.308,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.7868,
+       "ln_z_used": -45.7868,
+       "ess": 3.07448,
+       "largest": 0.40555,
+       "finite": 32
+      },
+      "SEB": {
+       "ln_z": -54.886,
+       "ln_z_used": -54.886,
+       "ess": 1.00714,
+       "largest": 0.996442,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -190.906,
+       "ln_z_used": -190.906,
+       "ess": 1.00094,
+       "largest": 0.999531,
+       "finite": 4
+      },
+      "DTP": {
+       "ln_z": -44.5043,
+       "ln_z_used": -44.5043,
+       "ess": 10.1978,
+       "largest": 0.184829,
+       "finite": 176
+      },
+      "DEB": {
+       "ln_z": -181.135,
+       "ln_z_used": -181.135,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -204.283,
+       "ln_z_used": -204.283,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -189.385,
+       "ln_z_used": -189.385,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -737.554,
+       "ln_z_used": -737.554,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -211.273,
+       "ln_z_used": -211.273,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 109,
+     "ln_evidence": -40.3345,
+     "ln_evidence_plain": -40.3345,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.4667,
+       "ln_z_used": -40.4667,
+       "ess": 8.20965,
+       "largest": 0.228891,
+       "finite": 219
+      },
+      "EB": {
+       "ln_z": -899.862,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -182.904,
+       "ln_z_used": -191.843,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -42.5798,
+       "ln_z_used": -42.5798,
+       "ess": 8.25499,
+       "largest": 0.217648,
+       "finite": 220
+      },
+      "PEB": {
+       "ln_z": -139.585,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -290.51,
+       "ln_z_used": -299.45,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -46.9157,
+       "ln_z_used": -46.9157,
+       "ess": 2.23264,
+       "largest": 0.588605,
+       "finite": 25
+      },
+      "SEB": {
+       "ln_z": -63.0061,
+       "ln_z_used": -63.0061,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -217.102,
+       "ln_z_used": -217.102,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "DTP": {
+       "ln_z": -44.4332,
+       "ln_z_used": -44.4332,
+       "ess": 7.02037,
+       "largest": 0.229464,
+       "finite": 182
+      },
+      "DEB": {
+       "ln_z": -757.159,
+       "ln_z_used": -757.159,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -204.181,
+       "ln_z_used": -204.181,
+       "ess": 1.70997,
+       "largest": 0.705919,
+       "finite": 2
+      },
+      "BTP": {
+       "ln_z": -190.147,
+       "ln_z_used": -190.147,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -908.598,
+       "ln_z_used": -908.598,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -216.649,
+       "ln_z_used": -216.649,
+       "ess": 1.0022,
+       "largest": 0.998902,
+       "finite": 3
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 110,
+     "ln_evidence": -39.5362,
+     "ln_evidence_plain": -39.5362,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.6087,
+       "ln_z_used": -39.6087,
+       "ess": 14.0809,
+       "largest": 0.112829,
+       "finite": 210
+      },
+      "EB": {
+       "ln_z": -1511.16,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -247.977,
+       "ln_z_used": -256.917,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.3967,
+       "ln_z_used": -42.3967,
+       "ess": 6.18697,
+       "largest": 0.342459,
+       "finite": 206
+      },
+      "PEB": {
+       "ln_z": -164.265,
+       "ln_z_used": null,
+       "ess": 1.00005,
+       "largest": 0.999976,
+       "finite": 3
+      },
+      "PEBx2P": {
+       "ln_z": -277.091,
+       "ln_z_used": -286.031,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "STP": {
+       "ln_z": -48.7413,
+       "ln_z_used": -48.7413,
+       "ess": 3.10847,
+       "largest": 0.37494,
+       "finite": 35
+      },
+      "SEB": {
+       "ln_z": -59.797,
+       "ln_z_used": -59.797,
+       "ess": 1.0,
+       "largest": 0.999999,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -212.455,
+       "ln_z_used": -212.455,
+       "ess": 1.00032,
+       "largest": 0.99984,
+       "finite": 5
+      },
+      "DTP": {
+       "ln_z": -43.9111,
+       "ln_z_used": -43.9111,
+       "ess": 11.8458,
+       "largest": 0.140839,
+       "finite": 223
+      },
+      "DEB": {
+       "ln_z": -251.543,
+       "ln_z_used": -251.543,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -213.491,
+       "ln_z_used": -213.491,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -242.654,
+       "ln_z_used": -242.654,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -919.719,
+       "ln_z_used": -919.719,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -226.041,
+       "ln_z_used": -226.041,
+       "ess": 1.99827,
+       "largest": 0.514738,
+       "finite": 6
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 111,
+     "ln_evidence": -39.6096,
+     "ln_evidence_plain": -39.6096,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.6918,
+       "ln_z_used": -39.6918,
+       "ess": 12.7808,
+       "largest": 0.12514,
+       "finite": 229
+      },
+      "EB": {
+       "ln_z": -1003.54,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -203.612,
+       "ln_z_used": -212.551,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.2721,
+       "ln_z_used": -42.2721,
+       "ess": 6.49653,
+       "largest": 0.26161,
+       "finite": 212
+      },
+      "PEB": {
+       "ln_z": -120.558,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -324.598,
+       "ln_z_used": -333.538,
+       "ess": 1.00785,
+       "largest": 0.996091,
+       "finite": 4
+      },
+      "STP": {
+       "ln_z": -46.1458,
+       "ln_z_used": -46.1458,
+       "ess": 1.68135,
+       "largest": 0.755118,
+       "finite": 30
+      },
+      "SEB": {
+       "ln_z": -69.7594,
+       "ln_z_used": -69.7594,
+       "ess": 1.00024,
+       "largest": 0.999878,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -222.575,
+       "ln_z_used": -222.575,
+       "ess": 1.08656,
+       "largest": 0.958677,
+       "finite": 8
+      },
+      "DTP": {
+       "ln_z": -44.4826,
+       "ln_z_used": -44.4826,
+       "ess": 8.71216,
+       "largest": 0.266422,
+       "finite": 202
+      },
+      "DEB": {
+       "ln_z": -508.229,
+       "ln_z_used": -508.229,
+       "ess": 1.0,
+       "largest": 0.999999,
+       "finite": 2
+      },
+      "DEBx2P": {
+       "ln_z": -309.38,
+       "ln_z_used": -309.38,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -125.124,
+       "ln_z_used": -125.124,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -727.893,
+       "ln_z_used": -727.893,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BEBx2P": {
+       "ln_z": -212.18,
+       "ln_z_used": -212.18,
+       "ess": 1.00135,
+       "largest": 0.999327,
+       "finite": 5
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 112,
+     "ln_evidence": -40.5978,
+     "ln_evidence_plain": -40.5978,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.7867,
+       "ln_z_used": -40.7867,
+       "ess": 7.20377,
+       "largest": 0.3189,
+       "finite": 207
+      },
+      "EB": {
+       "ln_z": -459.977,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -210.812,
+       "ln_z_used": -219.752,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.5769,
+       "ln_z_used": -42.5769,
+       "ess": 7.61172,
+       "largest": 0.269641,
+       "finite": 219
+      },
+      "PEB": {
+       "ln_z": -166.236,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PEBx2P": {
+       "ln_z": -243.397,
+       "ln_z_used": -252.336,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.8214,
+       "ln_z_used": -45.8214,
+       "ess": 1.54998,
+       "largest": 0.771627,
+       "finite": 37
+      },
+      "SEB": {
+       "ln_z": -60.3294,
+       "ln_z_used": -60.3294,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 5
+      },
+      "SEBx2P": {
+       "ln_z": -209.585,
+       "ln_z_used": -209.585,
+       "ess": 1.00002,
+       "largest": 0.999988,
+       "finite": 3
+      },
+      "DTP": {
+       "ln_z": -44.1546,
+       "ln_z_used": -44.1546,
+       "ess": 11.6488,
+       "largest": 0.155974,
+       "finite": 225
+      },
+      "DEB": {
+       "ln_z": -897.709,
+       "ln_z_used": -897.709,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -454.023,
+       "ln_z_used": -454.023,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BTP": {
+       "ln_z": -544.023,
+       "ln_z_used": -544.023,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -441.207,
+       "ln_z_used": -441.207,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BEBx2P": {
+       "ln_z": -216.605,
+       "ln_z_used": -216.605,
+       "ess": 1.00005,
+       "largest": 0.999977,
+       "finite": 5
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 113,
+     "ln_evidence": -40.0988,
+     "ln_evidence_plain": -40.0988,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.1951,
+       "ln_z_used": -40.1951,
+       "ess": 10.4434,
+       "largest": 0.148487,
+       "finite": 219
+      },
+      "EB": {
+       "ln_z": -1388.06,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -203.284,
+       "ln_z_used": -212.223,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.7536,
+       "ln_z_used": -42.7536,
+       "ess": 10.699,
+       "largest": 0.181594,
+       "finite": 192
+      },
+      "PEB": {
+       "ln_z": -139.276,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PEBx2P": {
+       "ln_z": -330.274,
+       "ln_z_used": -339.213,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.0776,
+       "ln_z_used": -45.0776,
+       "ess": 2.1965,
+       "largest": 0.636048,
+       "finite": 37
+      },
+      "SEB": {
+       "ln_z": -87.5714,
+       "ln_z_used": -87.5714,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "SEBx2P": {
+       "ln_z": -217.449,
+       "ln_z_used": -217.449,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DTP": {
+       "ln_z": -44.3271,
+       "ln_z_used": -44.3271,
+       "ess": 5.99168,
+       "largest": 0.251416,
+       "finite": 202
+      },
+      "DEB": {
+       "ln_z": -354.189,
+       "ln_z_used": -354.189,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -232.817,
+       "ln_z_used": -232.817,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -435.655,
+       "ln_z_used": -435.655,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -268.611,
+       "ln_z_used": -268.611,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -204.334,
+       "ln_z_used": -204.334,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 114,
+     "ln_evidence": -39.9244,
+     "ln_evidence_plain": -39.9244,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.9811,
+       "ln_z_used": -39.9811,
+       "ess": 9.37624,
+       "largest": 0.176892,
+       "finite": 210
+      },
+      "EB": {
+       "ln_z": -1329.38,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -380.855,
+       "ln_z_used": -389.795,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -43.0258,
+       "ln_z_used": -43.0258,
+       "ess": 7.62392,
+       "largest": 0.255072,
+       "finite": 226
+      },
+      "PEB": {
+       "ln_z": -140.163,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PEBx2P": {
+       "ln_z": -207.477,
+       "ln_z_used": -216.417,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.9543,
+       "ln_z_used": -45.9543,
+       "ess": 1.50652,
+       "largest": 0.797595,
+       "finite": 38
+      },
+      "SEB": {
+       "ln_z": -56.5419,
+       "ln_z_used": -56.5419,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "SEBx2P": {
+       "ln_z": -207.975,
+       "ln_z_used": -207.975,
+       "ess": 1.07581,
+       "largest": 0.963456,
+       "finite": 4
+      },
+      "DTP": {
+       "ln_z": -44.7947,
+       "ln_z_used": -44.7947,
+       "ess": 8.3284,
+       "largest": 0.235259,
+       "finite": 192
+      },
+      "DEB": {
+       "ln_z": -185.826,
+       "ln_z_used": -185.826,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -208.531,
+       "ln_z_used": -208.531,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BTP": {
+       "ln_z": -313.717,
+       "ln_z_used": -313.717,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -444.982,
+       "ln_z_used": -444.982,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -231.924,
+       "ln_z_used": -231.924,
+       "ess": 1.00046,
+       "largest": 0.999771,
+       "finite": 3
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 115,
+     "ln_evidence": -40.8124,
+     "ln_evidence_plain": -40.8124,
+     "scenarios": {
+      "TP": {
+       "ln_z": -41.0505,
+       "ln_z_used": -41.0505,
+       "ess": 9.45065,
+       "largest": 0.211054,
+       "finite": 193
+      },
+      "EB": {
+       "ln_z": -1590.22,
+       "ln_z_used": null,
+       "ess": 1.01645,
+       "largest": 0.991843,
+       "finite": 3
+      },
+      "EBx2P": {
+       "ln_z": -279.166,
+       "ln_z_used": -288.106,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.5239,
+       "ln_z_used": -42.5239,
+       "ess": 10.9853,
+       "largest": 0.199983,
+       "finite": 211
+      },
+      "PEB": {
+       "ln_z": -116.006,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "PEBx2P": {
+       "ln_z": -427.252,
+       "ln_z_used": -436.192,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "STP": {
+       "ln_z": -48.6256,
+       "ln_z_used": -48.6256,
+       "ess": 2.29123,
+       "largest": 0.604085,
+       "finite": 30
+      },
+      "SEB": {
+       "ln_z": -57.2078,
+       "ln_z_used": -57.2078,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "SEBx2P": {
+       "ln_z": -184.635,
+       "ln_z_used": -184.635,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DTP": {
+       "ln_z": -44.2919,
+       "ln_z_used": -44.2919,
+       "ess": 10.9219,
+       "largest": 0.165999,
+       "finite": 225
+      },
+      "DEB": {
+       "ln_z": -908.047,
+       "ln_z_used": -908.047,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -301.083,
+       "ln_z_used": -301.083,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -356.348,
+       "ln_z_used": -356.348,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BEB": {
+       "ln_z": -430.976,
+       "ln_z_used": -430.976,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -206.792,
+       "ln_z_used": -206.792,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 5
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 116,
+     "ln_evidence": -39.886,
+     "ln_evidence_plain": -39.886,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.9807,
+       "ln_z_used": -39.9807,
+       "ess": 10.3355,
+       "largest": 0.181709,
+       "finite": 208
+      },
+      "EB": {
+       "ln_z": -1436.08,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -223.112,
+       "ln_z_used": -232.051,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -42.4804,
+       "ln_z_used": -42.4804,
+       "ess": 7.84396,
+       "largest": 0.269799,
+       "finite": 215
+      },
+      "PEB": {
+       "ln_z": -127.905,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -259.268,
+       "ln_z_used": -268.208,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -47.2133,
+       "ln_z_used": -47.2133,
+       "ess": 2.01573,
+       "largest": 0.601368,
+       "finite": 26
+      },
+      "SEB": {
+       "ln_z": -67.5083,
+       "ln_z_used": -67.5083,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "SEBx2P": {
+       "ln_z": -206.641,
+       "ln_z_used": -206.641,
+       "ess": 1.00055,
+       "largest": 0.999725,
+       "finite": 3
+      },
+      "DTP": {
+       "ln_z": -44.0853,
+       "ln_z_used": -44.0853,
+       "ess": 9.27636,
+       "largest": 0.15097,
+       "finite": 202
+      },
+      "DEB": {
+       "ln_z": -1028.11,
+       "ln_z_used": -1028.11,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "DEBx2P": {
+       "ln_z": -217.088,
+       "ln_z_used": -217.088,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -196.86,
+       "ln_z_used": -196.86,
+       "ess": 1.29676,
+       "largest": 0.868209,
+       "finite": 2
+      },
+      "BEB": {
+       "ln_z": -622.7,
+       "ln_z_used": -622.7,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -198.772,
+       "ln_z_used": -198.772,
+       "ess": 1.01941,
+       "largest": 0.99039,
+       "finite": 5
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 117,
+     "ln_evidence": -39.6583,
+     "ln_evidence_plain": -39.6583,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.7433,
+       "ln_z_used": -39.7433,
+       "ess": 13.3402,
+       "largest": 0.127221,
+       "finite": 189
+      },
+      "EB": {
+       "ln_z": -774.571,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -184.842,
+       "ln_z_used": -193.781,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.3368,
+       "ln_z_used": -42.3368,
+       "ess": 11.5821,
+       "largest": 0.152016,
+       "finite": 210
+      },
+      "PEB": {
+       "ln_z": -144.377,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -311.488,
+       "ln_z_used": -320.427,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -46.8369,
+       "ln_z_used": -46.8369,
+       "ess": 1.50034,
+       "largest": 0.797272,
+       "finite": 39
+      },
+      "SEB": {
+       "ln_z": -63.9131,
+       "ln_z_used": -63.9131,
+       "ess": 1.14872,
+       "largest": 0.930424,
+       "finite": 7
+      },
+      "SEBx2P": {
+       "ln_z": -194.742,
+       "ln_z_used": -194.742,
+       "ess": 1.00008,
+       "largest": 0.999957,
+       "finite": 5
+      },
+      "DTP": {
+       "ln_z": -44.0794,
+       "ln_z_used": -44.0794,
+       "ess": 9.96835,
+       "largest": 0.18738,
+       "finite": 209
+      },
+      "DEB": {
+       "ln_z": -509.974,
+       "ln_z_used": -509.974,
+       "ess": 1.00233,
+       "largest": 0.998836,
+       "finite": 2
+      },
+      "DEBx2P": {
+       "ln_z": -229.557,
+       "ln_z_used": -229.557,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -226.373,
+       "ln_z_used": -226.373,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -516.066,
+       "ln_z_used": -516.066,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -202.897,
+       "ln_z_used": -202.897,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 118,
+     "ln_evidence": -40.1883,
+     "ln_evidence_plain": -40.1883,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.3305,
+       "ln_z_used": -40.3305,
+       "ess": 8.61366,
+       "largest": 0.170258,
+       "finite": 200
+      },
+      "EB": {
+       "ln_z": -1589.7,
+       "ln_z_used": null,
+       "ess": 1.84309,
+       "largest": 0.646282,
+       "finite": 5
+      },
+      "EBx2P": {
+       "ln_z": -188.041,
+       "ln_z_used": -196.981,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.3946,
+       "ln_z_used": -42.3946,
+       "ess": 14.0223,
+       "largest": 0.123535,
+       "finite": 196
+      },
+      "PEB": {
+       "ln_z": -135.642,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -347.481,
+       "ln_z_used": -356.42,
+       "ess": 1.2357,
+       "largest": 0.89323,
+       "finite": 3
+      },
+      "STP": {
+       "ln_z": -46.9817,
+       "ln_z_used": -46.9817,
+       "ess": 2.0793,
+       "largest": 0.624059,
+       "finite": 32
+      },
+      "SEB": {
+       "ln_z": -53.5797,
+       "ln_z_used": -53.5797,
+       "ess": 1.05394,
+       "largest": 0.973719,
+       "finite": 3
+      },
+      "SEBx2P": {
+       "ln_z": -198.989,
+       "ln_z_used": -198.989,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      },
+      "DTP": {
+       "ln_z": -44.0369,
+       "ln_z_used": -44.0369,
+       "ess": 11.1308,
+       "largest": 0.122979,
+       "finite": 215
+      },
+      "DEB": {
+       "ln_z": -785.981,
+       "ln_z_used": -785.981,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -178.577,
+       "ln_z_used": -178.577,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -112.816,
+       "ln_z_used": -112.816,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -373.0,
+       "ln_z_used": -373.0,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -217.382,
+       "ln_z_used": -217.382,
+       "ess": 1.01121,
+       "largest": 0.994426,
+       "finite": 6
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 119,
+     "ln_evidence": -39.9689,
+     "ln_evidence_plain": -39.9689,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.1113,
+       "ln_z_used": -40.1113,
+       "ess": 10.3982,
+       "largest": 0.183524,
+       "finite": 212
+      },
+      "EB": {
+       "ln_z": -1219.59,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -266.221,
+       "ln_z_used": -275.16,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.0918,
+       "ln_z_used": -42.0918,
+       "ess": 7.76671,
+       "largest": 0.256896,
+       "finite": 210
+      },
+      "PEB": {
+       "ln_z": -117.205,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "PEBx2P": {
+       "ln_z": -231.348,
+       "ln_z_used": -240.287,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "STP": {
+       "ln_z": -45.8248,
+       "ln_z_used": -45.8248,
+       "ess": 1.43354,
+       "largest": 0.826614,
+       "finite": 31
+      },
+      "SEB": {
+       "ln_z": -70.2238,
+       "ln_z_used": -70.2238,
+       "ess": 1.00016,
+       "largest": 0.999921,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -238.268,
+       "ln_z_used": -238.268,
+       "ess": 1.0001,
+       "largest": 0.999951,
+       "finite": 11
+      },
+      "DTP": {
+       "ln_z": -44.5574,
+       "ln_z_used": -44.5574,
+       "ess": 5.52201,
+       "largest": 0.29164,
+       "finite": 218
+      },
+      "DEB": {
+       "ln_z": -705.13,
+       "ln_z_used": -705.13,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -305.09,
+       "ln_z_used": -305.09,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BTP": {
+       "ln_z": -666.64,
+       "ln_z_used": -666.64,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -343.708,
+       "ln_z_used": -343.708,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -218.241,
+       "ln_z_used": -218.241,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      }
+     },
+     "rivals": {}
+    },
+    {
+     "seed": 120,
+     "ln_evidence": -40.3941,
+     "ln_evidence_plain": -40.3941,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.4987,
+       "ln_z_used": -40.4987,
+       "ess": 11.3615,
+       "largest": 0.178342,
+       "finite": 204
+      },
+      "EB": {
+       "ln_z": -1586.9,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "EBx2P": {
+       "ln_z": -198.326,
+       "ln_z_used": -207.266,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.8691,
+       "ln_z_used": -42.8691,
+       "ess": 10.7211,
+       "largest": 0.186651,
+       "finite": 191
+      },
+      "PEB": {
+       "ln_z": -189.568,
+       "ln_z_used": null,
+       "ess": 1.00584,
+       "largest": 0.997086,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -280.708,
+       "ln_z_used": -289.648,
+       "ess": 1.02064,
+       "largest": 0.989784,
+       "finite": 2
+      },
+      "STP": {
+       "ln_z": -49.7477,
+       "ln_z_used": -49.7477,
+       "ess": 2.82839,
+       "largest": 0.459799,
+       "finite": 40
+      },
+      "SEB": {
+       "ln_z": -66.2953,
+       "ln_z_used": -66.2953,
+       "ess": 1.00001,
+       "largest": 0.999997,
+       "finite": 5
+      },
+      "SEBx2P": {
+       "ln_z": -200.546,
+       "ln_z_used": -200.546,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DTP": {
+       "ln_z": -44.5913,
+       "ln_z_used": -44.5913,
+       "ess": 7.53951,
+       "largest": 0.279343,
+       "finite": 205
+      },
+      "DEB": {
+       "ln_z": -319.814,
+       "ln_z_used": -319.814,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -200.904,
+       "ln_z_used": -200.904,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -544.32,
+       "ln_z_used": -544.32,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -379.356,
+       "ln_z_used": -379.356,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -207.301,
+       "ln_z_used": -207.301,
+       "ess": 1.00004,
+       "largest": 0.999978,
+       "finite": 5
+      }
+     },
+     "rivals": {}
+    }
+   ]
+  },
+  "all_neighbours_left_in": {
+   "ln_evidence": -40.0588,
+   "ln_evidence_plain": -40.0588,
+   "scenarios": {
+    "TP": {
+     "ln_z_mean": -40.1698,
+     "ln_z_used_mean": -40.1698,
+     "n_finite": 4,
+     "ess_median": 8.90697,
+     "ess_min": 6.82228,
+     "largest_draw_median": 0.188843,
+     "largest_draw_max": 0.247062
+    },
+    "EB": {
+     "ln_z_mean": -936.32,
+     "ln_z_used_mean": null,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "EBx2P": {
+     "ln_z_mean": -196.34,
+     "ln_z_used_mean": -205.279,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "PTP": {
+     "ln_z_mean": -42.6661,
+     "ln_z_used_mean": -42.6661,
+     "n_finite": 4,
+     "ess_median": 8.39287,
+     "ess_min": 4.8847,
+     "largest_draw_median": 0.242073,
+     "largest_draw_max": 0.385091
+    },
+    "PEB": {
+     "ln_z_mean": -180.458,
+     "ln_z_used_mean": null,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "PEBx2P": {
+     "ln_z_mean": -262.359,
+     "ln_z_used_mean": -271.298,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "STP": {
+     "ln_z_mean": -46.3324,
+     "ln_z_used_mean": -46.3324,
+     "n_finite": 4,
+     "ess_median": 2.49155,
+     "ess_min": 1.88438,
+     "largest_draw_median": 0.47289,
+     "largest_draw_max": 0.720345
+    },
+    "SEB": {
+     "ln_z_mean": -62.3918,
+     "ln_z_used_mean": -62.3918,
+     "n_finite": 4,
+     "ess_median": 1.00001,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.999993,
+     "largest_draw_max": 1.0
+    },
+    "SEBx2P": {
+     "ln_z_mean": -204.354,
+     "ln_z_used_mean": -204.354,
+     "n_finite": 4,
+     "ess_median": 1.01361,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.993296,
+     "largest_draw_max": 1.0
+    },
+    "DTP": {
+     "ln_z_mean": -44.2249,
+     "ln_z_used_mean": -44.2249,
+     "n_finite": 4,
+     "ess_median": 8.99739,
+     "ess_min": 7.33595,
+     "largest_draw_median": 0.206358,
+     "largest_draw_max": 0.23096
+    },
+    "DEB": {
+     "ln_z_mean": -510.84,
+     "ln_z_used_mean": -510.84,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "DEBx2P": {
+     "ln_z_mean": -312.966,
+     "ln_z_used_mean": -312.966,
+     "n_finite": 4,
+     "ess_median": 1.0002,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.999898,
+     "largest_draw_max": 1.0
+    },
+    "BTP": {
+     "ln_z_mean": -129.628,
+     "ln_z_used_mean": -129.628,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "BEB": {
+     "ln_z_mean": -467.018,
+     "ln_z_used_mean": -467.018,
+     "n_finite": 4,
+     "ess_median": 1.0,
+     "ess_min": 1.0,
+     "largest_draw_median": 1.0,
+     "largest_draw_max": 1.0
+    },
+    "BEBx2P": {
+     "ln_z_mean": -220.727,
+     "ln_z_used_mean": -220.727,
+     "n_finite": 4,
+     "ess_median": 1.34184,
+     "ess_min": 1.0,
+     "largest_draw_median": 0.857133,
+     "largest_draw_max": 1.0
+    }
+   },
+   "rivals": [
+    {
+     "id": "397763970",
+     "share": 0.0190456,
+     "needs": 0.263997,
+     "blank": false,
+     "nfpp": 1.36946e-74,
+     "nfpp_plain": 2.76399e-76,
+     "share_of_nfpp": 1.0,
+     "ln_w_mean": -210.192,
+     "ln_w_plain_mean": -214.094,
+     "ln_w_raw_mean": -214.094,
+     "ln_odds_vs_tp_mean": -170.022,
+     "n_finite": 4,
+     "scenarios": {
+      "NTP": {
+       "ln_z_mean": -2860.43,
+       "ln_z_used_mean": -2856.52,
+       "n_finite": 4,
+       "ess_median": 1.07365,
+       "ess_min": 1.00137,
+       "largest_draw_median": 0.964776,
+       "largest_draw_max": 0.999316
+      },
+      "NEB": {
+       "ln_z_mean": -803.484,
+       "ln_z_used_mean": -799.582,
+       "n_finite": 4,
+       "ess_median": 1.00046,
+       "ess_min": 1.0,
+       "largest_draw_median": 0.999772,
+       "largest_draw_max": 1.0
+      },
+      "NEBx2P": {
+       "ln_z_mean": -214.094,
+       "ln_z_used_mean": -210.192,
+       "n_finite": 4,
+       "ess_median": 24.7489,
+       "ess_min": 20.624,
+       "largest_draw_median": 0.0940562,
+       "largest_draw_max": 0.103476
+      }
+     }
+    },
+    {
+     "id": "397763997",
+     "share": 0.00659134,
+     "needs": 0.762814,
+     "blank": false,
+     "nfpp": 0.0,
+     "nfpp_plain": 0.0,
+     "share_of_nfpp": 0.0,
+     "ln_w_mean": null,
+     "ln_w_plain_mean": null,
+     "ln_w_raw_mean": null,
+     "ln_odds_vs_tp_mean": null,
+     "n_finite": 0,
+     "scenarios": {
+      "NTP": {
+       "ln_z_mean": null,
+       "ln_z_used_mean": null,
+       "n_finite": 0
+      },
+      "NEB": {
+       "ln_z_mean": null,
+       "ln_z_used_mean": null,
+       "n_finite": 0
+      },
+      "NEBx2P": {
+       "ln_z_mean": null,
+       "ln_z_used_mean": null,
+       "n_finite": 0
+      }
+     }
+    }
+   ],
+   "trials": [
+    {
+     "seed": 101,
+     "ln_evidence": -40.2182,
+     "ln_evidence_plain": -40.2182,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.3962,
+       "ln_z_used": -40.3962,
+       "ess": 6.82228,
+       "largest": 0.247062,
+       "finite": 204
+      },
+      "EB": {
+       "ln_z": -755.65,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -194.896,
+       "ln_z_used": -203.835,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.1419,
+       "ln_z_used": -42.1419,
+       "ess": 8.65849,
+       "largest": 0.221909,
+       "finite": 221
+      },
+      "PEB": {
+       "ln_z": -186.766,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PEBx2P": {
+       "ln_z": -335.646,
+       "ln_z_used": -344.585,
+       "ess": 1.00001,
+       "largest": 0.999995,
+       "finite": 2
+      },
+      "STP": {
+       "ln_z": -46.8961,
+       "ln_z_used": -46.8961,
+       "ess": 2.42598,
+       "largest": 0.474266,
+       "finite": 27
+      },
+      "SEB": {
+       "ln_z": -52.2055,
+       "ln_z_used": -52.2055,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 3
+      },
+      "SEBx2P": {
+       "ln_z": -180.491,
+       "ln_z_used": -180.491,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 4
+      },
+      "DTP": {
+       "ln_z": -44.3695,
+       "ln_z_used": -44.3695,
+       "ess": 9.15076,
+       "largest": 0.201607,
+       "finite": 203
+      },
+      "DEB": {
+       "ln_z": -402.796,
+       "ln_z_used": -402.796,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -319.397,
+       "ln_z_used": -319.397,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "BTP": {
+       "ln_z": -111.436,
+       "ln_z_used": -111.436,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -481.135,
+       "ln_z_used": -481.135,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -248.024,
+       "ln_z_used": -248.024,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      }
+     },
+     "rivals": {
+      "397763970": {
+       "share": 0.0190456,
+       "nfpp": 1.45569e-74,
+       "nfpp_plain": 2.93804e-76,
+       "ln_w": -210.234,
+       "ln_w_plain": -214.137,
+       "ln_w_raw": -214.137,
+       "ln_odds_vs_tp": -169.838,
+       "scenarios": {
+        "NTP": {
+         "ln_z": -2859.38,
+         "ln_z_used": -2855.48,
+         "ess": 1.04419,
+         "largest": 0.978403,
+         "finite": 28
+        },
+        "NEB": {
+         "ln_z": -787.523,
+         "ln_z_used": -783.62,
+         "ess": 1.1042,
+         "largest": 0.95035,
+         "finite": 4
+        },
+        "NEBx2P": {
+         "ln_z": -214.137,
+         "ln_z_used": -210.234,
+         "ess": 20.624,
+         "largest": 0.0995002,
+         "finite": 1635
+        }
+       }
+      },
+      "397763997": {
+       "share": 0.00659134,
+       "nfpp": 0.0,
+       "nfpp_plain": 0.0,
+       "ln_w": null,
+       "ln_w_plain": null,
+       "ln_w_raw": null,
+       "ln_odds_vs_tp": null,
+       "scenarios": {
+        "NTP": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEB": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEBx2P": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        }
+       }
+      }
+     }
+    },
+    {
+     "seed": 102,
+     "ln_evidence": -40.1437,
+     "ln_evidence_plain": -40.1437,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.2528,
+       "ln_z_used": -40.2528,
+       "ess": 9.41482,
+       "largest": 0.182101,
+       "finite": 208
+      },
+      "EB": {
+       "ln_z": -362.134,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -195.173,
+       "ln_z_used": -204.112,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.8057,
+       "ln_z_used": -42.8057,
+       "ess": 4.8847,
+       "largest": 0.385091,
+       "finite": 209
+      },
+      "PEB": {
+       "ln_z": -187.291,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 6
+      },
+      "PEBx2P": {
+       "ln_z": -236.007,
+       "ln_z_used": -244.947,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -45.3476,
+       "ln_z_used": -45.3476,
+       "ess": 2.55713,
+       "largest": 0.471515,
+       "finite": 30
+      },
+      "SEB": {
+       "ln_z": -59.3373,
+       "ln_z_used": -59.3373,
+       "ess": 1.00003,
+       "largest": 0.999987,
+       "finite": 2
+      },
+      "SEBx2P": {
+       "ln_z": -217.324,
+       "ln_z_used": -217.324,
+       "ess": 1.49664,
+       "largest": 0.79018,
+       "finite": 5
+      },
+      "DTP": {
+       "ln_z": -43.7168,
+       "ln_z_used": -43.7168,
+       "ess": 14.6904,
+       "largest": 0.101584,
+       "finite": 192
+      },
+      "DEB": {
+       "ln_z": -351.572,
+       "ln_z_used": -351.572,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -291.425,
+       "ln_z_used": -291.425,
+       "ess": 1.00041,
+       "largest": 0.999795,
+       "finite": 3
+      },
+      "BTP": {
+       "ln_z": -103.381,
+       "ln_z_used": -103.381,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -430.366,
+       "ln_z_used": -430.366,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -209.005,
+       "ln_z_used": -209.005,
+       "ess": 1.02779,
+       "largest": 0.986331,
+       "finite": 11
+      }
+     },
+     "rivals": {
+      "397763970": {
+       "share": 0.0190456,
+       "nfpp": 1.87488e-74,
+       "nfpp_plain": 3.78409e-76,
+       "ln_w": -209.906,
+       "ln_w_plain": -213.809,
+       "ln_w_raw": -213.809,
+       "ln_odds_vs_tp": -169.654,
+       "scenarios": {
+        "NTP": {
+         "ln_z": -2866.41,
+         "ln_z_used": -2862.51,
+         "ess": 1.10311,
+         "largest": 0.951149,
+         "finite": 24
+        },
+        "NEB": {
+         "ln_z": -800.447,
+         "ln_z_used": -796.544,
+         "ess": 1.00016,
+         "largest": 0.999919,
+         "finite": 4
+        },
+        "NEBx2P": {
+         "ln_z": -213.809,
+         "ln_z_used": -209.906,
+         "ess": 28.4244,
+         "largest": 0.0886121,
+         "finite": 1629
+        }
+       }
+      },
+      "397763997": {
+       "share": 0.00659134,
+       "nfpp": 0.0,
+       "nfpp_plain": 0.0,
+       "ln_w": null,
+       "ln_w_plain": null,
+       "ln_w_raw": null,
+       "ln_odds_vs_tp": null,
+       "scenarios": {
+        "NTP": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEB": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEBx2P": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        }
+       }
+      }
+     }
+    },
+    {
+     "seed": 103,
+     "ln_evidence": -39.8557,
+     "ln_evidence_plain": -39.8557,
+     "scenarios": {
+      "TP": {
+       "ln_z": -39.9084,
+       "ln_z_used": -39.9084,
+       "ess": 12.405,
+       "largest": 0.144178,
+       "finite": 192
+      },
+      "EB": {
+       "ln_z": -1417.85,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -217.739,
+       "ln_z_used": -226.679,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 2
+      },
+      "PTP": {
+       "ln_z": -43.239,
+       "ln_z_used": -43.239,
+       "ess": 8.12726,
+       "largest": 0.262236,
+       "finite": 222
+      },
+      "PEB": {
+       "ln_z": -117.695,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PEBx2P": {
+       "ln_z": -249.941,
+       "ln_z_used": -258.881,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -44.7634,
+       "ln_z_used": -44.7634,
+       "ess": 3.97318,
+       "largest": 0.33673,
+       "finite": 38
+      },
+      "SEB": {
+       "ln_z": -67.2334,
+       "ln_z_used": -67.2334,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "SEBx2P": {
+       "ln_z": -208.146,
+       "ln_z_used": -208.146,
+       "ess": 1.02703,
+       "largest": 0.986681,
+       "finite": 5
+      },
+      "DTP": {
+       "ln_z": -44.4665,
+       "ln_z_used": -44.4665,
+       "ess": 7.33595,
+       "largest": 0.23096,
+       "finite": 219
+      },
+      "DEB": {
+       "ln_z": -797.14,
+       "ln_z_used": -797.14,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -362.383,
+       "ln_z_used": -362.383,
+       "ess": 1.00342,
+       "largest": 0.998293,
+       "finite": 4
+      },
+      "BTP": {
+       "ln_z": -156.787,
+       "ln_z_used": -156.787,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -604.745,
+       "ln_z_used": -604.745,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -207.816,
+       "ln_z_used": -207.816,
+       "ess": 1.65918,
+       "largest": 0.726613,
+       "finite": 6
+      }
+     },
+     "rivals": {
+      "397763970": {
+       "share": 0.0190456,
+       "nfpp": 7.24639e-75,
+       "nfpp_plain": 1.46254e-76,
+       "ln_w": -210.569,
+       "ln_w_plain": -214.472,
+       "ln_w_raw": -214.472,
+       "ln_odds_vs_tp": -170.661,
+       "scenarios": {
+        "NTP": {
+         "ln_z": -2856.19,
+         "ln_z_used": -2852.28,
+         "ess": 1.00137,
+         "largest": 0.999316,
+         "finite": 16
+        },
+        "NEB": {
+         "ln_z": -827.863,
+         "ln_z_used": -823.96,
+         "ess": 1.0,
+         "largest": 1.0,
+         "finite": 5
+        },
+        "NEBx2P": {
+         "ln_z": -214.472,
+         "ln_z_used": -210.569,
+         "ess": 31.3373,
+         "largest": 0.0714922,
+         "finite": 1602
+        }
+       }
+      },
+      "397763997": {
+       "share": 0.00659134,
+       "nfpp": 0.0,
+       "nfpp_plain": 0.0,
+       "ln_w": null,
+       "ln_w_plain": null,
+       "ln_w_raw": null,
+       "ln_odds_vs_tp": null,
+       "scenarios": {
+        "NTP": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEB": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEBx2P": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        }
+       }
+      }
+     }
+    },
+    {
+     "seed": 104,
+     "ln_evidence": -40.0178,
+     "ln_evidence_plain": -40.0178,
+     "scenarios": {
+      "TP": {
+       "ln_z": -40.1219,
+       "ln_z_used": -40.1219,
+       "ess": 8.39913,
+       "largest": 0.195585,
+       "finite": 215
+      },
+      "EB": {
+       "ln_z": -1209.64,
+       "ln_z_used": null,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "EBx2P": {
+       "ln_z": -177.551,
+       "ln_z_used": -186.49,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "PTP": {
+       "ln_z": -42.4779,
+       "ln_z_used": -42.4779,
+       "ess": 10.2648,
+       "largest": 0.205037,
+       "finite": 212
+      },
+      "PEB": {
+       "ln_z": -230.08,
+       "ln_z_used": null,
+       "ess": 1.00011,
+       "largest": 0.999947,
+       "finite": 6
+      },
+      "PEBx2P": {
+       "ln_z": -227.841,
+       "ln_z_used": -236.78,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "STP": {
+       "ln_z": -48.3223,
+       "ln_z_used": -48.3223,
+       "ess": 1.88438,
+       "largest": 0.720345,
+       "finite": 39
+      },
+      "SEB": {
+       "ln_z": -70.791,
+       "ln_z_used": -70.791,
+       "ess": 1.00005,
+       "largest": 0.999973,
+       "finite": 4
+      },
+      "SEBx2P": {
+       "ln_z": -211.456,
+       "ln_z_used": -211.456,
+       "ess": 1.00018,
+       "largest": 0.999911,
+       "finite": 3
+      },
+      "DTP": {
+       "ln_z": -44.3466,
+       "ln_z_used": -44.3466,
+       "ess": 8.84403,
+       "largest": 0.211109,
+       "finite": 195
+      },
+      "DEB": {
+       "ln_z": -491.853,
+       "ln_z_used": -491.853,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "DEBx2P": {
+       "ln_z": -278.658,
+       "ln_z_used": -278.658,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BTP": {
+       "ln_z": -146.907,
+       "ln_z_used": -146.907,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEB": {
+       "ln_z": -351.828,
+       "ln_z_used": -351.828,
+       "ess": 1.0,
+       "largest": 1.0,
+       "finite": 1
+      },
+      "BEBx2P": {
+       "ln_z": -218.061,
+       "ln_z_used": -218.061,
+       "ess": 1.65588,
+       "largest": 0.727934,
+       "finite": 3
+      }
+     },
+     "rivals": {
+      "397763970": {
+       "share": 0.0190456,
+       "nfpp": 1.42263e-74,
+       "nfpp_plain": 2.87131e-76,
+       "ln_w": -210.057,
+       "ln_w_plain": -213.959,
+       "ln_w_raw": -213.959,
+       "ln_odds_vs_tp": -169.935,
+       "scenarios": {
+        "NTP": {
+         "ln_z": -2859.73,
+         "ln_z_used": -2855.82,
+         "ess": 1.92104,
+         "largest": 0.663185,
+         "finite": 23
+        },
+        "NEB": {
+         "ln_z": -798.106,
+         "ln_z_used": -794.203,
+         "ess": 1.00075,
+         "largest": 0.999625,
+         "finite": 3
+        },
+        "NEBx2P": {
+         "ln_z": -213.959,
+         "ln_z_used": -210.057,
+         "ess": 21.0734,
+         "largest": 0.103476,
+         "finite": 1560
+        }
+       }
+      },
+      "397763997": {
+       "share": 0.00659134,
+       "nfpp": 0.0,
+       "nfpp_plain": 0.0,
+       "ln_w": null,
+       "ln_w_plain": null,
+       "ln_w_raw": null,
+       "ln_odds_vs_tp": null,
+       "scenarios": {
+        "NTP": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEB": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        },
+        "NEBx2P": {
+         "ln_z": null,
+         "ln_z_used": null,
+         "ess": 0.0,
+         "largest": 0.0,
+         "finite": 0
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "light_curve": {
+  "days": [
+   -0.184454,
+   -0.178164,
+   -0.171891,
+   -0.165589,
+   -0.159362,
+   -0.153142,
+   -0.146857,
+   -0.140512,
+   -0.134206,
+   -0.127946,
+   -0.121728,
+   -0.115551,
+   -0.109322,
+   -0.103095,
+   -0.09688,
+   -0.0906085,
+   -0.0843416,
+   -0.078059,
+   -0.0717483,
+   -0.0655247,
+   -0.0591911,
+   -0.0527889,
+   -0.0464917,
+   -0.0402272,
+   -0.0339565,
+   -0.0276799,
+   -0.0214423,
+   -0.015178,
+   -0.00899072,
+   -0.00281192,
+   0.00343479,
+   0.00969423,
+   0.0158831,
+   0.0220945,
+   0.0283995,
+   0.0346159,
+   0.0407829,
+   0.0470271,
+   0.0532808,
+   0.0595279,
+   0.0657528,
+   0.0719494,
+   0.0781781,
+   0.0843905,
+   0.0906002,
+   0.0968979,
+   0.103137,
+   0.109325,
+   0.115525,
+   0.121739,
+   0.127941,
+   0.134115,
+   0.140318,
+   0.14656,
+   0.152769,
+   0.158978,
+   0.165152,
+   0.171363,
+   0.177688,
+   0.184153
+  ],
+  "flux_minus_one_ppm": [
+   -369.17,
+   -7.81704,
+   -277.388,
+   -555.748,
+   -342.39,
+   -266.804,
+   559.119,
+   -170.019,
+   -429.611,
+   267.362,
+   -64.2146,
+   617.836,
+   -168.566,
+   141.528,
+   117.265,
+   359.898,
+   61.2604,
+   -458.935,
+   -2062.56,
+   -4047.33,
+   -4648.98,
+   -4779.6,
+   -4683.74,
+   -5579.69,
+   -5196.13,
+   -4919.06,
+   -4890.17,
+   -5516.6,
+   -5619.94,
+   -5385.84,
+   -5487.41,
+   -4652.06,
+   -6149.84,
+   -5138.75,
+   -5166.81,
+   -5115.95,
+   -4953.74,
+   -4503.73,
+   -4549.28,
+   -4319.73,
+   -4167.91,
+   -1936.22,
+   -89.4265,
+   -3.81602,
+   -463.995,
+   -7.25375,
+   -33.5131,
+   109.096,
+   -563.118,
+   112.227,
+   -54.0592,
+   -77.6353,
+   -227.719,
+   288.178,
+   -120.338,
+   -406.085,
+   -110.675,
+   43.0932,
+   573.749,
+   -1.02678
+  ]
+ }
+}
