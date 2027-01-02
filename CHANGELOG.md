@@ -10,7 +10,7 @@ Programs: [a14ff68b79a1](programs/a14ff68b79a1/README.md).
 
 ## Batch 18 (2027-01-02)
 
-[15 planets](batches/batch-018/README.md) around 15 stars added.
+[15 planets](batches/batch-018/README.md) around 15 stars added. DOI [10.5281/zenodo.25897679](https://doi.org/10.5281/zenodo.25897679).
 
 **Letters and remarks**
 

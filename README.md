@@ -48,7 +48,7 @@ Planets above 8 Earth radii also passed a mass test: Gaia velocities keep each o
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-018](batches/batch-018/README.md) | 2027-01-02 | 15 | not yet |
+| [batch-018](batches/batch-018/README.md) | 2027-01-02 | 15 | [10.5281/zenodo.25897679](https://doi.org/10.5281/zenodo.25897679) |
 | [batch-017](batches/batch-017/README.md) | 2027-01-02 | 21 | [10.5281/zenodo.25892169](https://doi.org/10.5281/zenodo.25892169) |
 | [batch-016](batches/batch-016/README.md) | 2027-01-02 | 23 | [10.5281/zenodo.25893923](https://doi.org/10.5281/zenodo.25893923) |
 | [batch-015](batches/batch-015/README.md) | 2027-01-01 | 32 | [10.5281/zenodo.25872728](https://doi.org/10.5281/zenodo.25872728) |
@@ -123,4 +123,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 18.0.0, updated 2027-01-02: updated the program and this page. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 18.0.0, updated 2027-01-02: recorded DOI 10.5281/zenodo.25897679 for batch-018. Earlier versions remain in [log.jsonl](log.jsonl).
