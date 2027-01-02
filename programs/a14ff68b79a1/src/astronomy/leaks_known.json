@@ -1,0 +1,57 @@
+{
+ "what_this_is": "Lines of our own programs and tests that look like a leak and are none, each read by hand with file and reason. A line is known by its file, its checksum (leaks.mark), and a non-empty reason. Whoever changes such a line reads it again: python3 leaks.py FOLDER --known.",
+ "lines": {
+  "src/astronomy/afar.py": {
+   "722e5d6e57cad4ea895f7d00f162f6d9": "CLI usage example placeholder IPv4 address"
+  },
+  "src/astronomy/draft.py": {
+   "824602fd5412d9d4ac7f13319630ab36": "Regex stripping local home-directory paths from draft outputs"
+  },
+  "src/astronomy/leaks.py": {
+   "2befb1f2873256be1ea4704fc1d10926": "Leak-scanner lowercase prefilter token list",
+   "a7a0068d23fc7d16b248d4200bb4a0a6": "Regex matching project-internal secret environment variable names",
+   "df61fac5d35288c2e3910185eeb44ae4": "pattern definition in leaks.py itself",
+   "f50c9a17a8ba47cc6651faa035e2254d": "pattern definition in leaks.py itself"
+  },
+  "src/astronomy/own.py": {
+   "7f5032a21877503eb80ca9430603f4ec": "Settings field descriptions naming Zenodo draft and publish key files"
+  },
+  "src/astronomy/python-fpp.txt": {
+   "bdb9a00fe999b319e299748d32ecff56": "Pinned pyerfa package four-part version string"
+  },
+  "src/astronomy/python-measure.txt": {
+   "bdb9a00fe999b319e299748d32ecff56": "Pinned pyerfa package four-part version string"
+  },
+  "src/astronomy/replay.py": {
+   "39ea863223bbcba0675f76dbaa1dadad": "Regex pattern detecting local home paths in replay check",
+   "90bcdc25d1d68a4b3dc8f677c4f9528c": "Regex pattern detecting internal review tags in replay check"
+  },
+  "src/astronomy/zenodo.py": {
+   "678469d8e76a0b59dcb1d08a838c8344": "Config key names pointing to Zenodo draft and publish key files"
+  },
+  "tests/test_draft.py": {
+   "116ed1da4b40e885fe7133042b0db8ed": "Synthetic email and path redaction unit test fixture",
+   "a2153e8ce234148286d30b296c968ab5": "Synthetic email redaction unit test fixture"
+  },
+  "tests/test_findings.py": {
+   "19c481e22754f8aa19c46821842c5e41": "Unit test setting synthetic Zenodo key file path"
+  },
+  "tests/test_replay.py": {
+   "a5b6697c8d6893895144677ebba1eefe": "Synthetic path leak unit test assertion string",
+   "cd1ece04ec1f8f158df5db8e8608f58b": "Synthetic path leak unit test fixture"
+  },
+  "tests/test_rules.py": {
+   "cb234409a31c195854abc0109f65538d": "Synthetic path and email unit test fixture"
+  },
+  "tests/test_release_1_0.py": {
+   "13b63383951482e600d454e626b374f6": "test fixture verifying leaks.py catches internal machine names",
+   "6164b3b453a41e35f033521101cb82b7": "test fixture verifying leaks.py catches internal machine names",
+   "533ecba4a37e6fb05d74a4774cb54832": "test fixture verifying leaks.py catches internal machine names",
+   "c04c8b00e1f1e3de0175b39b49776307": "test fixture verifying leaks.py catches internal machine names",
+   "f13e0941d69d72caff20e80476b11556": "test fixture verifying leaks.py catches internal machine names"
+  },
+  "src/astronomy/repos_created.csv": {
+   "d649fa7624ed784e0f570cec1e5bcf7f": "the public name of a repository of somebody else, whose first letters are only alike"
+  }
+ }
+}

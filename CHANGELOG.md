@@ -4,6 +4,10 @@ Newest first. Withdrawn planets and changed verdicts stand on top of each batch.
 
 For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/turnstone-exoplanet-catalog/releases). The full record with checksums is [log.jsonl](log.jsonl).
 
+## Since the last batch (2027-01-02)
+
+Programs: [a14ff68b79a1](programs/a14ff68b79a1/README.md).
+
 ## Batch 18 (2027-01-02)
 
 [15 planets](batches/batch-018/README.md) around 15 stars added.

@@ -93,13 +93,13 @@ For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lis
 
 ## The software
 
-Turnstone starts from the name of a star. It fetches the public data, measures the transits, looks at the neighbouring stars, works out the chance of another cause with TRICERATOPS and Gaia limits, and decides by fixed rules. The program is open: [programs/4a8a563e39dd](programs/4a8a563e39dd/README.md) is the version that checks this catalog. In file names and commands it still has its working name, `autolab`.
+Turnstone starts from the name of a star. It fetches the public data, measures the transits, looks at the neighbouring stars, works out the chance of another cause with TRICERATOPS and Gaia limits, and decides by fixed rules. The program is open: [programs/a14ff68b79a1](programs/a14ff68b79a1/README.md) is the version that checks this catalog. In file names and commands it still has its working name, `autolab`.
 
 ## How to check
 
-Run [again.py](programs/4a8a563e39dd/src/astronomy/again.py) (`python3 programs/4a8a563e39dd/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
-Run [findings.py](programs/4a8a563e39dd/src/astronomy/findings.py) (`python3 programs/4a8a563e39dd/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
-Run [twice](programs/4a8a563e39dd/tools/twice) (`python3 programs/4a8a563e39dd/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/4a8a563e39dd/README.md) lists dependencies).
+Run [again.py](programs/a14ff68b79a1/src/astronomy/again.py) (`python3 programs/a14ff68b79a1/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
+Run [findings.py](programs/a14ff68b79a1/src/astronomy/findings.py) (`python3 programs/a14ff68b79a1/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
+Run [twice](programs/a14ff68b79a1/tools/twice) (`python3 programs/a14ff68b79a1/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/a14ff68b79a1/README.md) lists dependencies).
 
 [checks/half_orbit.csv](checks/half_orbit.csv) gives the half-orbit check (form MB) for earlier signals of the Transiting Exoplanet Survey Satellite (TESS). Depth and error are in parts per million.
 
@@ -112,14 +112,14 @@ Measured calibrations and blind tests with planted planets are in [laws/](laws/R
 Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)), “Turnstone Exoplanet Catalog: statistically validated planets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/turnstone-exoplanet-catalog. Each batch has its own Zenodo DOI in the table above.
 The transit signals were found by the TESS, Kepler and K2 projects and by the discoverers named in each star folder; please cite them as well.
 Gaia data come from the European Space Agency (ESA) Gaia Data Processing and Analysis Consortium (DPAC).
-Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/4a8a563e39dd/LICENSE) and [NOTICE.md](programs/4a8a563e39dd/NOTICE.md)).
+Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/a14ff68b79a1/LICENSE) and [NOTICE.md](programs/a14ff68b79a1/NOTICE.md)).
 
 ## Use of AI
 
 Claude (Anthropic), Gemini (Google) and Codex (OpenAI) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [basis.json](programs/4a8a563e39dd/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [basis.json](programs/a14ff68b79a1/src/astronomy/basis.json).
 
 Written in the format that Askully suggests (askully.org).
 
-Version 18.0.0, updated 2027-01-02: froze batch-018 (15 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 18.0.0, updated 2027-01-02: updated the program and this page. Earlier versions remain in [log.jsonl](log.jsonl).
