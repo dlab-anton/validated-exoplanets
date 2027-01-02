@@ -8,6 +8,8 @@ The turnstone is a shorebird that turns over stones to find what lies beneath. T
 
 ![Catalog overview: all validated planets](overview.svg)
 
+For scale: on 2 January 2027, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 891 planets here are not among them; their number equals 13.7 % of that total.
+
 ## At a glance
 
 | Item | Value |
