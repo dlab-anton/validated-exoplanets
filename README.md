@@ -10,12 +10,13 @@ Each planet has its own page with the light curve, the test results and credit t
 
 ![Catalog overview: all validated planets](overview.svg)
 
+For scale: on 2 January 2027, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 906 planets here are not among them; their number equals 14.0 % of that total.
+
 ## At a glance
 
 | Item | Value |
 |---|---|
 | Validated planets | 906 around 815 stars |
-| For scale | equal to 14.0 % of the 6,488 planets in the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) on 2 January 2027; none of these 906 is in that list |
 | Periods | 0.53032 to 355.85498 days |
 | Radii | 0.70 to 17.17 Earth radii |
 | Interactive table | [planets.html](planets.html) (searchable by planet and star name) |
