@@ -10,7 +10,7 @@ For the exact change of one star, open its folder and click History. Each batch 
 
 - 2027-01-02, batch-016: remark, Zenodo version 1.0.1 (10.5281/zenodo.25893923) is easier to read: seven paragraphs of the same form became one table. No number, planet or credit changed
 
-Programs: [4f5cb863919b](programs/4f5cb863919b/README.md).
+Programs: [4f5cb863919b](programs/4f5cb863919b/README.md), [4a8a563e39dd](programs/4a8a563e39dd/README.md).
 
 ## Batch 17 (2027-01-02)
 
