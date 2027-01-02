@@ -61,7 +61,15 @@ For scale: on 2 January 2027, the [NASA Exoplanet Archive](https://exoplanetarch
 
 </details>
 
-Planets above 8 Earth radii also passed a mass test: Gaia velocities keep each of them below 30 Jupiter masses, the NASA Exoplanet Archive's limit for planets. Each planet's page gives its own limit.
+| Gaia mass limits |
+|---|
+| TIC 405253778.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 13.76 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 5.39e-11. |
+| TOI-3214.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 20.14 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 4.89e-08. |
+| TOI-3939.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 29.09 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 1.2e-05. |
+| TOI-6120.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 16.68 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 5.2e-13. |
+| TOI-6154.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 29.11 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 0.0005. |
+| TOI-6197.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 26.63 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 8.74e-06. |
+| TOI-6306.01. Because giant planets, brown dwarfs, and small stars overlap in size above 8 Earth radii, transit odds alone cannot separate them. Using Gaia DR4 epoch radial velocities on a circular orbit (with host-star mass at +1σ), I place a 3σ upper mass limit below 30 Jupiter masses, within the NASA Exoplanet Archive planetary ceiling, though above the 13 Jupiter-mass IAU deuterium-burning boundary, and report the residual probability of a heavier or eccentric companion. The limit is 28.24 Jupiter masses. Including eccentric orbits, the probability of at least 30 Jupiter masses is 0.000141. |
 
 ## All batches
 
@@ -113,9 +121,9 @@ For programs, [planets_1.csv](planets_1.csv), [planets_2.csv](planets_2.csv) lis
 
 ## How to check
 
-Run [again.py](programs/4209a4bd0966/src/astronomy/again.py) (`python3 programs/4209a4bd0966/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
-Run [findings.py](programs/4209a4bd0966/src/astronomy/findings.py) (`python3 programs/4209a4bd0966/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
-Run [twice](programs/4209a4bd0966/tools/twice) (`python3 programs/4209a4bd0966/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/4209a4bd0966/README.md) lists dependencies).
+Run [again.py](programs/ce31ddf8fef5/src/astronomy/again.py) (`python3 programs/ce31ddf8fef5/src/astronomy/again.py stars/STAR`) to recheck every number, rule, picture, and page of one star locally.
+Run [findings.py](programs/ce31ddf8fef5/src/astronomy/findings.py) (`python3 programs/ce31ddf8fef5/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
+Run [twice](programs/ce31ddf8fef5/tools/twice) (`python3 programs/ce31ddf8fef5/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/ce31ddf8fef5/README.md) lists dependencies).
 
 ## How the programs were tested
 
@@ -126,13 +134,13 @@ Measured calibrations and blind tests with planted planets are in [laws/](laws/R
 Anton Wilhelm Doos, “Statistically validated exoplanets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/validated-exoplanets. Each batch has its own Zenodo DOI in the table above.
 The transit signals were found by the TESS, Kepler and K2 projects and by the discoverers named in each star folder; please cite them as well.
 Gaia data come from the European Space Agency (ESA) Gaia Data Processing and Analysis Consortium (DPAC).
-Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/4209a4bd0966/LICENSE) and [NOTICE.md](programs/4209a4bd0966/NOTICE.md)).
+Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/ce31ddf8fef5/LICENSE) and [NOTICE.md](programs/ce31ddf8fef5/NOTICE.md)).
 
 ## Use of AI
 
 Claude (Anthropic), Gemini (Google) and Codex (OpenAI) worked on the derivations, wrote and tested the programs, and drafted the text. Fixed programs with published rules decided every result; no AI model decides on a planet. The method was derived mathematically. Several AI agents then checked the derivation, the programs and the results independently of each other. I did not rerun the code or work through the steps in person.
 
-The equations and published sources behind the rules are in [basis.json](programs/4209a4bd0966/src/astronomy/basis.json).
+The equations and published sources behind the rules are in [basis.json](programs/ce31ddf8fef5/src/astronomy/basis.json).
 
 Written in the format that Askully suggests (askully.org).
 
