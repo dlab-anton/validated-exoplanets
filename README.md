@@ -1,4 +1,4 @@
-# 🐦 Turnstone Exoplanet Catalog
+# Turnstone Exoplanet Catalog
 
 *Statistically validated planets from the public light of TESS, Kepler and K2*
 
@@ -69,7 +69,7 @@ Planets above 8 Earth radii also passed a mass test: Gaia velocities keep each o
 
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
-| [batch-017](batches/batch-017/README.md) | 2027-01-02 | 21 | not yet |
+| [batch-017](batches/batch-017/README.md) | 2027-01-02 | 21 | [10.5281/zenodo.25892169](https://doi.org/10.5281/zenodo.25892169) |
 | [batch-016](batches/batch-016/README.md) | 2027-01-02 | 23 | [10.5281/zenodo.25887610](https://doi.org/10.5281/zenodo.25887610) |
 | [batch-015](batches/batch-015/README.md) | 2027-01-01 | 32 | [10.5281/zenodo.25872728](https://doi.org/10.5281/zenodo.25872728) |
 | [batch-014](batches/batch-014/README.md) | 2027-01-01 | 47 | [10.5281/zenodo.25868905](https://doi.org/10.5281/zenodo.25868905) |
@@ -144,4 +144,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 17.0.0, updated 2027-01-02: froze batch-017 (21 validated). Earlier versions remain in [log.jsonl](log.jsonl).
+Version 17.0.0, updated 2027-01-02: recorded DOI 10.5281/zenodo.25892169 for batch-017. Earlier versions remain in [log.jsonl](log.jsonl).
