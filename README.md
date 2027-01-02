@@ -72,7 +72,7 @@ Planets above 8 Earth radii also passed a mass test: Gaia DR4 velocities keep ea
 | [batch-014](batches/batch-014/README.md) | 2027-01-01 | 47 | [10.5281/zenodo.25868905](https://doi.org/10.5281/zenodo.25868905) |
 | [batch-013](batches/batch-013/README.md) | 2026-12-31 | 25 | [10.5281/zenodo.25844260](https://doi.org/10.5281/zenodo.25844260) |
 | [batch-012](batches/batch-012/README.md) | 2026-12-31 | 11 | [10.5281/zenodo.25833640](https://doi.org/10.5281/zenodo.25833640) |
-| [batch-011](batches/batch-011/README.md) | 2026-12-31 | 26 | [10.5281/zenodo.25821100](https://doi.org/10.5281/zenodo.25821100) |
+| [batch-011](batches/batch-011/README.md) | 2026-12-31 | 26 | [10.5281/zenodo.25889293](https://doi.org/10.5281/zenodo.25889293) |
 | [batch-010](batches/batch-010/README.md) | 2026-12-30 | 114 | [10.5281/zenodo.25796517](https://doi.org/10.5281/zenodo.25796517) |
 | [batch-009](batches/batch-009/README.md) | 2026-12-30 | 126 | [10.5281/zenodo.25791362](https://doi.org/10.5281/zenodo.25791362) |
 | [batch-008](batches/batch-008/README.md) | 2026-12-30 | 106 | [10.5281/zenodo.25786379](https://doi.org/10.5281/zenodo.25786379) |
@@ -136,4 +136,4 @@ The equations and published sources behind the rules are in [basis.json](program
 
 Written in the format that Askully suggests (askully.org).
 
-Version 16.0.0, updated 2027-01-02: recorded DOI 10.5281/zenodo.25887610 for batch-016. Earlier versions remain in [log.jsonl](log.jsonl).
+Version 16.0.0, updated 2027-01-02: initialized findings repository. Earlier versions remain in [log.jsonl](log.jsonl).

@@ -4,6 +4,12 @@ Newest first. Withdrawn planets and changed verdicts stand on top of each batch.
 
 For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/validated-exoplanets/releases). The full record with checksums is [log.jsonl](log.jsonl).
 
+## Since the last batch (2027-01-02)
+
+**Letters and remarks**
+
+- 2027-01-02, batch-011: remark, Zenodo version 1.0.1 (10.5281/zenodo.25889293) corrects version 1.0.0. The overview figure had counted the two withdrawn signals as planets. TIC 410150922.91, withdrawn since, is marked
+
 ## Batch 16 (2027-01-02)
 
 [23 planets](batches/batch-016/README.md) around 21 stars added. DOI [10.5281/zenodo.25887610](https://doi.org/10.5281/zenodo.25887610).
@@ -91,7 +97,7 @@ Programs: [4aa1e73853d4](programs/4aa1e73853d4/README.md).
 
 ## Batch 11 (2026-12-31)
 
-[26 planets](batches/batch-011/README.md) around 23 stars added. DOI [10.5281/zenodo.25821100](https://doi.org/10.5281/zenodo.25821100).
+[26 planets](batches/batch-011/README.md) around 23 stars added. DOI [10.5281/zenodo.25889293](https://doi.org/10.5281/zenodo.25889293).
 
 **Withdrawn**
 
