@@ -70,7 +70,7 @@ Planets above 8 Earth radii also passed a mass test: Gaia velocities keep each o
 | Batch | Day | Planets | DOI |
 |---|---|---|---|
 | [batch-017](batches/batch-017/README.md) | 2027-01-02 | 21 | [10.5281/zenodo.25892169](https://doi.org/10.5281/zenodo.25892169) |
-| [batch-016](batches/batch-016/README.md) | 2027-01-02 | 23 | [10.5281/zenodo.25887610](https://doi.org/10.5281/zenodo.25887610) |
+| [batch-016](batches/batch-016/README.md) | 2027-01-02 | 23 | [10.5281/zenodo.25893923](https://doi.org/10.5281/zenodo.25893923) |
 | [batch-015](batches/batch-015/README.md) | 2027-01-01 | 32 | [10.5281/zenodo.25872728](https://doi.org/10.5281/zenodo.25872728) |
 | [batch-014](batches/batch-014/README.md) | 2027-01-01 | 47 | [10.5281/zenodo.25868905](https://doi.org/10.5281/zenodo.25868905) |
 | [batch-013](batches/batch-013/README.md) | 2026-12-31 | 25 | [10.5281/zenodo.25844260](https://doi.org/10.5281/zenodo.25844260) |
@@ -102,7 +102,7 @@ Planets whose validation I withdrew stay listed and say WITHDRAWN in their first
 
 ## Changes
 
-6 stars have a withdrawn planet, and no other verdict has changed after publication. [CHANGELOG.md](CHANGELOG.md) lists every addition and correction by batch, and each batch is a [release](https://github.com/dlab-anton/validated-exoplanets/releases).
+6 stars have a withdrawn planet, and no other verdict has changed after publication. [CHANGELOG.md](CHANGELOG.md) lists every addition and correction by batch, and each batch is a [release](https://github.com/dlab-anton/turnstone-exoplanet-catalog/releases).
 
 ## How to read it
 
@@ -130,7 +130,7 @@ Measured calibrations and blind tests with planted planets are in [laws/](laws/R
 
 ## How to cite
 
-Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)), “Turnstone Exoplanet Catalog: statistically validated planets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/validated-exoplanets. Each batch has its own Zenodo DOI in the table above.
+Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)), “Turnstone Exoplanet Catalog: statistically validated planets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/turnstone-exoplanet-catalog. Each batch has its own Zenodo DOI in the table above.
 The transit signals were found by the TESS, Kepler and K2 projects and by the discoverers named in each star folder; please cite them as well.
 Gaia data come from the European Space Agency (ESA) Gaia Data Processing and Analysis Consortium (DPAC).
 Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/4f5cb863919b/LICENSE) and [NOTICE.md](programs/4f5cb863919b/NOTICE.md)).

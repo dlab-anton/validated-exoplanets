@@ -2,9 +2,13 @@
 
 Newest first. Withdrawn planets and changed verdicts stand on top of each batch. Corrections of text and credit, which leave measurement and verdict as they were, are folded below them.
 
-For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/validated-exoplanets/releases). The full record with checksums is [log.jsonl](log.jsonl).
+For the exact change of one star, open its folder and click History. Each batch is also a [release](https://github.com/dlab-anton/turnstone-exoplanet-catalog/releases). The full record with checksums is [log.jsonl](log.jsonl).
 
 ## Since the last batch (2027-01-02)
+
+**Letters and remarks**
+
+- 2027-01-02, batch-016: remark, Zenodo version 1.0.1 (10.5281/zenodo.25893923) is easier to read: seven paragraphs of the same form became one table. No number, planet or credit changed
 
 Programs: [4f5cb863919b](programs/4f5cb863919b/README.md).
 
@@ -26,7 +30,7 @@ Programs: [ce31ddf8fef5](programs/ce31ddf8fef5/README.md).
 
 ## Batch 16 (2027-01-02)
 
-[23 planets](batches/batch-016/README.md) around 21 stars added. DOI [10.5281/zenodo.25887610](https://doi.org/10.5281/zenodo.25887610).
+[23 planets](batches/batch-016/README.md) around 21 stars added. DOI [10.5281/zenodo.25893923](https://doi.org/10.5281/zenodo.25893923).
 
 <details><summary>First listings said to be the first in the lists I searched (756 stars)</summary>
 
