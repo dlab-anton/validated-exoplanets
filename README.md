@@ -1,14 +1,14 @@
-# Turnstone Exoplanet Catalog
+# 🐦 Turnstone Exoplanet Catalog
 
 *Statistically validated planets from the public light of TESS, Kepler and K2*
 
-This catalog lists 891 statistically validated planets around 800 stars, compiled by Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)). They are newly validated: for each one, a search of public planet lists and papers found no earlier validation or confirmation by others. I did not measure planet masses, and this work has not been reviewed by referees for a journal.
+This catalog lists 891 planets around 800 stars. Each one began as a repeating dip in a star's public light curve. Turnstone, the open software in this repository, tested each dip against other causes, such as eclipsing stars, and kept the signals that passed every rule.
 
-The turnstone is a shorebird that turns over stones to find what lies beneath. Turnstone does the same with starlight that is already public. The light curves of the Transiting Exoplanet Survey Satellite (TESS), Kepler and K2 show repeating dips that can come from planets or from eclipsing stars. Turnstone tests each dip against the other causes and keeps only the signals that pass every rule. The name stands for this catalog and for the open software behind it.
+The planets are newly validated: a search of public planet lists and papers found no earlier validation or confirmation by others. Planet masses were not measured, and this work has not been refereed by a journal.
+
+Each planet has its own page with the light curve, the test results and credit to whoever listed the signal first. [How to check](#how-to-check) explains how to repeat the tests.
 
 ![Catalog overview: all validated planets](overview.svg)
-
-For scale: on 2 January 2027, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) listed 6,488 known planets. The 891 planets here are not among them; their number equals 13.7 % of that total.
 
 ## At a glance
 
@@ -122,7 +122,7 @@ Run [again.py](programs/4f5cb863919b/src/astronomy/again.py) (`python3 programs/
 Run [findings.py](programs/4f5cb863919b/src/astronomy/findings.py) (`python3 programs/4f5cb863919b/src/astronomy/findings.py check .`) to check all stars and verify the log. Both need Python 3.12 or later only.
 Run [twice](programs/4f5cb863919b/tools/twice) (`python3 programs/4f5cb863919b/src/astronomy/twice.py --odds stars/STAR`) to download the public archive files again and repeat the published false-positive probability and verdict in one command ([README.md](programs/4f5cb863919b/README.md) lists dependencies).
 
-[checks/half_orbit.csv](checks/half_orbit.csv) gives the half-orbit check (form MB) for earlier TESS signals. Depth and error are in parts per million.
+[checks/half_orbit.csv](checks/half_orbit.csv) gives the half-orbit check (form MB) for earlier signals of the Transiting Exoplanet Survey Satellite (TESS). Depth and error are in parts per million.
 
 ## How the programs were tested
 
@@ -130,8 +130,7 @@ Measured calibrations and blind tests with planted planets are in [laws/](laws/R
 
 ## How to cite
 
-Anton Wilhelm Doos, “Turnstone Exoplanet Catalog: statistically validated planets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/validated-exoplanets. Each batch has its own Zenodo DOI in the table above.
-Up to batch 16 the catalog was called “Statistically validated exoplanets from the public light of TESS, Kepler and K2”. Its planets, files and DOIs are the same.
+Anton Wilhelm Doos ([ORCID 0009-0003-5639-9452](https://orcid.org/0009-0003-5639-9452)), “Turnstone Exoplanet Catalog: statistically validated planets from the public light of TESS, Kepler and K2”, https://github.com/dlab-anton/validated-exoplanets. Each batch has its own Zenodo DOI in the table above.
 The transit signals were found by the TESS, Kepler and K2 projects and by the discoverers named in each star folder; please cite them as well.
 Gaia data come from the European Space Agency (ESA) Gaia Data Processing and Analysis Consortium (DPAC).
 Licences: results (`stars/`, `batches/`, `planets.*`, `README.md`, plots, tables, paper, records) are under CC-BY-4.0; programs in `programs/` (and scripts in `laws/`) are under the MIT License ([LICENSE](programs/4f5cb863919b/LICENSE) and [NOTICE.md](programs/4f5cb863919b/NOTICE.md)).
