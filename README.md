@@ -1,4 +1,4 @@
-# Turnstone Exoplanet Catalog
+# 🐦 Turnstone Exoplanet Catalog
 
 *Statistically validated planets from the public light of TESS, Kepler and K2*
 
